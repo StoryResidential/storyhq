@@ -1,7 +1,7 @@
 # Story Residential Brand
 
 Source: Story Brand Guide (edited 2 Dec 2026). Owner: Anthony Torsiello.
-This file is the source of truth for Story's brand. If anything else disagrees with it, this file wins. Only Tony approves changes.
+This file is the source of truth for Story's brand. If anything else disagrees with it, this file wins. Only Tony or Padraic approves changes.
 
 Sections marked **Work In Progress** are not final. Ask Tony before relying on them.
 

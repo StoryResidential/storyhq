@@ -1,0 +1,19 @@
+# StoryHQ
+
+The master copy of how Story Residential works: brand, writing rules and workflows. Owner: Anthony Torsiello.
+
+## How This Works
+
+- **Rules live here.** Anything that says how Story does things: brand, voice, workflows.
+- **Work lives in Google Workspace.** Photos, client documents, contracts, spreadsheets and drafts.
+- **Test for anything new:** is it a rule or is it work? Rules come here. Work stays in Drive.
+
+## Ground Rules
+
+- **One master.** Copies in Drive (PDFs, briefs) are made from these files. Never edit a copy; change the file here and regenerate the copy.
+- **Only Tony or Padraic approves changes.**
+- **No client or personal data** in this repository.
+
+## Files
+
+- `brand.md`: the Story brand (overview, voice, color, type, logos, photography, AI disclosure, Instagram).
