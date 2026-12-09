@@ -277,11 +277,11 @@ Calm, slow camera moves. Vertical 4K at 30fps (60fps if possible). Open on the m
 
 ## 8. AI Disclosure (Work In Progress)
 
-Wherever AI is used, Story is up front about it.
+Story discloses AI use when it changes what someone is seeing or relying on.
 
-- **AI staging:** always marked on the image with the AI Staged badge. Wherever a staged photo is published (social media, Compass or the MLS), include the matching unstaged photo from the same camera view in the same post, Story sequence or gallery, next to it where the platform allows. If both can't be shown, publish the unstaged photo only. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
+- **AI staging:** before staging, ask Tony once per request whether to add the AI Staged badge. A batch gets one question, and the answer applies to every photo in it. Wherever a staged photo is published (social media, Compass or the MLS), include the matching unstaged photo from the same camera view in the same post, Story sequence or gallery, next to it where the platform allows. If both can't be shown, publish the unstaged photo only. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
 - **AI writing:** AI helps draft and edit, and a person always reviews and approves what's published. That doesn't need disclosure. Disclose when AI created the substance of a piece with minimal human writing or judgment.
-- **AI Staged badge:** microchip with "AI" inside, Linen ground, Mineshaft mark. Bottom-left of every AI-staged photo, at 5% of the photo's shorter side and 3% in from the edges. File: Story-AI-Staged-Badge.svg.
+- **AI Staged badge:** microchip with "AI" inside, Linen ground, Mineshaft mark. When used, bottom-left of the photo, at 5% of the photo's shorter side and 3% in from the edges. File: Story-AI-Staged-Badge.svg.
 - **Human Made badge:** fingerprint. Website only, never on social media or property photos. Blurs below about 40px. File: Story-Human-Made-Badge.svg.
 
 ---
@@ -298,7 +298,7 @@ Stage empty rooms with AI to help buyers picture living there. The goal is a hom
 - **Then one memorable detail,** such as a colored chair, a street photograph or a sculptural side table. Everything else supports it.
 - **Mix designers and periods,** so the room looks collected over time.
 - **Wall art** leads with photography and abstract work: street scenes, local landmarks from an unexpected angle, color fields. Screenprints, textile art, vintage exhibition posters, wall reliefs and Japanese woodblock prints rotate in as accents. Never a matching set. No portraits.
-- **Pottery and ceramics are handmade or vintage-inspired, placed selectively.
+- **Pottery and ceramics** are handmade or vintage-inspired, placed selectively.
 - **Vary the look** from home to home. Every view of the same listing stays consistent.
 - **No draped throws** over furniture.
 
