@@ -194,13 +194,13 @@ Eight colors, and only these eight. Linen is the default ground, Mineshaft the t
 
 ## 4. Type
 
-Three free Google fonts.
+Three free Google fonts. **To download one,** click its name and choose Get Font.
 
 | Font | Setting | Use |
 |---|---|---|
-| Host Grotesk | Regular and Bold, tracking −25 (Figma −2.5%) | Body, headings and UI. Nearly everything. |
-| DM Serif Display | Usually Italic, tracking −35 (Figma −3.5%) | Website display headlines only, used rarely. |
-| Lexend Zetta | Regular, always all caps, tracking −150 (Figma −15%) | Short labels only, never sentences. Replaces Calder. |
+| [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk) | Regular and Bold, tracking −25 (Figma −2.5%) | Body, headings and UI. Nearly everything. |
+| [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display) | Usually Italic, tracking −35 (Figma −3.5%) | Website display headlines only, used rarely. |
+| [Lexend Zetta](https://fonts.google.com/specimen/Lexend+Zetta) | Regular, always all caps, tracking −150 (Figma −15%) | Short labels only, never sentences. Replaces Calder. |
 
 **Type sizes and hierarchy** (including the ALL CAPS rule) are in [design-guide.md](design-guide.md).
 
@@ -212,15 +212,15 @@ Three free Google fonts.
 
 ## 5. Logos
 
-Exact SVG conversions of the original Illustrator files. Never redraw, retype or stretch a mark. Black or Pad Dark on light grounds, white on photos.
+Exact SVG conversions of the original Illustrator files. Never redraw, retype or stretch a mark. Black or Pad Dark on light grounds, white on photos. **To download,** click any logo file below.
 
 | Mark | Files | Use |
 |---|---|---|
-| Stacked | story-logo-stacked-*.svg | Signage, print, documents, anywhere Story introduces itself |
-| Wordmark | story-wordmark-*.svg | Nav bars, footers and Instagram tiles |
-| Monogram | story-monogram-*.svg | Small spaces, sign-offs, social avatars |
-| Side | story-logo-side-*.svg | Tall, narrow placements |
-| Story \| Compass | story-compass-lockup-*.svg | Wherever Compass branding is required beside Story |
+| Stacked | [Black](logos/story-logo-stacked-black.svg) · [White](logos/story-logo-stacked-white.svg) | Signage, print, documents, anywhere Story introduces itself |
+| Wordmark | [Black](logos/story-wordmark-black.svg) · [Pad Dark](logos/story-wordmark-pad-dark.svg) · [White](logos/story-wordmark-white.svg) | Nav bars, footers and Instagram tiles |
+| Monogram | [Black](logos/story-monogram-black.svg) · [Pad Dark](logos/story-monogram-pad-dark.svg) · [White](logos/story-monogram-white.svg) | Small spaces, sign-offs, social avatars |
+| Side | [Black](logos/story-logo-side-black.svg) · [White](logos/story-logo-side-white.svg) | Tall, narrow placements |
+| Story \| Compass | [Black](logos/story-compass-lockup-black.svg) · [White](logos/story-compass-lockup-white.svg) | Wherever Compass branding is required beside Story |
 
 ---
 
@@ -228,6 +228,17 @@ Exact SVG conversions of the original Illustrator files. Never redraw, retype or
 
 - Lucide line icons only (lucide.dev), never mixed with another set.
 - Stroke, sizes and colors are in [design-guide.md](design-guide.md).
+
+### Icons We Use
+
+Names as they appear on lucide.dev.
+
+- **Website:** `search` `menu` `binoculars` `sliders-horizontal` `square-arrow-right` `chevron-left` `chevron-right` `arrow-up-right`
+- **StoryResource, navigation and actions:** `house` `search` `menu` `chevron-down` `chevron-right` `arrow-right` `arrow-up-right` `arrow-right-left` `link` `copy` `plus` `check` `upload` `download` `send` `log-out`
+- **StoryResource, status:** `info` `triangle-alert` `circle-help` `lock` `shield-check` `key`
+- **StoryResource, people and contact:** `user` `users` `mail` `phone` `map-pin` `globe` `message-square` `mic` `megaphone` `instagram` `linkedin`
+- **StoryResource, property and money:** `building-2` `door-open` `landmark` `store` `banknote` `receipt` `scale` `chart-column` `trending-up` `target` `flame` `droplet` `truck` `ladder` `wrench`
+- **StoryResource, docs and tools:** `file-text` `file` `folder` `book` `book-open` `bookmark` `clipboard-check` `calendar` `calendar-check` `clock` `sunset` `list` `text` `columns-2` `panels-top-left` `tag` `lightbulb` `sparkle` `pen-line` `database` `server` `laptop` `briefcase` `camera` `image` `printer` `cpu` `rocket` `navigation` `compass` `life-buoy`
 
 ---
 
