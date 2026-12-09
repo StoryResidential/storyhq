@@ -1,0 +1,116 @@
+# Story Residential Design Guide
+
+Owner: Anthony Torsiello. Only Tony or Padraic approves changes.
+
+How Story things are laid out. Colors, fonts and logos live in [brand-guide.md](brand-guide.md). This file covers how to use them. If this file and brand-guide.md ever disagree, ask Tony.
+
+Sections marked **Work In Progress** are not final. Ask Tony before relying on them.
+
+---
+
+## Type Sizes
+
+Sizes are in pt.
+
+| Style | Font | Size (pt) | Use |
+|---|---|---|---|
+| Display-30 | DM Serif Display Italic | 30 | Website display, rarely |
+| Display-24 | DM Serif Display Italic | 24 | Website display, rarely |
+| Heading-18 | Host Grotesk Bold | 18 | Page titles and section heads |
+| Subheading-12 | Host Grotesk Bold | 12 | H3 and labels |
+| Body-12 | Host Grotesk Regular | 12 | Paragraphs |
+| Small-10 | Host Grotesk Regular | 10 | Sources, footnotes, legal |
+| Caps-13 | Lexend Zetta Regular | 13 | Hero subline |
+| Caps-12 | Lexend Zetta Regular | 12 | Nav, listing labels, menu overlay |
+
+- **Intranet (storyresource.info) and agent guides:** Host Grotesk 13pt throughout, headings in Bold.
+- **ALL CAPS:** only in Lexend Zetta labels. Nowhere else. Use Bold and Regular for hierarchy instead.
+
+---
+
+## Corners
+
+Subtle, never heavy.
+
+- **2px:** labels and website buttons
+- **4px:** photos and Instagram feed slides
+- **About 8px:** story slides and web cards
+
+---
+
+## Pages And Documents
+
+The look of the Brand Guide. Use it for any Story document, guide, report or internal page.
+
+- Background is Romance. Content sits on Linen cards with a 1px Dawn Pink border.
+- Text is Mineshaft. Section labels are Bold. Dusty Gray is for secondary text only.
+- Dividers are 1px hairlines in Mercury or Dawn Pink. Use hairlines, not boxes.
+- Host Grotesk, Regular and Bold only. DM Serif Display only for a rare display headline.
+- Numbered sections (01, 02, 03), each with a small Lucide icon and a hairline above the heading.
+- Calm layouts with generous spacing. Nothing decorative that doesn't carry information.
+- Pad Dark is never the background of a whole slide, page or large block.
+
+---
+
+## Buttons
+
+- Dusty Gray fill, Romance text, 2px corners.
+- Never a burgundy fill.
+
+---
+
+## Tables
+
+- Horizontal rules only. No vertical lines and no box around the table.
+- Never embed a spreadsheet in a page. Put the content on the page itself.
+
+---
+
+## Icons
+
+- Lucide line icons only (lucide.dev), never mixed with another set.
+- **Stroke:** 1.5, round caps and joins, no fill, Lucide's 24 × 24 grid.
+- **Size:** 16 in running UI, 18 to 20 inside icon boxes, 12 to 14 beside small labels.
+- **Color:** Mineshaft by default, Dusty Gray when secondary, Pad Medium for emphasis. Icons inherit the text color.
+
+---
+
+## Instagram (Work In Progress)
+
+The feed layout and story templates are still being finalized in Figma, so these specs may change. The Figma Spec Sheet governs exact placement.
+
+- **Feed** is the Story Portfolio: sold properties only.
+- **Stories** carry new listings and open houses.
+- **Reels** are for reaching people who don't follow Story yet.
+- No more than one listing per day.
+- Minimal information and larger type when possible. No text smaller than 8pt.
+- The cover image (slide 1) of a feed carousel has no Linen border.
+- The feed layout (Logo Below or Logo On Photo) is still undecided. Tony and Padraic decide together. Never call either layout a "band".
+- The "IG — Feed+Stories" Figma file is the master for how Story's Instagram images look.
+- Finished feed tiles are saved in an "IG-FEED-1080x1440" folder inside the listing's photo folder.
+
+| What | How it should look |
+|---|---|
+| Feed post size | 1080 × 1440 px |
+| Story size | 1080 × 1920 px |
+| Frame | Every photo sits inside a 30 px Linen frame, except the feed cover (slide 1) |
+| Photo corners | Rounded slightly, 4 px |
+| Feed, Logo Below layout | Photo 1020 × 1290 px. Underneath, a 120 px Linen strip holds the STORY logo in Pad Dark. |
+| Feed, Logo On Photo layout | Photo fills the frame at 1020 × 1380 px. White STORY logo near the bottom. |
+| Stories | Always Logo On Photo. Photo 1020 × 1860 px with the white STORY logo near the bottom. |
+| STORY logo | 135 × 30 px, centered. White logo gets a soft shadow (black at 35%, 1 px down, 8 px blur). |
+| Ceiling shade (optional) | #1E1814 at 15% across the top, fading out halfway down. Only on wide room shots with bare ceilings. |
+| AI-staged photos | AI Staged badge in the bottom-left corner, when used (see brand-guide.md section 8). |
+
+---
+
+## AI Badges
+
+When and how to use the AI Staged and Human Made badges is in brand-guide.md, section 8 (AI Disclosure). In short: the microchip AI Staged badge sits bottom-left when it's used, and the fingerprint Human Made badge is for the website only.
+
+---
+
+## Design Files
+
+- Every Story design has a real design file in Figma or Adobe Express, not a layout that exists only in code.
+- The Figma file "IG — Feed+Stories" is the master for how Instagram images look.
