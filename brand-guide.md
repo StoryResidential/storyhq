@@ -297,7 +297,7 @@ Stage empty rooms with AI to help buyers picture living there. The goal is a hom
 - **Layout first.** The most natural use of the room. Clear paths. Never use furniture to hide a room's real size.
 - **Then one memorable detail,** such as a colored chair, a street photograph or a sculptural side table. Everything else supports it.
 - **Mix designers and periods,** so the room looks collected over time.
-- **Wall art** leads with photography and abstract work: street scenes, local landmarks from an unexpected angle, color fields. Screenprints, textile art, vintage exhibition posters, wall reliefs and Japanese woodblock prints rotate in as accents. Never a matching set. No portraits.
+- **Wall art** leads with photography and abstract work: street scenes, local landmarks from an unexpected angle, color fields. Screenprints, textile art, vintage exhibition posters, wall reliefs and Japanese woodblock prints rotate in as accents. Never a matching set.
 - **Pottery and ceramics** are handmade or vintage-inspired, placed selectively.
 - **Vary the look** from home to home. Every view of the same listing stays consistent.
 - **No draped throws** over furniture.
@@ -310,17 +310,8 @@ Stage empty rooms with AI to help buyers picture living there. The goal is a hom
 - Camera angle, framing and natural light stay the same.
 - Only add removable things: furniture, rugs, lighting, art and objects.
 
-| Room | Direction |
-|---|---|
-| Dining | A solid elm table, Danish chairs and warm lighting. |
-| Living | A relaxed sofa, a leather lounge chair, and either a walnut or a stone coffee table. |
-| Study | A real working desk, used shelving and a paper lamp. |
-| Bedroom | A low wood bed, natural linen and vintage bedside tables. |
-| Kitchen | Practical seating, a compact table and believable routes around the island. |
-| Outdoor | Real outdoor furniture at believable scale. |
-
 **Two market directions (Work In Progress, studies only):**
-- Jersey City: more collected and expressive. Instruments, substantial speakers, a mix of photography and paintings.
+- Jersey City: more collected and expressive. An occasional instrument or room-scaled speakers where the room suits them, with a mix of photography and paintings.
 - Hoboken: calmer and easy to picture living in, but never plain. One distinctive piece in a practical layout.
 
 ---
