@@ -301,6 +301,7 @@ Stage empty rooms with AI to help buyers picture living there. The goal is a hom
 - **Pottery and ceramics** are handmade or vintage-inspired, placed selectively.
 - **Vary the look** from home to home. Every view of the same listing stays consistent.
 - **No draped throws** over furniture.
+- **TVs and cables.** Remove TVs wherever possible and hang artwork in their place, sized to the wall. Remove loose cables and cords, such as chargers, power strips and cables hanging from TVs and lamps. Leave wall mounts, outlets, niches and fixed wiring as they are.
 
 ### What Never Changes
 
