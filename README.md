@@ -20,4 +20,5 @@ The master copy of how Story Residential works: brand, writing rules and workflo
 - `writing-guide.md`: how Story writes (V5, Romeo, The Story Thread, fact sources, banned words, Instagram captions).
 - `design-guide.md`: how Story things are laid out (type sizes, corners, pages and documents, buttons, tables, icons, Instagram).
 - `ai-staging-guide.md`: how Story stages listing photos with AI (creative direction, designer library, process, accuracy and disclosure).
+- `ai-setup-guide.md`: how to point Claude, ChatGPT and Muse at these rules.
 - `skills/story-brand/`: the skill that tells any AI to read brand-guide.md before Story work. Install it from this folder.

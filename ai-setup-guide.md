@@ -1,0 +1,64 @@
+# Story AI Setup Guide
+
+Owner: Anthony Torsiello. Only Tony or Padraic approves changes.
+
+How to point every AI Story uses at the rules in this repository, and what to do when the rules change.
+
+---
+
+## How It Works
+
+- The rules live in this GitHub repository: brand-guide.md, writing-guide.md, design-guide.md and ai-staging-guide.md.
+- Each AI is set up once to read those files before Story work.
+- **When a rule changes, change the GitHub file. That's it.** Claude and ChatGPT read the live files, so nobody has to resend anything. Muse is the one exception (see below).
+
+---
+
+## Claude
+
+- **Setup:** add the story-brand skill from this repository's `skills/story-brand` folder.
+- **Turn off** the older story-residential-design and story-residential-writing skills. They point to old pages.
+- **When rules change:** nothing to do. Start a new conversation and the skill reads the current files.
+
+---
+
+## ChatGPT (Hal And Anyone Else)
+
+- **Setup:** paste the text below into Settings › Personalization › Custom Instructions. On a shared Story account, a Project or Custom GPT works too: paste it into its instructions.
+- Web browsing must be on, so it can open the links.
+- **When rules change:** nothing to do.
+
+```
+For any Story Residential work, read the current rules from GitHub first. Never work from memory, Notion, Obsidian or older copies.
+
+Always read: https://raw.githubusercontent.com/StoryResidential/storyhq/main/brand-guide.md
+For writing: https://raw.githubusercontent.com/StoryResidential/storyhq/main/writing-guide.md
+For design: https://raw.githubusercontent.com/StoryResidential/storyhq/main/design-guide.md
+For AI staging: https://raw.githubusercontent.com/StoryResidential/storyhq/main/ai-staging-guide.md
+
+If a file can't be opened, say so and stop.
+```
+
+---
+
+## Muse
+
+- Muse doesn't keep instructions between chats, so paste this at the start of each Story chat.
+- **When rules change:** nothing to update. The link always shows the current rules.
+
+```
+Before helping with Story Residential work, open and follow these rules: https://raw.githubusercontent.com/StoryResidential/storyhq/main/brand-guide.md
+For writing, also follow: https://raw.githubusercontent.com/StoryResidential/storyhq/main/writing-guide.md
+For design, also follow: https://raw.githubusercontent.com/StoryResidential/storyhq/main/design-guide.md
+If you can't open a link, tell me.
+```
+
+---
+
+## Adding A New Guide
+
+If a new guide file is added to this repository, three places need its link:
+
+- brand-guide.md (The Other Guides line at the top)
+- the story-brand skill in `skills/story-brand`
+- the ChatGPT and Muse text on this page

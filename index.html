@@ -73,12 +73,12 @@ code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
 <script>
-const ICONS={overview:'book-open',voice:'message-square',color:'droplet',type:'type',logos:'pen-line',iconography:'shapes',photography:'image','ai disclosure':'cpu','ai staging':'sofa',instagram:'camera','agent branding':'users','design rules':'ruler','documents and pages':'file-text','design and layout':'ruler','design guide':'ruler','writing guide':'pen-tool'};
+const ICONS={overview:'book-open',voice:'message-square',color:'droplet',type:'type',logos:'pen-line',iconography:'shapes',photography:'image','ai disclosure':'cpu','ai staging':'sofa',instagram:'camera','agent branding':'users','design rules':'ruler','documents and pages':'file-text','design and layout':'ruler','design guide':'ruler','writing guide':'pen-tool','ai setup guide':'bot'};
 function icon(title){const k=Object.keys(ICONS).find(k=>title.toLowerCase().startsWith(k));return ICONS[k]||'circle';}
 const get=f=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text();});
 const sub=(md,title)=>md?'\n\n'+md.replace(/^## /gm,'### ').replace(/^# .*$/m,'## '+title):'';
-Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('design-guide.md').catch(()=>'')]).then(([brand,writing,design])=>{
-  const md=brand+sub(writing,'Writing Guide')+sub(design,'Design Guide');
+Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('design-guide.md').catch(()=>''),get('ai-setup-guide.md').catch(()=>'')]).then(([brand,writing,design,setup])=>{
+  const md=brand+sub(writing,'Writing Guide')+sub(design,'Design Guide')+sub(setup,'AI Setup Guide');
   const tmp=document.createElement('div');tmp.innerHTML=marked.parse(md,{breaks:true});
   const out=document.getElementById('guide');out.innerHTML='';
   let fold=null,body=null,card=null,n=0;
