@@ -86,7 +86,10 @@ The feed layout and story templates are still being finalized in Figma, so these
 - Minimal information and larger type when possible. No text smaller than 8pt.
 - The cover image (slide 1) of a feed carousel has no Linen border.
 - The feed layout (Logo Below or Logo On Photo) is still undecided. Tony and Padraic decide together. Never call either layout a "band".
-- The "IG — Feed+Stories" Figma file is the master for how Story's Instagram images look.
+- The "IG — Feed+Stories" Figma file is the master for how Story's Instagram images look. The older "Story Instagram Templates" file is retired.
+- The Stories page in Figma has two template sets (the Master On Photo templates and an earlier Round 5 listing sequence). Tony picks which is current before stories run.
+- Crops: frame photo by photo. Never stretch or invent. Prefer a native vertical photo for Stories.
+- Use the shared wordmark, ceiling shade and AI Staged badge components on the Figma Feed page.
 - Finished feed tiles are saved in an "IG-FEED-1080x1440" folder inside the listing's photo folder.
 
 | What | How it should look |
@@ -95,9 +98,9 @@ The feed layout and story templates are still being finalized in Figma, so these
 | Story size | 1080 × 1920 px |
 | Frame | Every photo sits inside a 30 px Linen frame, except the feed cover (slide 1) |
 | Photo corners | Rounded slightly, 4 px |
-| Feed, Logo Below layout | Photo 1020 × 1290 px. Underneath, a 120 px Linen strip holds the STORY logo in Pad Dark. |
-| Feed, Logo On Photo layout | Photo fills the frame at 1020 × 1380 px. White STORY logo near the bottom. |
-| Stories | Always Logo On Photo. Photo 1020 × 1860 px with the white STORY logo near the bottom. |
+| Feed, Logo Below layout | Photo 1020 × 1290 px. Underneath, a 120 px Linen strip holds the STORY logo in Pad Dark, at x 473, y 1362. |
+| Feed, Logo On Photo layout | Photo fills the frame at 1020 × 1380 px. White STORY logo at x 473, y 1320. |
+| Stories | Always Logo On Photo. Photo 1020 × 1860 px with the white STORY logo at x 473, y 1800. Logo positions are measured from the canvas's top-left corner. |
 | STORY logo | 135 × 30 px, centered. White logo gets a soft shadow (black at 35%, 1 px down, 8 px blur). |
 | Ceiling shade (optional) | #1E1814 at 15% across the top, fading out halfway down. Only on wide room shots with bare ceilings. |
 | AI-staged photos | AI Staged badge in the bottom-left corner, when used (see brand-guide.md section 8). |
