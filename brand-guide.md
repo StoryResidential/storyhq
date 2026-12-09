@@ -21,7 +21,7 @@ Story is a family-run, Hoboken-based real estate advisory helping people buy, se
 - Most of the homes Story sells are well-kept, everyday homes in an expensive market, not architectural showpieces.
 - Show each home honestly and at its best.
 - A home is both a financial asset and where people build their lives. Story's identity lives between those two ideas.
-- The public-facing identity is tasteful, thoughtful, creative and informative.
+- The public-facing identity is honest, tasteful, thoughtful, creative and informative.
 
 ### A More Considered Approach In Practice
 
