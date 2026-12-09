@@ -16,4 +16,4 @@ The master copy of how Story Residential works: brand, writing rules and workflo
 
 ## Files
 
-- `brand.md`: the Story brand (overview, voice, color, type, logos, photography, AI disclosure, Instagram).
+- `brand-guide.md`: the Story brand (overview, voice, color, type, logos, photography, AI disclosure, Instagram).
