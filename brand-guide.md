@@ -5,7 +5,7 @@ This file is the source of truth for Story's brand. If anything else disagrees w
 
 Sections marked **Work In Progress** are not final. Ask Tony before relying on them.
 
-**The other guides:** layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md).
+**The other guides:** full writing rules live in [writing-guide.md](writing-guide.md). Layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md).
 
 ---
 
@@ -117,6 +117,8 @@ There are a lot of real estate agents out there. We know how difficult it is to 
 ## 2. Voice
 
 **Describe. Don't sell.** Write with enough character to be remembered, and enough restraint to be believed.
+
+This is the summary. The full writing rules (V5, Romeo, The Story Thread, fact sources, banned words and Instagram captions) live in [writing-guide.md](writing-guide.md). Read it before any writing task.
 
 ### Three AI Voice Filters
 
