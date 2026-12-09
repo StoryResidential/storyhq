@@ -288,31 +288,7 @@ Story discloses AI use when it changes what someone is seeing or relying on.
 
 ## 9. AI Staging
 
-Stage empty rooms with AI to help buyers picture living there. The goal is a home that feels real and individually furnished, never generic staging.
-
-**The idea:** real-feeling interiors, furniture collected over time, natural materials, distinctive objects, and honesty about the architecture.
-
-### How Rooms Get Furnished
-
-- **Layout first.** The most natural use of the room. Clear paths. Never use furniture to hide a room's real size.
-- **Then one memorable detail,** such as a colored chair, a street photograph or a sculptural side table. Everything else supports it.
-- **Mix designers and periods,** so the room looks collected over time.
-- **Wall art** leads with photography and abstract work: street scenes, local landmarks from an unexpected angle, color fields. Screenprints, textile art, vintage exhibition posters, wall reliefs and Japanese woodblock prints rotate in as accents. Never a matching set.
-- **Pottery and ceramics** are handmade or vintage-inspired, placed selectively.
-- **Vary the look** from home to home. Every view of the same listing stays consistent.
-- **No draped throws** over furniture.
-- **TVs and cables.** Remove TVs wherever possible and hang artwork in their place, sized to the wall. Remove loose cables and cords, such as chargers, power strips and cables hanging from TVs and lamps. Leave wall mounts, outlets, niches and fixed wiring as they are.
-
-### What Never Changes
-
-- Furnish the room as it appears in the photographer's original photo. A redesign or renovation idea is a separate image, clearly labeled as a concept.
-- Walls, windows, doors, floors, finishes, fixtures and views stay exactly as they are.
-- Camera angle, framing and natural light stay the same.
-- Only add removable things: furniture, rugs, lighting, art and objects.
-
-**Two market directions (Work In Progress, studies only):**
-- Jersey City: more collected and expressive. An occasional instrument or room-scaled speakers where the room suits them, with a mix of photography and paintings.
-- Hoboken: calmer and easy to picture living in, but never plain. One distinctive piece in a practical layout.
+AI staging rules live in their own file: [ai-staging-guide.md](ai-staging-guide.md). Read it before every staging run. The badge and disclosure rules are in section 8 above.
 
 ---
 
