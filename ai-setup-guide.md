@@ -29,7 +29,7 @@ How to point every AI Story uses at the rules in this repository, and what to do
 - **When rules change:** nothing to do.
 
 ```
-For any Story Residential work, read the current rules from GitHub first. Never work from memory, Notion, Obsidian or older copies.
+For any Story Residential work, read the current rules from GitHub first. Never work from memory or older copies kept anywhere else.
 
 Always read: https://raw.githubusercontent.com/StoryResidential/storyhq/main/brand-guide.md
 For writing: https://raw.githubusercontent.com/StoryResidential/storyhq/main/writing-guide.md
