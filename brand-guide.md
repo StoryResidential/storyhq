@@ -123,8 +123,8 @@ This is the summary. The full writing rules (V5, Romeo, The Story Thread, fact s
 ### Three AI Voice Filters
 
 1. **V5 AI Voice Filter:** the basic rules every piece of writing goes through. Say what's actually there in plain, specific language; each sentence tells the reader something useful. If the filters conflict, V5 wins.
-2. **Romeo AI Voice Filter:** sets the tone once V5 is met. Calm, confident and a little literary. Let details make the point; end on something observed rather than a sales line.
-3. **The Story Thread:** now and then, words from the world of books (chapter, library, index, edition, volume), used sparingly and only where they fit. Never a pun on "Story".
+2. **Romeo AI Voice Filter:** a literary layer, used only when Tony asks for it (plus one light touch in Instagram feed captions). Calm, confident and a little literary. Let details make the point; end on something observed rather than a sales line.
+3. **The Story Thread:** only when Tony asks for it. Now and then, words from the world of books (chapter, library, index, edition, volume), used sparingly and only where they fit. Never a pun on "Story".
 
 ### The Story Client
 
