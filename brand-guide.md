@@ -5,6 +5,8 @@ This file is the source of truth for Story's brand. If anything else disagrees w
 
 Sections marked **Work In Progress** are not final. Ask Tony before relying on them.
 
+**The other guides:** layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md).
+
 ---
 
 ## 1. Overview
@@ -188,18 +190,7 @@ Three free Google fonts.
 | DM Serif Display | Usually Italic, tracking −35 (Figma −3.5%) | Website display headlines only, used rarely. |
 | Lexend Zetta | Regular, always all caps, tracking −150 (Figma −15%) | Short labels only, never sentences. Replaces Calder. |
 
-| Style | Font | Size (pt) | Use |
-|---|---|---|---|
-| Display-30 | DM Serif Display Italic | 30 | Website display, rarely |
-| Display-24 | DM Serif Display Italic | 24 | Website display, rarely |
-| Heading-18 | Host Grotesk Bold | 18 | Page titles and section heads |
-| Subheading-12 | Host Grotesk Bold | 12 | H3 and labels |
-| Body-12 | Host Grotesk Regular | 12 | Paragraphs |
-| Small-10 | Host Grotesk Regular | 10 | Sources, footnotes, legal |
-| Caps-13 | Lexend Zetta Regular | 13 | Hero subline |
-| Caps-12 | Lexend Zetta Regular | 12 | Nav, listing labels, menu overlay |
-
-**ALL CAPS:** only in Lexend Zetta labels. Nowhere else. Use Bold and Regular for hierarchy instead.
+**Type sizes and hierarchy** (including the ALL CAPS rule) are in [design-guide.md](design-guide.md).
 
 **Tracking in Figma:** divide the Adobe number by 10 and type the % sign (−25 = −2.5%).
 
@@ -224,28 +215,13 @@ Exact SVG conversions of the original Illustrator files. Never redraw, retype or
 ## 6. Iconography
 
 - Lucide line icons only (lucide.dev), never mixed with another set.
-- **Stroke:** 1.5, round caps and joins, no fill, Lucide's 24 × 24 grid.
-- **Size:** 16 in running UI, 18 to 20 inside icon boxes, 12 to 14 beside small labels.
-- **Color:** Mineshaft by default, Dusty Gray when secondary, Pad Medium for emphasis. Icons inherit the text color.
+- Stroke, sizes and colors are in [design-guide.md](design-guide.md).
 
 ---
 
-## 6a. Design Rules
+## 6a. Design And Layout
 
-- Corners stay subtle: 4px on Instagram feed photos, about 8px on Story slides and cards. No heavy rounding on images or buttons.
-- Burgundy is never the background of a page or large block.
-- Tables use horizontal rules only. No vertical lines, no box around the whole table.
-
-## 6b. Documents And Pages
-
-The look of the Brand Guide. Use it for any Story document, guide, report or internal page.
-
-- Page background Romance. Content sits on Linen cards with a 1px Dawn Pink border.
-- Text Mineshaft. Section labels in Pad Medium, Bold. Dusty Gray for secondary text only.
-- Dividers are 1px hairlines in Mercury or Dawn Pink.
-- Host Grotesk, Regular and Bold only. DM Serif Display only for a rare display headline.
-- Numbered sections (01, 02, 03), each with a small Lucide icon and a hairline above the heading.
-- Calm layouts with generous spacing. Nothing decorative that doesn't carry information.
+All layout and design rules live in [design-guide.md](design-guide.md): type sizes, corners, pages and documents, buttons, tables, icons and Instagram. Read it before any design work.
 
 ---
 
@@ -279,7 +255,7 @@ Calm, slow camera moves. Vertical 4K at 30fps (60fps if possible). Open on the m
 
 Story discloses AI use when it changes what someone is seeing or relying on.
 
-- **AI staging:** before staging, ask the person requesting it once whether to add the AI Staged badge. A batch gets one question, and the answer applies to every photo in it. Wherever a staged photo is published (social media, Compass or the MLS), include the matching unstaged photo from the same camera view in the same post, Story sequence or gallery, next to it where the platform allows. If both can't be shown, publish the unstaged photo only. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
+- **AI staging:** before staging, ask the person requesting it once whether to add the AI Staged badge. A batch gets one question, and the answer applies to every photo in it. A single image gets its own question. Wherever a staged photo is published (social media, Compass or the MLS), include the matching unstaged photo from the same camera view in the same post, Story sequence or gallery, next to it where the platform allows. If both can't be shown, publish the unstaged photo only. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
 - **AI writing:** AI helps draft and edit, and a person always reviews and approves what's published. That doesn't need disclosure. Disclose when AI created the substance of a piece with minimal human writing or judgment.
 - **AI Staged badge:** microchip with "AI" inside, Linen ground, Mineshaft mark. When used, bottom-left of the photo, at 5% of the photo's shorter side and 3% in from the edges. File: Story-AI-Staged-Badge.svg.
 - **Human Made badge:** fingerprint. Website only, never on social media or property photos. Blurs below about 40px. File: Story-Human-Made-Badge.svg.
@@ -292,34 +268,6 @@ AI staging rules live in their own file: [ai-staging-guide.md](ai-staging-guide.
 
 ---
 
-## 10. Instagram (Work In Progress)
-
-The feed layout and story templates are still being finalized in Figma, so these specs may change. The Figma Spec Sheet governs exact placement.
-
-- **Feed** is the Story Portfolio: sold properties only.
-- **Stories** carry new listings and open houses.
-- **Reels** are for reaching people who don't follow Story yet.
-- No more than one listing per day.
-- The cover image (slide 1) of a feed carousel has no Linen border.
-- The feed layout (Logo Below or Logo On Photo) is still undecided. Tony and Padraic decide together. Never call either layout a "band".
-- The "IG — Feed+Stories" Figma file is the master for how Story's Instagram images look.
-- Finished feed tiles are saved in an "IG-FEED-1080x1440" folder inside the listing's photo folder.
-
-| What | How it should look |
-|---|---|
-| Feed post size | 1080 × 1440 px |
-| Story size | 1080 × 1920 px |
-| Frame | Every photo sits inside a 30 px Linen frame |
-| Photo corners | Rounded slightly, 4 px |
-| Feed, Logo Below layout | Photo 1020 × 1290 px. Underneath, a 120 px Linen strip holds the STORY logo in Pad Dark. |
-| Feed, Logo On Photo layout | Photo fills the frame at 1020 × 1380 px. White STORY logo near the bottom. |
-| Stories | Always Logo On Photo. Photo 1020 × 1860 px with the white STORY logo near the bottom. |
-| STORY logo | 135 × 30 px, centered. White logo gets a soft shadow (black at 35%, 1 px down, 8 px blur). |
-| Ceiling shade (optional) | #1E1814 at 15% across the top, fading out halfway down. Only on wide room shots with bare ceilings. |
-| AI-staged photos | AI Staged badge in the bottom-left corner (see section 8). |
-
----
-
-## 11. Agent Branding (Work In Progress)
+## 10. Agent Branding (Work In Progress)
 
 Not decided yet. Until it is, check with Tony before using Story branding in agent materials. Agents are free to build their own brands.
