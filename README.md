@@ -16,4 +16,5 @@ The master copy of how Story Residential works: brand, writing rules and workflo
 
 ## Files
 
-- `brand-guide.md`: the Story brand (overview, voice, color, type, logos, photography, AI disclosure, Instagram).
+- `brand-guide.md`: the Story brand (overview, voice, color, type, logos, design rules, photography, AI disclosure, Instagram).
+- `skills/story-brand/`: the skill that tells any AI to read brand-guide.md before Story work. Install it from this folder.
