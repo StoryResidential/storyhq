@@ -22,7 +22,7 @@ How to point every AI Story uses at the rules in this repository, and what to do
 
 ---
 
-## ChatGPT (Hal And Anyone Else)
+## ChatGPT
 
 - **Setup:** paste the text below into Settings › Personalization › Custom Instructions. On a shared Story account, a Project or Custom GPT works too: paste it into its instructions.
 - Web browsing must be on, so it can open the links.
