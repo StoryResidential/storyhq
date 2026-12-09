@@ -55,6 +55,11 @@ td:first-child{color:var(--ink);font-weight:700}
 .swb p{margin:0;color:var(--body)}
 .copy{background:none;border:0;color:var(--gray);cursor:pointer;font:inherit;padding:4px 0}
 .copy:hover,.copy.done{color:var(--padm)}
+.prompt{position:relative;margin:12px 0}
+.prompt pre{background:#FFFDFA;border:1px solid #F0E9E0;border-radius:4px;padding:44px 16px 16px;margin:0;white-space:pre-wrap;word-break:break-word;font:13px/1.5 'Host Grotesk',sans-serif;color:#333333}
+.prompt code{font:inherit}
+.copy.pbtn{position:absolute;top:10px;right:10px;background:#999999;color:#FFFDFA;border-radius:2px;padding:4px 12px}
+.copy.pbtn:hover,.copy.pbtn.done{background:#5B3038;color:#FFFDFA}
 code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);border-radius:4px;padding:0 5px}
 .foot{background:var(--linen);border-top:1px solid var(--dawn);padding:24px 0;color:var(--gray);font-size:11px}
 @media(max-width:960px){.swatches{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -111,6 +116,7 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     if(!card)newCard();
     card.appendChild(el);
   }
+  document.querySelectorAll('#guide pre').forEach(pre=>{const w=document.createElement('div');w.className='prompt';pre.parentNode.insertBefore(w,pre);w.appendChild(pre);const b=document.createElement('button');b.className='copy pbtn';b.type='button';b.textContent='Copy';b.dataset.c=pre.innerText.trim();w.appendChild(b);});
   lucide.createIcons();
   document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const o=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied';b.classList.add('done')}catch(e){}setTimeout(()=>{b.textContent=o;b.classList.remove('done')},1200)});
 }).catch(()=>{document.getElementById('guide').textContent='Could not load brand-guide.md.';});
