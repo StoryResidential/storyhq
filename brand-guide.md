@@ -39,7 +39,7 @@ Story is a family-run, Hoboken-based real estate advisory helping people buy, se
 
 - **Experience:** family-run, working in the same communities since 1995.
 - **Local judgment:** knowing what comparable homes actually sold for, which repairs are worth doing before listing, and what a home will really cost to carry.
-- **Honest presentation:** homes shown accurately at their best. AI staging is always disclosed, with the original photo beside it.
+- **Honest presentation:** homes shown accurately at their best. On the MLS, AI staging is disclosed, with the original photo beside it.
 - **Track record:** more than $2 billion in sales, and the #1 Compass team in New Jersey by closed sales from 2022 to 2025. In the 2026 RealTrends rankings, the #1 large team in Hoboken and #7 in New Jersey by sales volume.
 
 ### How The Brand Behaves
@@ -116,7 +116,7 @@ There are a lot of real estate agents out there. We know how difficult it is to 
 
 **Describe. Don't sell.** Write with enough character to be remembered, and enough restraint to be believed.
 
-### Three Filters
+### Three AI Voice Filters
 
 1. **V5 AI Voice Filter:** the basic rules every piece of writing goes through. Say what's actually there in plain, specific language; each sentence tells the reader something useful. If the filters conflict, V5 wins.
 2. **Romeo AI Voice Filter:** sets the tone once V5 is met. Calm, confident and a little literary. Let details make the point; end on something observed rather than a sales line.
@@ -124,9 +124,9 @@ There are a lot of real estate agents out there. We know how difficult it is to 
 
 ### The Story Client
 
-An educated, financially established professional or household. They see property as both a significant financial asset and a place where life happens. Often very busy, used to informed decisions, looking for knowledgeable people they can trust. They appreciate quality, thoughtful presentation, clear communication and competence.
+An educated, financially established professional or household. They are predominantly in technology or finance. They see property as both a significant financial asset and a place where life happens. Often very busy, used to informed decisions, looking for knowledgeable people they can trust. They appreciate quality, thoughtful presentation, clear communication and competence.
 
-They don't need to be impressed. They need to feel confident they're making the right decision.
+They don't need or want to be impressed by excessive sales language. They need to feel confident they're making the right decision and working with competent people.
 
 Before writing, ask: what can Story explain that Zillow and Redfin can't?
 
@@ -145,7 +145,6 @@ Before writing, ask: what can Story explain that Zillow and Redfin can't?
 - Hype, aggressive calls to action and jargon.
 - Em dashes, lists of three for rhythm, and piled-up adjectives.
 - Invented statistics, rankings, credentials or local observations.
-- Romanticizing ordinary details.
 - Slogans on the name: "Your story begins here", "Let us help you write your next chapter", "Every home has a story to tell", "Turning the page".
 
 **Preferred terms:** "Since 1995" (not "thirty years"). "Hudson Waterfront" (not "Gold Coast").
@@ -234,7 +233,7 @@ Exact SVG conversions of the original Illustrator files. Never redraw, retype or
 ## 6a. Design Rules
 
 - Corners stay subtle: 4px on Instagram feed photos, about 8px on Story slides and cards. No heavy rounding on images or buttons.
-- Burgundy is never the background of a button.
+- Burgundy is never the background of a page or large block.
 - Tables use horizontal rules only. No vertical lines, no box around the whole table.
 
 ## 6b. Documents And Pages
@@ -259,22 +258,20 @@ The look of the Brand Guide. Use it for any Story document, guide, report or int
 
 Only the really strong shots. Lead with the money shot.
 
-- Skip stairs. They're rarely the money shot.
 - Skip bathrooms unless they're truly exceptional.
 - Skip super-wide drone shots.
 - Include the building exterior unless it's a really bad shot.
-- Never crop through framed art or similar features at the edge.
 
 The full listing on the MLS and Compass still shows every room.
 
 ### Photo Style
 
-- **Listing photos** (MLS, Compass, listing pages): natural, honest color and light. No grain, film effects or heavy filters.
+- **Listing photos** (MLS, Compass, listing pages): natural color and light. No heavy filters.
 - **Brand and editorial imagery:** the film look is allowed: black-and-white 120 film mixed with color, slight desaturation, softer sharpness and contrast, grain, and motion-blur city shots.
 
 ### Video Style
 
-Calm, slow camera moves. Vertical 4K at 30fps. Open on the money shot. Clips of 1 to 3 seconds, Reels of 10 to 15 seconds. Clean cuts, natural color, and large, minimal on-screen text.
+Calm, slow camera moves. Vertical 4K at 30fps (60fps if possible). Open on the money shot. Clips of 1 to 3 seconds, Reels of 10 to 15 seconds. Clean cuts, natural color, and large, minimal on-screen text.
 
 ---
 
@@ -301,7 +298,7 @@ Stage empty rooms with AI to help buyers picture living there. The goal is a hom
 - **Then one memorable detail,** such as a colored chair, a street photograph or a sculptural side table. Everything else supports it.
 - **Mix designers and periods,** so the room looks collected over time.
 - **Wall art** leads with photography and abstract work: street scenes, local landmarks from an unexpected angle, color fields. Screenprints, textile art, vintage exhibition posters, wall reliefs and Japanese woodblock prints rotate in as accents. Never a matching set. No portraits.
-- **Pottery and ceramics** are handmade or vintage-inspired (Japanese stoneware, Scandinavian studio pieces, Mexican clay), placed selectively.
+- **Pottery and ceramics are handmade or vintage-inspired, placed selectively.
 - **Vary the look** from home to home. Every view of the same listing stays consistent.
 - **No draped throws** over furniture.
 
