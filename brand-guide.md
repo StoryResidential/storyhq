@@ -189,7 +189,7 @@ Three free Google fonts.
 | DM Serif Display | Usually Italic, tracking −35 (Figma −3.5%) | Website display headlines only, used rarely. |
 | Lexend Zetta | Regular, always all caps, tracking −150 (Figma −15%) | Short labels only, never sentences. Replaces Calder. |
 
-| Style | Font | Size | Use |
+| Style | Font | Size (pt) | Use |
 |---|---|---|---|
 | Display-30 | DM Serif Display Italic | 30 | Website display, rarely |
 | Display-24 | DM Serif Display Italic | 24 | Website display, rarely |
@@ -199,6 +199,8 @@ Three free Google fonts.
 | Small-10 | Host Grotesk Regular | 10 | Sources, footnotes, legal |
 | Caps-13 | Lexend Zetta Regular | 13 | Hero subline |
 | Caps-12 | Lexend Zetta Regular | 12 | Nav, listing labels, menu overlay |
+
+**ALL CAPS:** only in Lexend Zetta labels. Nowhere else. Use Bold and Regular for hierarchy instead.
 
 **Tracking in Figma:** divide the Adobe number by 10 and type the % sign (−25 = −2.5%).
 
@@ -226,6 +228,25 @@ Exact SVG conversions of the original Illustrator files. Never redraw, retype or
 - **Stroke:** 1.5, round caps and joins, no fill, Lucide's 24 × 24 grid.
 - **Size:** 16 in running UI, 18 to 20 inside icon boxes, 12 to 14 beside small labels.
 - **Color:** Mineshaft by default, Dusty Gray when secondary, Pad Medium for emphasis. Icons inherit the text color.
+
+---
+
+## 6a. Design Rules
+
+- Corners stay subtle: 4px on Instagram feed photos, about 8px on Story slides and cards. No heavy rounding on images or buttons.
+- Burgundy is never the background of a button.
+- Tables use horizontal rules only. No vertical lines, no box around the whole table.
+
+## 6b. Documents And Pages
+
+The look of the Brand Guide. Use it for any Story document, guide, report or internal page.
+
+- Page background Romance. Content sits on Linen cards with a 1px Dawn Pink border.
+- Text Mineshaft. Section labels in Pad Medium, Bold. Dusty Gray for secondary text only.
+- Dividers are 1px hairlines in Mercury or Dawn Pink.
+- Host Grotesk, Regular and Bold only. DM Serif Display only for a rare display headline.
+- Numbered sections (01, 02, 03), each with a small Lucide icon and a hairline above the heading.
+- Calm layouts with generous spacing. Nothing decorative that doesn't carry information.
 
 ---
 
@@ -313,6 +334,11 @@ The feed layout and story templates are still being finalized in Figma, so these
 - **Feed** is the Story Portfolio: sold properties only.
 - **Stories** carry new listings and open houses.
 - **Reels** are for reaching people who don't follow Story yet.
+- No more than one listing per day.
+- The cover image (slide 1) of a feed carousel has no Linen border.
+- The feed layout (Logo Below or Logo On Photo) is still undecided. Tony and Padraic decide together. Never call either layout a "band".
+- The "IG — Feed+Stories" Figma file is the master for how Story's Instagram images look.
+- Finished feed tiles are saved in an "IG-FEED-1080x1440" folder inside the listing's photo folder.
 
 | What | How it should look |
 |---|---|
