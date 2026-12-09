@@ -2,7 +2,7 @@
 
 Owner: Anthony Torsiello. Only Tony or Padraic approves changes.
 
-**The one place for how Story writes.** Any AI (Claude, Hal or anyone else) reads this file before writing or editing Story copy. Colors, fonts, design and the approved About Story copy live in [brand-guide.md](brand-guide.md).
+**The one place for how Story writes.** Any AI (Claude, ChatGPT, Muse or anyone else) reads this file before writing or editing Story copy. Colors, fonts, design and the approved About Story copy live in [brand-guide.md](brand-guide.md).
 
 ---
 

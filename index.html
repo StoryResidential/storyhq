@@ -93,7 +93,7 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     if(el.tagName==='H2'){
       n++;let title=el.textContent.replace(/^\d+[a-z]?\.\s*/,'');
       const wip=/\(Work In Progress\)/i.test(title);title=title.replace(/\s*\(Work In Progress\)/i,'');
-      fold=document.createElement('details');fold.className='fold';if(n===1)fold.open=true;
+      fold=document.createElement('details');fold.className='fold';
       fold.innerHTML=`<summary><div class="t"><span class="ibox"><i data-lucide="${icon(title)}"></i></span><span class="sn">${String(n).padStart(2,'0')}</span><span>${title}</span>${wip?'<span class="tag">Work In Progress</span>':''}</div><i data-lucide="chevron-down" class="chev"></i></summary>`;
       body=document.createElement('div');body.className='fb';fold.appendChild(body);out.appendChild(fold);card=null;continue;
     }
