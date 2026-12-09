@@ -50,7 +50,8 @@ If a file can't be opened, say so and stop.
 Before helping with Story Residential work, open and follow these rules: https://raw.githubusercontent.com/StoryResidential/storyhq/main/brand-guide.md
 For writing, also follow: https://raw.githubusercontent.com/StoryResidential/storyhq/main/writing-guide.md
 For design, also follow: https://raw.githubusercontent.com/StoryResidential/storyhq/main/design-guide.md
-If you can't open a link, tell me.
+For AI staging, also follow: https://raw.githubusercontent.com/StoryResidential/storyhq/main/ai-staging-guide.md
+If you can't open a link, say so and stop.
 ```
 
 ---
