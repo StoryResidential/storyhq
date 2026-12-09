@@ -106,7 +106,7 @@ The feed layout and story templates are still being finalized in Figma, so these
 
 ## AI Badges
 
-- **Always ask before adding the AI Staged badge.** Before AI staging, ask the person requesting it whether they want the badge. Some images need to go out with no badge, so never add it by default. Ask once per batch; the answer applies to every photo in it.
+- **Always ask before adding the AI Staged badge.** Before AI staging, ask the person requesting it whether they want the badge. Some images need to go out with no badge, so never add it by default. For a batch of images, ask once; the answer applies to every photo in that batch. For a single image, ask for that image.
 - **AI Staged badge:** microchip with "AI" inside. When used, it sits bottom-left on the staged photo only, never on the matching original. Size, placement and file are in brand-guide.md section 8 and ai-staging-guide.md step 6.
 - **Human Made badge:** fingerprint. Website only, never on social media or property photos.
 
