@@ -68,6 +68,7 @@ td:first-child{color:var(--ink);font-weight:700}
 .lprev{height:110px;background:#F0E9E0;border-radius:4px;display:grid;place-items:center;padding:16px}
 .lprev.dark{background:#999999}
 .lprev img{max-width:100%;max-height:72px}
+.lprev.badge img{max-height:64px}
 .copy.pbtn{position:absolute;top:10px;right:10px;background:#999999;color:#FFFDFA;border-radius:2px;padding:4px 12px}
 .copy.pbtn:hover,.copy.pbtn.done{background:#5B3038;color:#FFFDFA}
 code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);border-radius:4px;padding:0 5px}
@@ -128,7 +129,7 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
   }
   document.querySelectorAll('#guide details.fold').forEach(f=>{const t=f.querySelector('summary').textContent.toLowerCase();
     if(t.includes('iconography'))f.querySelectorAll('code').forEach(c=>{const n=c.textContent.trim();if(/^[a-z0-9-]+$/.test(n)){const s=document.createElement('span');s.className='ichip';s.innerHTML='<i data-lucide="'+n+'"></i><span>'+n+'</span>';c.replaceWith(s);}});
-    if(t.includes('logos')){const links=[...f.querySelectorAll('a[href$=".svg"]')];if(links.length){const g=document.createElement('div');g.className='lgrid';links.forEach(a=>{const href=a.getAttribute('href');const name=href.split('/').pop();const tile=document.createElement('a');tile.className='ltile';tile.href=href;tile.download=name;tile.title='Download '+name;tile.innerHTML='<span class="lprev'+(/white/.test(name)?' dark':'')+'"><img src="'+href+'" alt=""></span><span>'+name+'</span>';g.appendChild(tile);});(f.querySelector('.fb')||f).appendChild(g);}}
+    if(t.includes('logos')||t.includes('ai disclosure')){const links=[...f.querySelectorAll('a[href$=".svg"]')];if(links.length){const g=document.createElement('div');g.className='lgrid';links.forEach(a=>{const href=a.getAttribute('href');const name=href.split('/').pop();const tile=document.createElement('a');tile.className='ltile';tile.href=href;tile.download=name;tile.title='Download '+name;tile.innerHTML='<span class="lprev'+(/white/.test(name)?' dark':'')+(/Badge/.test(name)?' badge':'')+'"><img src="'+href+'" alt=""></span><span>'+name+'</span>';g.appendChild(tile);});(f.querySelector('.fb')||f).appendChild(g);}}
   });
   document.querySelectorAll('#guide a[href$=".svg"]').forEach(a=>a.setAttribute('download',''));
   document.querySelectorAll('#guide pre').forEach(pre=>{const w=document.createElement('div');w.className='prompt';pre.parentNode.insertBefore(w,pre);w.appendChild(pre);const b=document.createElement('button');b.className='copy pbtn';b.type='button';b.textContent='Copy';b.dataset.c=pre.innerText.trim();w.appendChild(b);});

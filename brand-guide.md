@@ -280,13 +280,13 @@ Story discloses AI use when it changes what someone is seeing or relying on.
 
 - **AI staging:** before staging, ask the person requesting it once whether to add the AI Staged badge. A batch gets one question, and the answer applies to every photo in it. A single image gets its own question. Wherever a staged photo is published (social media, Compass or the MLS), include the matching unstaged photo from the same camera view in the same post, Story sequence or gallery, next to it where the platform allows. If both can't be shown, publish the unstaged photo only. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
 - **AI writing:** AI helps draft and edit, and a person always reviews and approves what's published. That doesn't need disclosure. Disclose when AI created the substance of a piece with minimal human writing or judgment.
-- **AI Staged badge:** microchip with "AI" inside, Linen ground, Mineshaft mark. When used, bottom-left of the photo, at 5% of the photo's shorter side and 3% in from the edges. File: Story-AI-Staged-Badge.svg.
+- **AI Staged badge:** microchip with "AI" inside, Linen ground, Mineshaft mark. When used, bottom-left of the photo, at 5% of the photo's shorter side and 3% in from the edges. File: [Story-AI-Staged-Badge.svg](badges/Story-AI-Staged-Badge.svg).
 - **Honest presentation:** show a home accurately at its best, never change what a buyer is relying on.
   - **Fair:** cleaning and decluttering, good light and careful framing, honest color and exposure correction, and AI staging that's disclosed with the original beside it.
   - **Not fair:** hiding or removing defects, changing fixed features, finishes or views, cropping out something a buyer would want to know (a neighboring building, a highway, damage), or describing a space as something it isn't.
   - **The test:** would a buyer who walked in after seeing the photos feel misled? If yes, it's not presentation.
 - **Use AI behind the scenes, be selective in public:** use AI to make internal work faster, from organizing photos to preparing assets. Before publishing AI-assisted images or copy, check that it still looks and sounds like Story. Polish alone isn't a reason to publish something any brokerage could have made.
-- **Human Made badge:** fingerprint. Website only, never on social media or property photos. Blurs below about 40px. File: Story-Human-Made-Badge.svg.
+- **Human Made badge:** fingerprint. Website only, never on social media or property photos. Blurs below about 40px. File: [Story-Human-Made-Badge.svg](badges/Story-Human-Made-Badge.svg).
 
 ---
 
