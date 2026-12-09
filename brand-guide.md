@@ -5,7 +5,7 @@ This file is the source of truth for Story's brand. If anything else disagrees w
 
 Sections marked **Work In Progress** are not final. Ask Tony before relying on them.
 
-**The other guides:** full writing rules live in [writing-guide.md](writing-guide.md). Layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md).
+**The other guides:** full writing rules live in [writing-guide.md](writing-guide.md). Layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md). How to set up Claude, ChatGPT and Muse to read all of this: [ai-setup-guide.md](ai-setup-guide.md).
 
 ---
 
