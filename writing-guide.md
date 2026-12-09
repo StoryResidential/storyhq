@@ -295,7 +295,7 @@ The Story Thread is a writing device only. It does not set rules for visual iden
 
 ## Retired Sources (Don't Use)
 
-Master Narrative, Master Narrative V2, Story Advisory drafts, the StoryHQ Library (Copy Library), V4 Story Voice Filter, and the Notion and Obsidian copies of these writing rules. Use them only if Tony asks.
+Master Narrative, Master Narrative V2, Story Advisory drafts, the StoryHQ Library (Copy Library), V4 Story Voice Filter, and any older copy of these rules kept anywhere else. Use only the files in this repository.
 
 ---
 
