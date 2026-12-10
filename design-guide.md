@@ -8,14 +8,16 @@ Sections marked **Work In Progress** are not final. Ask Tony before relying on t
 
 ---
 
-## Type Sizes
+## Type Sizes (Screens)
+
+For websites, intranet pages and on-screen documents. Print documents have their own scale (see Print Documents).
 
 Sizes are in pt.
 
 | Style | Font | Size (pt) | Use |
 |---|---|---|---|
-| Display-30 | DM Serif Display Italic | 30 | Website display, rarely |
-| Display-24 | DM Serif Display Italic | 24 | Website display, rarely |
+| Display-30 | DM Serif Display, Regular or Italic | 30 | Website display, rarely |
+| Display-24 | DM Serif Display, Regular or Italic | 24 | Website display, rarely |
 | Heading-18 | Host Grotesk Bold | 18 | Page titles and section heads |
 | Subheading-12 | Host Grotesk Bold | 12 | H3 and labels |
 | Body-12 | Host Grotesk Regular | 12 | Paragraphs |
@@ -25,6 +27,7 @@ Sizes are in pt.
 
 - **Intranet (storyresource.info) and agent guides:** Host Grotesk 13pt throughout, headings in Bold.
 - **ALL CAPS:** only in Lexend Zetta labels. Nowhere else. Use Bold and Regular for hierarchy instead.
+- **Italics:** Host Grotesk is never italic. DM Serif Display may be Regular or Italic.
 
 ---
 
@@ -38,9 +41,9 @@ Subtle, never heavy.
 
 ---
 
-## Pages And Documents
+## On-Screen Pages
 
-The look of the Brand Guide. Use it for any Story document, guide, report or internal page.
+The look of the Brand Guide. Use it for on-screen documents, internal pages and artifacts. For anything printed or exported as a PDF to hand to clients, use Print Documents below.
 
 - Background is Romance. Content sits on Linen cards with a 1px Dawn Pink border.
 - Text is Mineshaft. Section labels are Bold. Dusty Gray is for secondary text only.
@@ -49,6 +52,63 @@ The look of the Brand Guide. Use it for any Story document, guide, report or int
 - Numbered sections (01, 02, 03), each with a small Lucide icon and a hairline above the heading.
 - Calm layouts with generous spacing. Nothing decorative that doesn't carry information.
 - Pad Dark is never the background of a whole slide, page or large block.
+
+---
+
+## Print Documents
+
+Guides, reports and handouts that are printed or sent as a PDF.
+
+**The 2027 Story Buyer's Guide is the reference.** Before designing, open every page in [references/buyers-guide-2027/](references/buyers-guide-2027/) and match how those pages are built. The rules below describe it.
+
+### Page
+
+- US Letter, 612 × 792 pt. Linen background.
+- Margins: 48 pt left and right, about 56 pt top.
+- Footer on every page except the cover: Mercury hairline, "Story Residential at Compass" left, page number right, Dusty Gray, 7.5 pt.
+- Each major section starts on a new page. Leave space at the bottom of a page rather than squeeze content in.
+
+### Print Type Scale
+
+| Style | Font | Size (pt) | Use |
+|---|---|---|---|
+| Cover Display | DM Serif Display, Regular or Italic | 32 | Cover title |
+| Brand Display | DM Serif Display, Regular or Italic | 22 | Brand blocks such as "A More Considered Approach" |
+| Label | Lexend Zetta Regular | 7 | Pad Dark, above every page heading |
+| Page Heading | Host Grotesk Bold | 22 | One per page |
+| Section Heading | Host Grotesk Bold | 14.5 | Sections within a page |
+| Lead | Host Grotesk Regular | 12, 16.5 leading | First paragraph under a page heading |
+| Body | Host Grotesk Regular | 11, 16 leading | Everything else |
+| Legal | Host Grotesk Regular | 8 | Disclaimers |
+
+### Cover
+
+Full-bleed photo (a strong interior, following the photo rules). A Linen card across the lower third holds the Story | Compass lockup, a Lexend Zetta label, the title in Cover Display and a one-line subtitle. Nothing else.
+
+### Page 2
+
+Welcome text, then an "In This Guide" contents table: section name in Bold, a one-line description, page number in Pad Dark, Mercury hairlines between rows. The disclaimer sits at the bottom in Legal.
+
+### Choose The Shape For The Content
+
+Never default to bullet lists. Match the layout to the content:
+
+- **2 to 4 parallel ideas with short titles:** cards in a 2-up, 3-up or 2 × 2 grid. Romance fill, 1 px Dawn Pink border, Lucide icon top-left, Bold title, body.
+- **Terms with explanations:** a two-column definition table. Bold term column, explanation beside it, Mercury hairlines between rows.
+- **Steps in order:** a vertical timeline. Pad Dark line, outlined number circles, and phase markers (diamond, Lexend Zetta label, Section Heading).
+- **A whole process at a glance:** the roadmap layout.
+- **Long numbered lists:** two columns, numbers in Pad Dark Bold, a Mercury hairline under each item.
+- **Things to gather or confirm:** a list with check icons, in two columns when the items are short.
+- **A checklist the reader fills in:** empty square boxes.
+- **The one point the reader must not miss:** a callout with Dawn Pink fill, an icon, a Bold lead line and body. At most one per page.
+
+### Print Tables
+
+Lexend Zetta column labels, a Pad Dark rule under the header row, Mercury hairlines between rows, and the total row in Bold on Dawn Pink. Horizontal rules only.
+
+### Closing Pages
+
+End with the "A More Considered Approach" block (Dawn Pink panel, the six promises with Lucide icons), then a contact card on Dawn Pink with the agent's headshot, title, phone numbers, email and website.
 
 ---
 
@@ -134,7 +194,24 @@ Screenshots of finished Story work, so you can see the look the rules above desc
 ![Photography](references/guide-photography.jpg)
 ![AI disclosure](references/guide-ai-disclosure.jpg)
 
-### Buyer's Guide
+### Buyer's Guide 2027 (Print Reference)
+
+The full 12-page guide. Use it as the model for every print document.
+
+![Page 1](references/buyers-guide-2027/page-01.jpg)
+![Page 2](references/buyers-guide-2027/page-02.jpg)
+![Page 3](references/buyers-guide-2027/page-03.jpg)
+![Page 4](references/buyers-guide-2027/page-04.jpg)
+![Page 5](references/buyers-guide-2027/page-05.jpg)
+![Page 6](references/buyers-guide-2027/page-06.jpg)
+![Page 7](references/buyers-guide-2027/page-07.jpg)
+![Page 8](references/buyers-guide-2027/page-08.jpg)
+![Page 9](references/buyers-guide-2027/page-09.jpg)
+![Page 10](references/buyers-guide-2027/page-10.jpg)
+![Page 11](references/buyers-guide-2027/page-11.jpg)
+![Page 12](references/buyers-guide-2027/page-12.jpg)
+
+### Buyer's Guide (Earlier Pages)
 
 Roadmap, timeline, numbered list and a clean table with horizontal rules only.
 

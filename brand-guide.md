@@ -203,8 +203,10 @@ Three free Google fonts. **To download one,** click its name and choose Get Font
 | Font | Setting | Use |
 |---|---|---|
 | [Host Grotesk](https://fonts.google.com/specimen/Host+Grotesk) | Regular and Bold, tracking −25 (Figma −2.5%) | Body, headings and UI. Nearly everything. |
-| [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display) | Usually Italic, tracking −35 (Figma −3.5%) | Website display headlines only, used rarely. |
+| [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display) | Regular or Italic, tracking −35 (Figma −3.5%) | Display headlines on the website and in documents (covers, brand blocks). Never body text. |
 | [Lexend Zetta](https://fonts.google.com/specimen/Lexend+Zetta) | Regular, always all caps, tracking −150 (Figma −15%) | Short labels only, never sentences. Replaces Calder. |
+
+**Host Grotesk is never italic.** Use Bold and Regular for hierarchy.
 
 **Type sizes and hierarchy** (including the ALL CAPS rule) are in [design-guide.md](design-guide.md).
 
