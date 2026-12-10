@@ -16,9 +16,21 @@ How to point every AI Story uses at the rules in this repository, and what to do
 
 ## Claude
 
-- **Setup:** add the story-brand skill from this repository's `skills/story-brand` folder.
-- **Turn off** the older story-residential-design and story-residential-writing skills. They point to old pages.
-- **When rules change:** nothing to do. Start a new conversation and the skill reads the current files.
+- **Setup:** paste the text below into Claude's personal preferences in Settings. On a shared Story account, a Project works too: paste it into the Project's instructions.
+- Web search must be on, so it can open the links.
+- If you already use the story-brand skill from this repository's `skills/story-brand` folder, that does the same job. Turn off the older story-residential-design and story-residential-writing skills. They point to old pages.
+- **When rules change:** nothing to do. Start a new conversation and Claude reads the current files.
+
+```
+For any Story Residential work, read the current rules from GitHub first. Never work from memory or older copies kept anywhere else.
+
+Always read: https://raw.githubusercontent.com/StoryResidential/storyhq/main/brand-guide.md
+For writing: https://raw.githubusercontent.com/StoryResidential/storyhq/main/writing-guide.md
+For design: https://raw.githubusercontent.com/StoryResidential/storyhq/main/design-guide.md
+For AI staging: https://raw.githubusercontent.com/StoryResidential/storyhq/main/ai-staging-guide.md
+
+If a file can't be opened, say so and stop.
+```
 
 ---
 
@@ -62,4 +74,4 @@ If a new guide file is added to this repository, three places need its link:
 
 - brand-guide.md (The Other Guides line at the top)
 - the story-brand skill in `skills/story-brand`
-- the ChatGPT and Muse text on this page
+- the Claude, ChatGPT and Muse text on this page
