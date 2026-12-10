@@ -23,4 +23,5 @@ The master copy of how Story Residential works: brand, writing rules and workflo
 - `ai-setup-guide.md`: how to point Claude, ChatGPT and Muse at these rules.
 - `logos/`: the official Story logo SVGs (stacked, wordmark, monogram, side, Story | Compass).
 - `badges/`: the AI Staged and Human Made badge SVGs.
+- `references/`: screenshots of finished Story work, shown in the Visual References section of design-guide.md.
 - `skills/story-brand/`: the skill that tells any AI to read brand-guide.md before Story work. Install it from this folder.
