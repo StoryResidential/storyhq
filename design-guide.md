@@ -119,3 +119,50 @@ The feed layout and story templates are still being finalized in Figma, so these
 
 - Every Story design has a real design file in Figma or Adobe Express, not a layout that exists only in code.
 - The Figma file "IG — Feed+Stories" is the master for how Instagram images look.
+
+## Visual References
+
+Screenshots of finished Story work, so you can see the look the rules above describe. They show the look only. If a screenshot and a written rule disagree, the written rule wins (some older screenshots show outdated wording, such as the AI badge text).
+
+### Story Guide Pages
+
+![Guide overview](references/guide-overview.jpg)
+![Color](references/guide-color.jpg)
+![Type](references/guide-type.jpg)
+![Logos](references/guide-logos.jpg)
+![Icons](references/guide-icons.jpg)
+![Photography](references/guide-photography.jpg)
+![AI disclosure](references/guide-ai-disclosure.jpg)
+
+### Buyer's Guide
+
+Roadmap, timeline, numbered list and a clean table with horizontal rules only.
+
+![Roadmap](references/buyers-guide-roadmap.jpg)
+![Timeline](references/buyers-guide-timeline.jpg)
+![Numbered list](references/buyers-guide-numbered-list.jpg)
+![Table](references/buyers-guide-table.jpg)
+
+### The Deep Dive
+
+Data pages: header, table and calculator.
+
+![Header](references/deep-dive-header.jpg)
+![Table](references/deep-dive-table.jpg)
+![Calculator](references/deep-dive-calculator.jpg)
+
+### Explainers
+
+![Cards](references/explainer-cards.jpg)
+![Demos](references/explainer-demos.jpg)
+![Slider](references/explainer-slider.jpg)
+![Code box](references/explainer-code-box.jpg)
+
+### Website (Work In Progress)
+
+Website mockups. Gray boxes and gray buttons are placeholders, not final colors. Areas marked WIP are not settled.
+
+![Homepage](references/website-homepage.jpg)
+![Buying with Story](references/website-buying-with-story.jpg)
+![Agent page](references/website-agent-page.jpg)
+![Filter](references/website-filter.jpg)
