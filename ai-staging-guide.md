@@ -73,7 +73,8 @@ After palette 12, start again at 1.
 | Property | Palette | Date |
 |---|---|---|
 | 82 Madison Street, Hoboken | 1 Webster Green | December 10, 2026 |
-| Next property | 2 | |
+| 2 Constitution Court, Hoboken | 2 Harbor | December 10, 2026 |
+| Next property | 3 | |
 
 ## 02 / Original furniture designers
 
