@@ -307,6 +307,24 @@ Images are third-party product/reference photos, for internal moodboarding, not 
 
 [https://www.hermes.com/us/en/category/home/furniture-and-lighting/](https://www.hermes.com/us/en/category/home/furniture-and-lighting/)
 
+## 08 / Story Staging Examples
+
+Finished Story AI staging that hits the look. Match this feel: warm natural materials, a few strong pieces, real architecture left alone, soft daylight, and nothing cluttered. These show the look only. The written rules above still win, and the badge question still applies to every new image.
+
+<div class="sgrid">
+<img src="references/staging/927-hudson-st-living-room.jpg" alt="927 Hudson Street, living room" width="280">
+<img src="references/staging/1110-park-ave-bedroom.jpg" alt="1110 Park Avenue, bedroom" width="280">
+<img src="references/staging/1110-park-ave-dining.jpg" alt="1110 Park Avenue, dining" width="280">
+<img src="references/staging/266-barrow-st-dining.jpg" alt="266 Barrow Street, dining" width="280">
+<img src="references/staging/1037-park-ave-living-room.jpg" alt="1037 Park Avenue, living room" width="280">
+<img src="references/staging/10-provost-st-living-kitchen.jpg" alt="10 Provost Street, living and kitchen" width="280">
+<img src="references/staging/632-garden-st-kitchen.jpg" alt="632 Garden Street, kitchen" width="280">
+<img src="references/staging/29-columbia-terrace-living-room.jpg" alt="29 Columbia Terrace, living room" width="280">
+<img src="references/staging/926-willow-ave-living-room.jpg" alt="926 Willow Avenue, living room" width="280">
+<img src="references/staging/1030-hudson-st-living-room.jpg" alt="1030 Hudson Street, living room" width="280">
+<img src="references/staging/1125-maxwell-ln-living-room.jpg" alt="1125 Maxwell Lane, living room" width="280">
+</div>
+
 ## Market studies / In progress
 
 These are creative directions to compare, not standing market rules. Let the actual room and property lead. Neither study changes the accuracy, disclosure, or original-pairing requirements.

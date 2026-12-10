@@ -294,6 +294,22 @@ Story discloses AI use when it changes what someone is seeing or relying on.
 
 AI staging rules live in their own file: [ai-staging-guide.md](ai-staging-guide.md). Read it before every staging run. The badge and disclosure rules are in section 8 above.
 
+The look we're after:
+
+<div class="sgrid">
+<img src="references/staging/927-hudson-st-living-room.jpg" alt="927 Hudson Street, living room" width="280">
+<img src="references/staging/1110-park-ave-bedroom.jpg" alt="1110 Park Avenue, bedroom" width="280">
+<img src="references/staging/1110-park-ave-dining.jpg" alt="1110 Park Avenue, dining" width="280">
+<img src="references/staging/266-barrow-st-dining.jpg" alt="266 Barrow Street, dining" width="280">
+<img src="references/staging/1037-park-ave-living-room.jpg" alt="1037 Park Avenue, living room" width="280">
+<img src="references/staging/10-provost-st-living-kitchen.jpg" alt="10 Provost Street, living and kitchen" width="280">
+<img src="references/staging/632-garden-st-kitchen.jpg" alt="632 Garden Street, kitchen" width="280">
+<img src="references/staging/29-columbia-terrace-living-room.jpg" alt="29 Columbia Terrace, living room" width="280">
+<img src="references/staging/926-willow-ave-living-room.jpg" alt="926 Willow Avenue, living room" width="280">
+<img src="references/staging/1030-hudson-st-living-room.jpg" alt="1030 Hudson Street, living room" width="280">
+<img src="references/staging/1125-maxwell-ln-living-room.jpg" alt="1125 Maxwell Lane, living room" width="280">
+</div>
+
 ---
 
 ## 10. Agent Branding (Work In Progress)
