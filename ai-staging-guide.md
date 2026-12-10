@@ -72,7 +72,8 @@ After palette 12, start again at 1.
 
 | Property | Palette | Date |
 |---|---|---|
-| Next property | 1 | |
+| 82 Madison Street, Hoboken | 1 Webster Green | December 10, 2026 |
+| Next property | 2 | |
 
 ## 02 / Original furniture designers
 
