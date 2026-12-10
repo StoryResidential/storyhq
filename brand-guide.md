@@ -5,6 +5,8 @@ This file is the source of truth for Story's brand. If anything else disagrees w
 
 Sections marked **Work In Progress** are not final. Ask Tony before relying on them.
 
+**Don't fill gaps with your own picks.** When these rules leave something open, or two rules seem to conflict, use this file's answer. If it has none, ask Tony before building.
+
 **The other guides:** full writing rules live in [writing-guide.md](writing-guide.md). Layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md). How to set up Claude, ChatGPT and Muse to read all of this: [ai-setup-guide.md](ai-setup-guide.md).
 
 ---
@@ -174,6 +176,8 @@ Before writing, ask: what can Story explain that Zillow and Redfin can't?
 ## 3. Color
 
 Eight colors, and only these eight. Linen is the default ground, Mineshaft the text, Pad Dark the signature.
+
+**Never improvise a color.** Every color in Story work, charts and data graphics included, is one of these eight, used for the job in its row. Backgrounds, chart backgrounds included, are Dawn Pink, Linen or Romance; Mercury is for dividers only. If a request describes a color loosely ("light gray," "warm neutral"), use the palette color whose job fits. If none fits, ask Tony. Before delivering, check every hex in the file against this table.
 
 | Name | Hex | Use |
 |---|---|---|
