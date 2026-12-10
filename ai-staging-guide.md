@@ -19,7 +19,7 @@ Real-feeling interiors, furniture collected over time, natural materials, distin
 - **Make everyday life easy to picture:** Start with the most natural use of the room: a comfortable place to sit and talk, have coffee, read, or eat. Use familiar, correctly scaled anchor pieces and leave clear paths between doors, seating, and adjoining rooms. Keep windows, views, and original architectural details legible; don't use furniture to disguise the room's actual size or layout.
 - **Give the room one memorable detail:** Once the layout works, pick one expressive accent that suits the home: a colored chair, framed black-and-white street photograph, small Judd-inspired side table, or other piece from the reference library. Let the rest support it. This is a starting point, not an all-neutral palette or a checklist of objects. Keep furniture removable and continue to pair each disclosed staged image with the same-angle original when publishing.
 - **Niche Interiors / layout references:** [Modern High-Rise](https://www.nicheinteriors.com/project/modern-high-rise/) for seating that leaves a clear path; [Modern Victorian](https://www.nicheinteriors.com/project/modern-victorian/) for quiet furniture around expressive architecture; [Jackson Square](https://www.nicheinteriors.com/project/jackson-square-san-francisco/) for color and art in a room made for people to spend time together. Borrow the planning principles, not the exact furniture or finishes.
-- **Variety:** Let the room lead, then deliberately change the design references, main furniture silhouettes and materials, palette, and artwork or styling details from one property or concept study to the next. When recent images are available, check that the new room doesn’t repeat the same formula. Keep furnishings consistent across views of the same listing.
+- **Variety:** Let the room lead, then deliberately change the design references, main furniture silhouettes and materials, color palette (section 01a), and artwork or styling details from one property or concept study to the next. When recent images are available, check that the new room doesn’t repeat the same formula. Keep furnishings consistent across views of the same listing.
 - **Wall color in fictional studies:** Rotate wall finishes as well as furnishings. Include clean neutral-white walls in some studies, with neutral daylight so they read white rather than cream or beige. This applies only to invented rooms; never repaint, recolor, or change the finishes in actual listing photos.
 - **No draped throws:** Do not add blankets or throws draped over sofas, chairs, beds, or other furniture. Preserve anything already present in the source photo.
 - **TVs and cables:** Remove TVs wherever possible and hang artwork in their place, sized to the wall. Remove loose cables and cords, such as chargers, power strips and cables hanging from TVs and lamps. Leave wall mounts, outlets, niches and fixed wiring as they are.
@@ -35,6 +35,44 @@ Real-feeling interiors, furniture collected over time, natural materials, distin
 - **Accent wall art:** Screenprints, textile art, vintage exhibition posters, wall reliefs and Japanese woodblock prints rotate in as accents. Never a matching set.
 - **Pottery and ceramics:** Handmade or vintage-inspired, placed selectively.
 - **Overall mood:** Relaxed, thoughtful and individually furnished, never generic or over-styled. Our consistent signature comes from good judgment, not making every home look identical.
+
+## 01a / Color Palettes
+
+**Why:** Left to pick accent colors on its own, AI kept drifting to the same warm orange, terracotta and charcoal in every home, and the same orange abstract artwork kept showing up. Fixed palettes give each property its own color story and keep every AI working the same way.
+
+**Where they come from:** Benjamin Moore Color Trends 2025, 2026 and 2027, and Sherwin-Williams Color of the Year 2026 (Universal Khaki) and 2027 (Celery, from the Curated Harmony palette). Paint companies build these palettes so the colors work together in real rooms. Claude grouped them into four-color sets in December 2026. Hex values are close screen approximations, not exact paint matches.
+
+**How to use them:**
+
+1. Give each new property the next palette in order, and add it to the Palette Log below. Every angle and room in that property uses the same palette.
+2. Walls, floors and finishes in listing photos never change. The palette applies only to what we add: upholstery, rugs, pillows, ceramics, lamps, and wood and metal finishes.
+3. Use the first color for large pieces and rugs, the second for one or two key pieces, and the last two for small pieces and accents.
+4. Art keeps its own colors. Don't match artwork to the palette, and don't reuse the same artwork across rooms.
+5. Put the "Looks Like" words in image prompts, not the paint names. The image model doesn't know paint names.
+6. Don't give a house a signature accent color outside its palette.
+
+| # | Palette | Paint Colors | Hex | Looks Like |
+|---|---|---|---|---|
+| 1 | Webster Green | BM White Down OC-131, Webster Green HC-130, Shakespeare Tan 228, Antique Copper 1169 | #EBE6D7, #65816D, #CBB98D, #9D715A | Warm off-white, muted jade green, golden tan, copper brown |
+| 2 | Harbor | BM Nelson Blue CW-635, Wild Aster 1240, Townsend Harbor Brown HC-64, Durango 2137-30 | #CFD7D1, #E9DAD5, #644644, #655E4F | Pale gray-green, pale pink-beige, deep rosy brown, dark olive-brown |
+| 3 | Silhouette | BM Swiss Coffee OC-45, Silhouette AF-655, First Crush CSP-310, Raindance 1572 | #EEECE1, #58514D, #E9DFD0, #A8B4AB | Warm off-white, charcoal brown, pale cream, soft gray-green |
+| 4 | Pottery | BM Sherwood Tan 1054, Southwest Pottery 048, Narragansett Green HC-157, Batik AF-610 | #B9A284, #986058, #445256, #CDBAB6 | Earthy tan, clay red-brown, dark slate teal, dusty mauve |
+| 5 | Cinnamon Slate | BM Glacier White OC-37, Cinnamon Slate 2113-40, Tissue Pink 1163, Paris Rain 1501 | #ECEAE0, #8A7576, #EEDCCE, #C5C3B1 | Soft off-white, mauve brown, pale peach-pink, light gray-khaki |
+| 6 | Library | BM Sea Salt CSP-95, Ashwood Moss 1484, Chowning's Tan CW-195, Leather Saddle Brown 2100-20 | #D5D0C4, #575952, #A88769, #764F40 | Light greige, dark olive-gray, caramel, saddle brown (color only, not leather) |
+| 7 | Stained Glass | BM Glacier White OC-37, Stained Glass CSP-685, Rosepine 461, Tissue Pink 1163 | #ECEAE0, #45656E, #747F6C, #EEDCCE | Soft off-white, deep blue-teal, muted green, pale peach-pink |
+| 8 | Celery | SW White Flour 7102, Celery 6421, Potentially Purple 6821, Plum Brown 6272 | #F4EFE5, #E0DDBD, #D1CBDF, #4E4247 | Soft white, pale celery green, soft lavender, plum brown |
+| 9 | Kirsch | SW White Flour 7102, Woven Wicker 9104, Kirsch Red 6313, Georgian Bay 6509 | #F4EFE5, #B99974, #974953, #22657F | Soft white, golden wicker beige, deep cherry red, deep blue |
+| 10 | Artichoke | SW White Flour 7102, Cocoon 6173, Artichoke 6179, Cosmos 6528 | #F4EFE5, #726B5B, #7F8266, #8EA9C2 | Soft white, dark olive-taupe, olive green, dusty mid blue |
+| 11 | Universal Khaki | SW Cream and Sugar 9507, Universal Khaki 6150, Garden Gate 6167, Arresting Auburn 6034 | #DDCFB9, #B8A992, #5E5949, #5A3532 | Cream, earthy khaki, dark olive-brown, deep auburn brown |
+| 12 | Lemon | SW White Snow 9541, Lemon Chiffon 6686, Watery 6478, Henna Shade 6326 | #F5F4EE, #F5E5BC, #B4CCC9, #B3675D | Bright white, pale lemon yellow, light aqua, henna red-brown |
+
+After palette 12, start again at 1.
+
+### Palette Log
+
+| Property | Palette | Date |
+|---|---|---|
+| Next property | 1 | |
 
 ## 02 / Original furniture designers
 
@@ -334,7 +372,7 @@ These are creative directions to compare, not standing market rules. Let the act
 ## 09 / Repeatable staging process
 
 1. Open and read the current version of this guide before every Story AI staging run, including standalone requests. If the guide is unavailable, pause staging. Evaluate the photograph: understand the room's architecture, dimensions, finishes, and lighting. For listing sets, review alternate angles and check for existing staged masters for that room and unit before generating anything. Reuse a verified staged master with its exact unstaged counterpart when available.
-2. Select the furniture. Draw from our designer library and choose pieces appropriate for the space.
+2. Select the furniture and the palette. Draw from our designer library and choose pieces appropriate for the space. Take the next color palette from section 01a, log it, and use it for every photo in the property.
 3. Stage the room. Arrange furniture naturally, respecting scale, circulation, and the existing architecture.
 4. Add finishing touches. Scan the entire frame for large blank wall areas and fill each suitable one with a framed photograph, artwork, or mirror. Give every staged living room, bedroom, or study at least one visible portable lamp. Keep both consistent across angles.
 5. Review the result. Compare against the original photograph and check architectural accuracy, furniture proportions, and realism.

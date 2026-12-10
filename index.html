@@ -81,6 +81,14 @@ code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);
 @media(max-width:600px){.swatches{grid-template-columns:minmax(0,1fr)}}
 .fb p img{display:block;max-width:100%;height:auto;margin:12px 0;border:1px solid #F0E9E0;border-radius:4px}
 .fb .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:12px 0}.fb .sgrid img{width:100%;height:auto;border-radius:4px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.pcard{background:var(--linen);border:1px solid var(--dawn);border-radius:var(--r);overflow:hidden}
+.pstrip{display:flex;height:72px;border-bottom:1px solid var(--dawn)}
+.pstrip span{flex:1}
+.pb{padding:14px 16px 16px}
+.pb b{display:block;margin-bottom:8px}.pb .sn{margin-right:8px}
+.prow{display:flex;justify-content:space-between;gap:8px;color:var(--body);font-size:12px;padding:3px 0}
+.prow .copy{font-size:12px;padding:0}
 </style>
 </head>
 <body>
@@ -144,6 +152,25 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
   });
   document.querySelectorAll('#guide a[href$=".svg"]').forEach(a=>a.setAttribute('download',''));
   document.querySelectorAll('#guide pre').forEach(pre=>{const w=document.createElement('div');w.className='prompt';pre.parentNode.insertBefore(w,pre);w.appendChild(pre);const b=document.createElement('button');b.className='copy pbtn';b.type='button';b.textContent='Copy';b.dataset.c=pre.innerText.trim();w.appendChild(b);});
+  const stagingFold=[...document.querySelectorAll('#guide details.fold')].find(f=>f.querySelector('summary').textContent.toLowerCase().includes('ai staging'));
+  if(stagingFold){get('ai-staging-guide.md').then(md=>{
+    const m=md.match(/^## [^\n]*Color Palettes[\s\S]*?(?=^## )/m);if(!m)return;
+    const t=document.createElement('div');t.innerHTML=marked.parse(m[0].replace(/^## [^\n]*\n/,''),{breaks:true});
+    const fb=stagingFold.querySelector('.fb');const wrap=document.createElement('div');wrap.className='fb';
+    let card=null;const nc=()=>{card=document.createElement('div');card.className='card';wrap.appendChild(card);};
+    nc();card.insertAdjacentHTML('afterbegin','<h3>Color Palettes</h3>');
+    for(const el of [...t.children]){
+      if(el.tagName==='TABLE'){const heads=[...el.querySelectorAll('th')].map(x=>x.textContent.trim());
+        if(heads.includes('Hex')){const g=document.createElement('div');g.className='pgrid';
+          el.querySelectorAll('tbody tr').forEach(tr=>{const c=[...tr.children].map(td=>td.textContent.trim());const names=c[2].replace(/^(BM|SW)\s+/,'').split(/,\s*/);const hex=c[3].split(/,\s*/);const brand=c[2].startsWith('SW')?'Sherwin-Williams':'Benjamin Moore';
+            g.insertAdjacentHTML('beforeend','<div class="pcard"><div class="pstrip">'+hex.map(x=>'<span style="background:'+x+'"></span>').join('')+'</div><div class="pb"><b><span class="sn">'+c[0].padStart(2,'0')+'</span>'+c[1]+'</b>'+names.map((n,i)=>'<div class="prow"><span>'+n+'</span><button class="copy" data-c="'+hex[i]+'">'+hex[i]+'</button></div>').join('')+'<div class="prow" style="color:var(--gray)">'+brand+'</div></div></div>');});
+          wrap.appendChild(g);card=null;continue;}
+        const w=document.createElement('div');w.className='table';w.appendChild(el);wrap.appendChild(w);card=null;continue;}
+      if(el.tagName==='H3'){nc();card.appendChild(el);continue;}
+      if(!card)nc();card.appendChild(el);}
+    fb.insertBefore(wrap,fb.firstChild.nextSibling);
+    wrap.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const o=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied';b.classList.add('done')}catch(e){}setTimeout(()=>{b.textContent=o;b.classList.remove('done')},1200)});
+  }).catch(()=>{});}
   lucide.createIcons({attrs:{'stroke-width':1.5}});
   const FB={instagram:'<rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>',linkedin:'<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>',ladder:'<path d="M7 2 5 22"/><path d="M17 2l2 20"/><path d="M6.6 6h10.8"/><path d="M6.2 10h11.6"/><path d="M5.8 14h12.4"/><path d="M5.4 18h13.2"/>'};
   document.querySelectorAll('.ichip').forEach(c=>{const i=c.querySelector('i[data-lucide]');if(i&&FB[i.dataset.lucide])i.outerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'+FB[i.dataset.lucide]+'</svg>';});
