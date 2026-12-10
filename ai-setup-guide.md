@@ -8,9 +8,11 @@ How to point every AI Story uses at the rules in this repository, and what to do
 
 ## How It Works
 
-- The rules live in this GitHub repository: brand-guide.md, writing-guide.md, design-guide.md and ai-staging-guide.md.
-- Each AI is set up once to read those files before Story work.
-- **When a rule changes, change the GitHub file. That's it.** Claude and ChatGPT read the live files, so nobody has to resend anything. Muse is the one exception (see below).
+- All of Story's brand rules are kept in one place online, a shared folder on a website called GitHub.
+- Each AI (Claude, ChatGPT and Muse) is set up one time to go to that folder and read the brand rules before it does any Story work.
+- The rules teach each AI how Story writes, designs, AI-stages photos and works. That way, everything anyone creates looks and sounds like Story, no matter who made it.
+- When a Story rule changes, it only gets changed in that one folder on GitHub. Every AI reads the newest version automatically, so they all stay in sync and up to date.
+- That's it. Nobody has to resend or re-teach anything. Claude and ChatGPT always read the latest rules on their own. Muse is the one exception (see below).
 
 ---
 
