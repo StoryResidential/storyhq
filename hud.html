@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story AI-HUD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--romance:#FFFDFA;--dawn:#F0E9E0;--mercury:#E6E6E6;--body:#5C5C5C;--ink:#333333;--padm:#5B3038;--done:#8FA88A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--romance);color:var(--ink);font:13px/1.55 "Host Grotesk",system-ui,sans-serif;letter-spacing:-.015em}
+a{color:inherit;text-decoration:none}
+.nav{border-bottom:1px solid var(--mercury)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav svg{height:16px;width:auto;display:block}
+.nav a.lk{color:var(--padm);font-size:12px}
+.hero{text-align:center;padding:64px 0 40px}
+.hero h1{font-size:24px;margin:0 0 6px}
+.hero .sub{font-size:16px;font-weight:700;margin:0 auto 16px}
+.hero p{color:var(--body);max-width:620px;margin:0 auto 12px}
+.hero .repo{color:var(--padm);text-decoration:underline dotted;text-underline-offset:3px;font-size:12px}
+.card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;background:var(--dawn);border-radius:4px;padding:16px 20px 22px;transition:background .15s}
+.card:hover{background:#E9DFD2}
+.st{background:var(--done);color:#fff;font-size:11px;border-radius:4px;padding:2px 14px;margin-bottom:12px}
+.ct{font-weight:700;font-size:14px}
+.cd{color:var(--body);font-size:12px;max-width:520px}
+.front{max-width:640px;margin:0 auto}
+.front .ct{font-size:16px}
+.flow{text-align:center;color:var(--body);font-size:12px;padding:20px 0}
+.flow span{display:block;width:1px;height:28px;background:#999;margin:0 auto 8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:80px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="57.24 282.96 317.51 70.48" role="img" aria-label="STORY"><g fill="#000"><path d="M81.98 353.44C94.91 353.44 104.30 346.47 104.30 334.46C104.30 323.45 98.04 318.00 86.33 312.85L81.88 310.83C74.92 307.80 71.99 305.48 71.99 300.33C71.99 295.68 75.42 292.35 80.87 292.35C86.23 292.35 89.26 294.47 91.88 299.01L100.26 293.86C96.12 286.49 89.96 283.06 80.87 283.06C69.46 283.06 61.59 290.33 61.59 300.53C61.59 311.13 67.65 316.18 77.64 320.62L82.19 322.64C89.66 325.97 93.70 328.60 93.70 334.56C93.70 340.21 88.75 343.95 81.78 343.95C73.40 343.95 69.26 339.71 66.03 334.36L57.24 339.20C61.08 346.98 68.96 353.44 81.98 353.44ZM133.30 352.53L143.91 352.53L143.91 293.26L164.30 293.26L164.30 283.87L112.90 283.87L112.90 293.26L133.30 293.26L133.30 352.53ZM206.58 353.44C226.17 353.44 241.93 338.70 241.93 318.20C241.93 297.70 226.17 282.96 206.58 282.96C186.89 282.96 171.14 297.70 171.14 318.20C171.14 338.70 186.89 353.44 206.58 353.44ZM206.58 343.85C192.24 343.85 182.05 332.84 182.05 318.20C182.05 303.56 192.24 292.55 206.58 292.55C220.92 292.55 231.02 303.56 231.02 318.20C231.02 332.84 220.92 343.85 206.58 343.85ZM257.76 352.53L268.46 352.53L268.46 327.09L280.88 327.09L295.73 352.53L307.95 352.53L291.79 325.37C300.17 322.44 305.73 315.88 305.73 305.68C305.73 290.53 294.92 283.87 280.78 283.87L257.76 283.87L257.76 352.53ZM268.46 318.10L268.46 293.26L280.38 293.26C289.37 293.26 294.72 296.79 294.72 305.68C294.72 314.36 289.47 318.10 280.38 318.10L268.46 318.10ZM341.23 352.53L351.93 352.53L351.93 326.68L374.76 283.87L363.75 283.87L350.82 308.61C348.91 312.44 346.68 318.40 346.68 318.40C346.68 318.40 344.46 312.34 342.54 308.61L329.31 283.87L317.30 283.87L341.23 327.39L341.23 352.53Z"/></g></svg><a class="lk" href="./">Open the styled brand guide</a></div></header>
+<main class="wrap">
+<section class="hero">
+<h1>Story AI-HUD</h1>
+<p class="sub">StoryHQ Repo on GitHub</p>
+<p>Every Story brand rule lives in one public GitHub repo. Every AI and person reads from it to keep Story's brand, voice and visuals consistent.</p>
+<a class="repo" href="https://github.com/StoryResidential/storyhq">github.com/StoryResidential/storyhq</a>
+</section>
+<a class="card front" href="https://github.com/StoryResidential/storyhq/blob/main/brand-guide.md"><span class="st">Done</span><span class="ct">brand-guide.md: The Front Door</span><span class="cd">Core brand: voice, color, type, logos, icons, photos, AI disclosure, agent branding. Links to every other guide.</span></a>
+<div class="flow"><span></span>Everyone reads brand-guide.md first</div>
+<section class="grid">
+<a class="card" href="https://github.com/StoryResidential/storyhq/blob/main/writing-guide.md"><span class="st">Done</span><span class="ct">writing-guide.md</span><span class="cd">Full writing rules: V5, Romeo, Story Thread</span></a>
+<a class="card" href="https://github.com/StoryResidential/storyhq/blob/main/ai-staging-guide.md"><span class="st">Done</span><span class="ct">ai-staging-guide.md</span><span class="cd">The full AI staging guide</span></a>
+<a class="card" href="https://github.com/StoryResidential/storyhq/blob/main/design-guide.md"><span class="st">Done</span><span class="ct">design-guide.md</span><span class="cd">Layout rules: corners, tables, buttons, type sizes, Instagram</span></a>
+<a class="card" href="https://github.com/StoryResidential/storyhq/blob/main/ai-setup-guide.md"><span class="st">Done</span><span class="ct">ai-setup-guide.md</span><span class="cd">How to point Claude, ChatGPT and Muse at the rules</span></a>
+<a class="card" href="https://github.com/StoryResidential/storyhq/tree/main/skills/story-brand"><span class="st">Done</span><span class="ct">skills/story-brand</span><span class="cd">Tells any AI to read the guides first</span></a>
+<a class="card" href="https://github.com/StoryResidential/storyhq/blob/main/README.md"><span class="st">Done</span><span class="ct">README.md</span><span class="cd">Rules live here; work stays in Google Workspace. Only Tony or Padraic approves changes.</span></a>
+</section>
+</main>
+</body>
+</html>
