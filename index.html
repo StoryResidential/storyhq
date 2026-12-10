@@ -89,6 +89,21 @@ code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);
 .pb b{display:block;margin-bottom:8px}.pb .sn{margin-right:8px}
 .prow{display:flex;justify-content:space-between;gap:8px;color:var(--body);font-size:12px;padding:3px 0}
 .prow .copy{font-size:12px;padding:0}
+.ex{background:#FFFDFA;border:1px solid #F0E9E0;border-radius:8px;padding:20px 24px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end}
+.ex .exl{font-size:11px;color:#999999;margin-top:8px;text-align:center}
+.ex .exc{display:flex;flex-direction:column;align-items:center}
+.ex .exh{width:100%;font-size:11px;color:#999999;margin:0 0 -8px}
+.ex .box{width:96px;height:72px;background:#F0E9E0;border:1px solid #E6E6E6}
+.ex .btn{display:inline-block;background:#999999;color:#FFFDFA;border-radius:2px;padding:8px 18px;font-weight:700;font-size:12px}
+.ex .bad{background:#43121B}
+.ex .x{color:#999999;font-size:11px}
+.ex table.t{display:table;border-collapse:collapse;min-width:320px;font-size:12px;background:none}.ex table.t thead{display:table-header-group}.ex table.t tbody{display:table-row-group}.ex table.t tr{display:table-row;background:none}.ex table.t th,.ex table.t td{display:table-cell;background:none;color:#333333}
+.ex table.t th{text-align:left;font-weight:700;padding:8px 24px 8px 0;border-bottom:1px solid #333333}
+.ex table.t td{padding:8px 24px 8px 0;border-bottom:1px solid #E6E6E6;font-weight:400}
+.ex .ig{position:relative;background:#FCF7F1;border:1px solid #E6E6E6}
+.ex .ig .ph{position:absolute;background:#999999;border-radius:2px}
+.ex .ig .lg{position:absolute;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.2em;font-weight:700}
+.ex .ic{display:flex;gap:16px;align-items:center}
 </style>
 </head>
 <body>
@@ -150,6 +165,15 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     if(h[0]==='Font'&&h[1]==='Setting'){const g=document.createElement('div');g.className='fgrid';tb.querySelectorAll('tbody tr').forEach(r=>{const n=r.cells[0].textContent.trim();const c=document.createElement('div');c.className='fcard';c.innerHTML='<b></b><div class="fspec" style="'+FS(n)+(/lexend/i.test(n)?';font-size:30px':'')+'">Aa Bb 1995</div>';c.querySelector('b').textContent=n;g.appendChild(c);});const w=tb.closest('.table')||tb;w.parentNode.insertBefore(g,w);}
     if(h[0]==='Style'&&h[1]==='Font'){tb.querySelectorAll('tbody tr').forEach(r=>{const px=parseFloat(r.cells[2].textContent);const s=r.cells[0];s.setAttribute('style',FS(r.cells[1].textContent)+';font-size:'+px+'px;white-space:nowrap');});}
   });
+
+  const EXF=[...document.querySelectorAll('#guide details.fold')].find(f=>f.querySelector('summary').textContent.toLowerCase().includes('design guide'));
+  if(EXF){const EX={
+   'Corners':'<div class="exc"><div class="box" style="border-radius:2px"></div><div class="exl">2px: labels, website buttons</div></div><div class="exc"><div class="box" style="border-radius:4px"></div><div class="exl">4px: photos, feed slides</div></div><div class="exc"><div class="box" style="border-radius:8px"></div><div class="exl">8px: story slides, web cards</div></div>',
+   'Buttons':'<div class="exc"><span class="btn">Contact Us</span><div class="exl">Yes: Dusty Gray, Romance text, 2px</div></div><div class="exc"><span class="btn bad">Contact Us</span><div class="exl">Never: burgundy fill</div></div>',
+   'Tables':'<div><table class="t"><thead><tr><th>Element</th><th>Rule</th></tr></thead><tbody><tr><td>Rules</td><td>Horizontal only</td></tr><tr><td>Vertical lines</td><td>Never</td></tr><tr><td>Box around the table</td><td>Never</td></tr></tbody></table></div>',
+   'Icons':'<div class="ic"><i data-lucide="home" style="width:16px;height:16px;color:#333333"></i><span class="x">16, Mineshaft</span><i data-lucide="map-pin" style="width:20px;height:20px;color:#999999"></i><span class="x">20, Dusty Gray</span><i data-lucide="key" style="width:20px;height:20px;color:#5B3038"></i><span class="x">20, Pad Medium</span></div>',
+   'Instagram':'<div class="exc"><div class="ig" style="width:108px;height:144px"><div class="ph" style="left:3px;top:3px;width:102px;height:129px"></div><div class="lg" style="top:133px;color:#43121B">STORY</div></div><div class="exl">Feed, Logo Below</div></div><div class="exc"><div class="ig" style="width:108px;height:144px"><div class="ph" style="left:3px;top:3px;width:102px;height:138px"></div><div class="lg" style="top:128px;color:#FFFDFA">STORY</div></div><div class="exl">Feed, Logo On Photo</div></div><div class="exc"><div class="ig" style="width:108px;height:192px"><div class="ph" style="left:3px;top:3px;width:102px;height:186px"></div><div class="lg" style="top:176px;color:#FFFDFA">STORY</div></div><div class="exl">Story, Logo On Photo</div></div><div class="exl" style="width:100%;text-align:left">Linen frame around each photo, except the feed cover. Shapes only, not to exact scale.</div>'};
+   EXF.querySelectorAll('h3').forEach(h=>{const k=Object.keys(EX).find(k=>h.textContent.trim().startsWith(k));if(!k)return;const c=h.closest('.card,.tcard')||h;const d=document.createElement('div');d.className='ex';d.innerHTML='<div class="exh">Example</div>'+EX[k];c.parentNode.insertBefore(d,c.nextSibling);});}
   document.querySelectorAll('#guide a[href$=".svg"]').forEach(a=>a.setAttribute('download',''));
   document.querySelectorAll('#guide pre').forEach(pre=>{const w=document.createElement('div');w.className='prompt';pre.parentNode.insertBefore(w,pre);w.appendChild(pre);const b=document.createElement('button');b.className='copy pbtn';b.type='button';b.textContent='Copy';b.dataset.c=pre.innerText.trim();w.appendChild(b);});
   const stagingFold=[...document.querySelectorAll('#guide details.fold')].find(f=>f.querySelector('summary').textContent.toLowerCase().includes('ai staging'));
