@@ -184,7 +184,7 @@ Eight colors, and only these eight. Linen is the default ground, Mineshaft the t
 | Pad Dark | #43121B | Signature burgundy. Logo, accents, small solid blocks, the menu overlay. Never the background of a whole slide or post. |
 | Pad Medium | #5B3038 | Secondary burgundy for accents and hover states beside Pad Dark. |
 | Mineshaft | #333333 | Body text, headings and UI. |
-| Dusty Gray | #999999 | Hairline rules, borders, neutral buttons, captions and short labels. Never body copy. |
+| Dusty Gray | #999999 | Hairline rules, borders, button outlines, captions and short labels. Never body copy. |
 | Mercury | #E6E6E6 | Faint dividers only. Never text. |
 | Dawn Pink | #F0E9E0 | Warm panels, cards and card borders. |
 | Linen | #FCF7F1 | Default page background and the Instagram frame. |

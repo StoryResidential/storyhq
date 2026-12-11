@@ -114,7 +114,8 @@ End with the "A More Considered Approach" block (Dawn Pink panel, the six promis
 
 ## Buttons
 
-- Dusty Gray fill, Romance text, 2px corners.
+- Dawn Pink fill, Mineshaft text, 1px Dusty Gray outline, 2px corners.
+- No dark fills. Romance text on Dusty Gray fails contrast (2.81), so it's no longer used.
 - Never a burgundy fill.
 
 ---
