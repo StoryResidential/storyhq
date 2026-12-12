@@ -9,6 +9,8 @@ Sections marked **Work In Progress** are not final. Ask Tony before relying on t
 
 **The other guides:** full writing rules live in [writing-guide.md](writing-guide.md). Layout and design rules (type sizes, corners, pages, buttons, tables, icons, Instagram) live in [design-guide.md](design-guide.md). AI staging lives in [ai-staging-guide.md](ai-staging-guide.md). How to set up Claude, ChatGPT and Muse to read all of this: [ai-setup-guide.md](ai-setup-guide.md).
 
+For sold-property Instagram Feed briefs, open the current [Instagram Property Briefs skill](https://raw.githubusercontent.com/StoryResidential/storyhq/main/skills/story-instagram-property-briefs/SKILL.md). Ask for the parent folder if it was not supplied.
+
 ---
 
 ## 1. Overview

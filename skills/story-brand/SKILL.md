@@ -15,6 +15,7 @@ Story Residential's brand rules live in one master file. Always read the current
 4. For AI staging, also fetch: https://raw.githubusercontent.com/StoryResidential/storyhq/main/ai-staging-guide.md
 5. Follow them exactly: colors, fonts, logos, layout, photography, Instagram specs, AI disclosure and voice.
 6. If a file can't be reached, say so and stop. Don't fall back on memory.
+7. For sold-property Instagram Feed briefs, open the current [Instagram Property Briefs skill](https://raw.githubusercontent.com/StoryResidential/storyhq/main/skills/story-instagram-property-briefs/SKILL.md). Ask for the parent folder if it was not supplied.
 
 ## Rules
 
