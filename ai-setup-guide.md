@@ -77,3 +77,8 @@ If a new guide file is added to this repository, three places need its link:
 - brand-guide.md (The Other Guides line at the top)
 - the story-brand skill in `skills/story-brand`
 - the Claude, ChatGPT and Muse text on this page
+
+
+## Task-Specific Skills
+
+Claude, ChatGPT and Muse find task-specific skills through the live Brand Guide linked in the setup prompts above. For sold-property Instagram Feed briefs, open the [Instagram Property Briefs skill](https://raw.githubusercontent.com/StoryResidential/storyhq/main/skills/story-instagram-property-briefs/SKILL.md). Open it only for that task, and ask for the parent folder if it was not supplied. Reading the link does not install a skill or grant access to a folder.
