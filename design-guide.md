@@ -178,7 +178,7 @@ The feed layout and story templates are still being finalized in Figma, so these
 
 ## Design Files
 
-- Every Story design has a real design file in Figma or Adobe Express, not a layout that exists only in code.
+- Every Story design has a real design file made in Figma, not a layout that exists only in code.
 - The Figma file "IG — Feed+Stories" is the master for how Instagram images look.
 
 ## Visual References
