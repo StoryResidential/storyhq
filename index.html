@@ -197,7 +197,7 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     for(const el of [...t.children]){
       if(el.tagName==='TABLE'){const heads=[...el.querySelectorAll('th')].map(x=>x.textContent.trim());
         if(heads.includes('Hex')){const g=document.createElement('div');g.className='pgrid';
-          el.querySelectorAll('tbody tr').forEach(tr=>{const c=[...tr.children].map(td=>td.textContent.trim());const names=c[2].replace(/^(BM|SW)\s+/,'').split(/,\s*/);const hex=c[3].split(/,\s*/);const brand=c[2].startsWith('SW')?'Sherwin-Williams':'Benjamin Moore';
+          el.querySelectorAll('tbody tr').forEach(tr=>{const c=[...tr.children].map(td=>td.textContent.trim());const names=c[2].split(/,\s*/).map(n=>n.replace(/^(BM|SW)\s+/,''));const hex=c[3].split(/,\s*/);const hasBM=/(^|,\s*)BM\s/.test(c[2]),hasSW=/(^|,\s*)SW\s/.test(c[2]);const brand=hasBM&&hasSW?'Benjamin Moore and Sherwin-Williams':hasSW?'Sherwin-Williams':'Benjamin Moore';
             g.insertAdjacentHTML('beforeend','<div class="pcard"><div class="pstrip">'+hex.map(x=>'<span style="background:'+x+'"></span>').join('')+'</div><div class="pb"><b><span class="sn">'+c[0].padStart(2,'0')+'</span>'+c[1]+'</b>'+names.map((n,i)=>'<div class="prow"><span>'+n+'</span><button class="copy" data-c="'+hex[i]+'">'+hex[i]+'</button></div>').join('')+'<div class="prow" style="color:var(--gray)">'+brand+'</div></div></div>');});
           wrap.appendChild(g);card=null;continue;}
         const w=document.createElement('div');w.className='table';w.appendChild(el);wrap.appendChild(w);card=null;continue;}

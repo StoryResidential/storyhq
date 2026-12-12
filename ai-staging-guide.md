@@ -38,44 +38,68 @@ Real-feeling interiors, furniture collected over time, natural materials, distin
 
 ## 01a / Color Palettes
 
-**Why:** Left to pick accent colors on its own, AI kept drifting to the same warm orange, terracotta and charcoal in every home, and the same orange abstract artwork kept showing up. Fixed palettes give each property its own color story and keep every AI working the same way.
+**What this is:** A list of ten color sets. Each property we stage gets one set, and everything we add to its rooms (sofas, chairs, rugs, pillows, lamps, vases) is chosen in those colors. The next property gets the next set. This way no two homes in a row look the same.
 
-**Where they come from:** Benjamin Moore Color Trends 2025, 2026 and 2027, and Sherwin-Williams Color of the Year 2026 (Universal Khaki) and 2027 (Celery, from the Curated Harmony palette). Paint companies build these palettes so the colors work together in real rooms. Claude grouped them into four-color sets in December 2026. Hex values are close screen approximations, not exact paint matches.
+**Why we do this:** When an AI picks colors on its own, it keeps falling back on the same few safe choices. Our first list (Version 1, December 10, 2026) fixed the orange problem, but seven of its twelve sets still had a tan, brown, rust or khaki in them, and the staging also kept using walnut furniture and tan or jute rugs. After about a dozen properties, every home looked brown. Version 2 (December 12, 2026) was built to fix that.
+
+**Where the colors come from:**
+
+- Four sets were kept from Version 1. These came from the paint companies' own yearly color collections (Benjamin Moore Color Trends and Sherwin-Williams Color of the Year), which are made so the colors look good together in real rooms. Where one of them had a brown or rust in it, that color was swapped out.
+- Six sets are new. They were made with the free color tool on Made Good Designs (madegooddesigns.com), which suggests colors that go well together. Each color it suggested was then matched to the closest real paint color from Benjamin Moore or Sherwin-Williams, so every color in the list is a paint you could buy. In "Gold and Sky", the tool suggested a dark brown, which was swapped for a navy.
+
+**About the hex codes:** A hex code (like #305789) is the code a computer screen uses to show a color. The codes here are close to each paint color, not exact. Paint on a real wall always looks a little different from a screen, but this is close enough for staging.
 
 **How to use them:**
 
-1. Give each new property the next palette in order, and add it to the Palette Log below. Every angle and room in that property uses the same palette.
-2. Walls, floors and finishes in listing photos never change. The palette applies only to what we add: upholstery, rugs, pillows, ceramics, lamps, and wood and metal finishes.
-3. Use the first color for large pieces and rugs, the second for one or two key pieces, and the last two for small pieces and accents.
-4. Art keeps its own colors. Don't match artwork to the palette, and don't reuse the same artwork across rooms.
-5. Put the "Looks Like" words in image prompts, not the paint names. The image model doesn't know paint names.
-6. Don't give a house a signature accent color outside its palette.
+1. Give each new property the next set in order, and write it in the Palette Log below. Every room and every photo angle in that property uses the same set.
+2. The walls, floors and built-in finishes in listing photos never change. The set only applies to the things we add.
+3. Use the light color for big things like sofas and rugs. Use the main color for one or two important pieces, like a chair or a headboard. Use the accent color only for small things.
+4. Bold colors stay small. Coral, bright teal, golden yellow and periwinkle go on a pillow, a vase or one small chair. A whole sofa in one of these colors is too much for a listing photo.
+5. Art keeps its own colors. Don't match artwork to the set, and don't use the same artwork in more than one room.
+6. When writing the instructions for the image tool, use the plain "Looks Like" words, not the paint names. The image tool doesn't know paint names.
+7. Change the materials too, not just the colors. Switch the wood finish from property to property: pale bleached oak, black-stained wood, painted wood, glossy lacquer, metal or glass. Don't default to walnut or dark wood every time. Rugs should follow the color set too, not default to tan or jute.
+8. Don't give a home a "signature" accent color that isn't in its set.
 
-| # | Palette | Paint Colors | Hex | Looks Like |
+| # | Set | Paint Colors | Hex | Looks Like |
 |---|---|---|---|---|
-| 1 | Webster Green | BM White Down OC-131, Webster Green HC-130, Shakespeare Tan 228, Antique Copper 1169 | #EBE6D7, #65816D, #CBB98D, #9D715A | Warm off-white, muted jade green, golden tan, copper brown |
-| 2 | Harbor | BM Nelson Blue CW-635, Wild Aster 1240, Townsend Harbor Brown HC-64, Durango 2137-30 | #CFD7D1, #E9DAD5, #644644, #655E4F | Pale gray-green, pale pink-beige, deep rosy brown, dark olive-brown |
-| 3 | Silhouette | BM Swiss Coffee OC-45, Silhouette AF-655, First Crush CSP-310, Raindance 1572 | #EEECE1, #58514D, #E9DFD0, #A8B4AB | Warm off-white, charcoal brown, pale cream, soft gray-green |
-| 4 | Pottery | BM Sherwood Tan 1054, Southwest Pottery 048, Narragansett Green HC-157, Batik AF-610 | #B9A284, #986058, #445256, #CDBAB6 | Earthy tan, clay red-brown, dark slate teal, dusty mauve |
-| 5 | Cinnamon Slate | BM Glacier White OC-37, Cinnamon Slate 2113-40, Tissue Pink 1163, Paris Rain 1501 | #ECEAE0, #8A7576, #EEDCCE, #C5C3B1 | Soft off-white, mauve brown, pale peach-pink, light gray-khaki |
-| 6 | Library | BM Sea Salt CSP-95, Ashwood Moss 1484, Chowning's Tan CW-195, Leather Saddle Brown 2100-20 | #D5D0C4, #575952, #A88769, #764F40 | Light greige, dark olive-gray, caramel, saddle brown (color only, not leather) |
-| 7 | Stained Glass | BM Glacier White OC-37, Stained Glass CSP-685, Rosepine 461, Tissue Pink 1163 | #ECEAE0, #45656E, #747F6C, #EEDCCE | Soft off-white, deep blue-teal, muted green, pale peach-pink |
-| 8 | Celery | SW White Flour 7102, Celery 6421, Potentially Purple 6821, Plum Brown 6272 | #F4EFE5, #E0DDBD, #D1CBDF, #4E4247 | Soft white, pale celery green, soft lavender, plum brown |
-| 9 | Kirsch | SW White Flour 7102, Woven Wicker 9104, Kirsch Red 6313, Georgian Bay 6509 | #F4EFE5, #B99974, #974953, #22657F | Soft white, golden wicker beige, deep cherry red, deep blue |
-| 10 | Artichoke | SW White Flour 7102, Cocoon 6173, Artichoke 6179, Cosmos 6528 | #F4EFE5, #726B5B, #7F8266, #8EA9C2 | Soft white, dark olive-taupe, olive green, dusty mid blue |
-| 11 | Universal Khaki | SW Cream and Sugar 9507, Universal Khaki 6150, Garden Gate 6167, Arresting Auburn 6034 | #DDCFB9, #B8A992, #5E5949, #5A3532 | Cream, earthy khaki, dark olive-brown, deep auburn brown |
-| 12 | Lemon | SW White Snow 9541, Lemon Chiffon 6686, Watery 6478, Henna Shade 6326 | #F5F4EE, #F5E5BC, #B4CCC9, #B3675D | Bright white, pale lemon yellow, light aqua, henna red-brown |
+| 1 | Blue And Peach | SW Extra White 7006, BM Blue Suede Shoes 798, BM Bermuda Pink 016, SW Hep Green 6704 | #EEEFEA, #305789, #FFD7CB, #C4B146 | Clean white, rich velvet blue, pale peach-pink, olive gold |
+| 2 | Celery | SW White Flour 7102, SW Celery 6421, SW Potentially Purple 6821, SW Plum Brown 6272 | #F4EFE5, #E0DDBD, #D1CBDF, #4E4247 | Soft white, pale celery green, soft lavender, deep plum |
+| 3 | Black And Brass | BM Stoneware CSP-245, SW Tricorn Black 6258, BM Dragonwell CSP-930 | #F0EBDC, #2F2F30, #967F38 | Warm white, true black, aged brass |
+| 4 | Stained Glass | BM Glacier White OC-37, BM Stained Glass CSP-685, BM Rosepine 461, BM Tissue Pink 1163 | #ECEAE0, #45656E, #747F6C, #EEDCCE | Soft off-white, deep blue-teal, muted green, pale peach-pink |
+| 5 | Garden And Coral | SW Extra White 7006, BM Balsam 567, BM Tucson Coral 005 | #EEEFEA, #4E7357, #F4806C | Clean white, garden green, coral (small things only) |
+| 6 | Lemon | SW White Snow 9541, SW Lemon Chiffon 6686, SW Watery 6478, SW Naval 6244 | #F5F4EE, #F5E5BC, #B4CCC9, #2F3D4C | Bright white, pale lemon yellow, light aqua, navy |
+| 7 | Pink And Teal | SW Extra White 7006, BM Engagement 1277, BM Albuquerque Teal 607, BM Classic Burgundy HC-182 | #EEEFEA, #E5B3B6, #22A78D, #6A191B | Clean white, soft rose pink, bright teal (small things only), deep burgundy |
+| 8 | Kirsch | SW White Flour 7102, SW Georgian Bay 6509, SW Kirsch Red 6313 | #F4EFE5, #22657F, #974953 | Soft white, deep blue, deep cherry red |
+| 9 | Gold And Sky | SW Extra White 7006, BM Honolulu Blue 2066-60, SW Gambol Gold 6690, SW Naval 6244 | #EEEFEA, #A4D7F3, #E1B047, #2F3D4C | Clean white, clear sky blue, golden yellow (small things only), navy |
+| 10 | Ink And Periwinkle | SW Extra White 7006, BM Purple Lace 2068-60, BM California Lilac 2068-40, SW Tricorn Black 6258 | #EEEFEA, #CCD0EB, #8085BF, #2F2F30 | Clean white, pale periwinkle, periwinkle blue-violet, ink black |
 
-After palette 12, start again at 1.
+BM means Benjamin Moore and SW means Sherwin-Williams. After set 10, start again at 1.
+
+**Retired from Version 1:** Webster Green, Harbor, Silhouette, Pottery, Cinnamon Slate, Library, Artichoke and Universal Khaki. Each one leaned on tan, brown, rust or khaki.
 
 ### Palette Log
 
-| Property | Palette | Date |
+Version 2 (current):
+
+| Property | Set | Date |
+|---|---|---|
+| Next property | 1 | |
+
+Version 1 (retired), kept as a record:
+
+| Property | Set | Date |
 |---|---|---|
 | 82 Madison Street, Hoboken | 1 Webster Green | December 10, 2026 |
 | 2 Constitution Court, Hoboken | 2 Harbor | December 10, 2026 |
 | 94 Clinton Street, Hoboken | 3 Silhouette | December 10, 2026 |
-| Next property | 4 | |
+| 297.5 Montgomery Street, Jersey City | 4 Pottery | December 10, 2026 |
+| 456 9th Street, Hoboken | 5 Cinnamon Slate | December 10, 2026 |
+| 720 Willow Avenue, Hoboken | 6 Library | December 10, 2026 |
+| 736 Park Avenue, Hoboken | 7 Stained Glass | December 10, 2026 |
+| 789 JFK Boulevard East, Weehawken | 8 Celery | December 10, 2026 |
+| 821 Bloomfield Street, Hoboken | 9 Kirsch | December 10, 2026 |
+| 1100 Clinton Street, Hoboken | 10 Artichoke | December 10, 2026 |
+| 1400 Hudson Street, Hoboken | 11 Universal Khaki | December 10, 2026 |
 
 ## 02 / Original furniture designers
 
@@ -375,7 +399,7 @@ These are creative directions to compare, not standing market rules. Let the act
 ## 09 / Repeatable staging process
 
 1. Open and read the current version of this guide before every Story AI staging run, including standalone requests. If the guide is unavailable, pause staging. Evaluate the photograph: understand the room's architecture, dimensions, finishes, and lighting. For listing sets, review alternate angles and check for existing staged masters for that room and unit before generating anything. Reuse a verified staged master with its exact unstaged counterpart when available.
-2. Select the furniture and the palette. Draw from our designer library and choose pieces appropriate for the space. Take the next color palette from section 01a, log it, and use it for every photo in the property.
+2. Select the furniture and the palette. Draw from our designer library and choose pieces appropriate for the space. Take the next color set from section 01a, write it in the Palette Log, and use it for every photo in the property. Change the wood finish and rug from the last property too.
 3. Stage the room. Arrange furniture naturally, respecting scale, circulation, and the existing architecture.
 4. Add finishing touches. Scan the entire frame for large blank wall areas and fill each suitable one with a framed photograph, artwork, or mirror. Give every staged living room, bedroom, or study at least one visible portable lamp. Keep both consistent across angles.
 5. Review the result. Compare against the original photograph and check architectural accuracy, furniture proportions, and realism.
