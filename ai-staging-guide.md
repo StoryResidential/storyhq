@@ -17,7 +17,7 @@ We add furniture to the photographer's real photo of an empty room. We never cha
     - **Modern Contemporary:** current, comfortable furniture with soft shapes.
     - **Mid Century Modern:** 1950s and 60s shapes, tapered legs, warm wood.
     - **Scandinavian:** light wood, simple forms, soft textiles.
-    - **Transitional:** classic shapes with modern comfort. Suits brownstones with moldings and fireplaces.
+    - **Japandi:** a Japanese and Scandinavian mix. Low, simple pieces in pale or dark wood, natural linen, muted colors and very little decor.
     - **Industrial Loft:** metal, leather and heavy wood. Suits converted factory lofts.
 - One style per property, used in every room and every angle.
 - Furniture sized to fit the room, with clear walking paths.
@@ -92,7 +92,7 @@ Fill in the three blanks, then paste.
 Virtually stage this real listing photo. Add furniture and decor only.
 Keep everything else exactly as it is: walls, windows, doors, floors, ceilings, moldings, fireplaces, finishes, views, camera angle, framing, light and color.
 
-Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinavian / Transitional / Industrial Loft]. A warm, lived-in home. Fit the furniture to the room's size and keep clear walking paths.
+Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinavian / Japandi / Industrial Loft]. A warm, lived-in home. Fit the furniture to the room's size and keep clear walking paths.
 
 Colors for added pieces only: [Looks Like words from the color set].
 Wood finish: [this property's finish].
