@@ -83,6 +83,8 @@ code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);
 .fb .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:12px 0}.fb .sgrid img{width:100%;height:auto;border-radius:4px}
 .sgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .scard{background:var(--linen);border:1px solid var(--dawn);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px}
+.scard .simg{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;margin-bottom:4px}
+.scard .shead{display:flex;align-items:center;gap:12px}
 .scard p{margin:0;color:var(--body);font-size:12px}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .pcard{background:var(--linen);border:1px solid var(--dawn);border-radius:var(--r);overflow:hidden}
@@ -198,11 +200,11 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     const add=md.match(/\*\*What we add\*\*[\s\S]*?(?=\n\*\*|\n## )/);
     const styles=add?[...add[0].matchAll(/^\s+- \*\*(.+?):\*\* (.+)$/gm)].map(x=>[x[1].trim(),x[2].trim()]):[];
     if(styles.length){
-      const SI={'minimalist modern':'square','modern contemporary':'sofa','mid century modern':'armchair','scandinavian':'trees','japandi':'leaf','industrial loft':'factory'};
+      const SI={'minimalist modern':'square','modern contemporary':'sofa','mid century modern':'armchair','scandinavian':'trees','japandi':'leaf','industrial loft':'factory','artist loft':'palette','parisian':'flower'};
       const sc=document.createElement('div');sc.className='card';sc.innerHTML='<h3>Design Styles</h3><p>Each property gets one style, used in every room and every angle. Pick the one that suits the home and differs from the last property.</p>';wrap.appendChild(sc);
       const sg=document.createElement('div');sg.className='sgrid2';
       styles.forEach(([n,d])=>{const c=document.createElement('div');c.className='scard';
-        c.innerHTML='<span class="ibox"><i data-lucide="'+(SI[n.toLowerCase()]||'sofa')+'"></i></span><b></b><p></p>';
+        const slug=n.toLowerCase().replace(/[^a-z0-9]+/g,'-');c.innerHTML='<img class="simg" loading="lazy" alt="" src="references/staging-styles/'+slug+'.jpg" onerror="this.remove()"><div class="shead"><span class="ibox"><i data-lucide="'+(SI[n.toLowerCase()]||'sofa')+'"></i></span><b></b></div><p></p>';
         c.querySelector('b').textContent=n;c.querySelector('p').textContent=d.charAt(0).toUpperCase()+d.slice(1);sg.appendChild(c);});
       wrap.appendChild(sg);}
     const card=document.createElement('div');card.className='card';card.innerHTML='<h3>Color Sets</h3>';wrap.appendChild(card);

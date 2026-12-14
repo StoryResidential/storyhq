@@ -12,13 +12,16 @@ We add furniture to the photographer's real photo of an empty room. We never cha
 
 **What we add**
 
-- Furniture in one of six styles, picked to suit the home and varied from one property to the next:
+- Furniture in one of eight styles, picked to suit the home and varied from one property to the next:
     - **Minimalist Modern:** few pieces, clean lines, lots of open space.
     - **Modern Contemporary:** current, comfortable furniture with soft shapes.
     - **Mid Century Modern:** 1950s and 60s shapes, tapered legs, warm wood.
     - **Scandinavian:** light wood, simple forms, soft textiles.
     - **Japandi:** a Japanese and Scandinavian mix. Low, simple pieces in pale or dark wood, natural linen, muted colors and very little decor.
     - **Industrial Loft:** metal, leather and heavy wood. Suits converted factory lofts.
+    - **Artist Loft:** collected and personal. Vintage and modern pieces mixed, a leaning gallery wall, books, plants and a worn rug. Suits lofts and top-floor homes with big windows.
+    - **Parisian:** antique and modern mixed. A curvy sofa, a vintage mirror, a marble side table and an old rug against white walls. Suits brownstones with moldings and fireplaces.
+- A reference picture of each style is in the references/staging-styles folder.
 - One style per property, used in every room and every angle.
 - Furniture sized to fit the room, with clear walking paths.
 - Framed art on every large blank wall: mostly street photography, nature photography, and abstract art.
@@ -96,7 +99,7 @@ Fill in the three blanks, then paste.
 Virtually stage this real listing photo. Add furniture and decor only.
 Keep everything else exactly as it is: walls, windows, doors, floors, ceilings, moldings, fireplaces, finishes, views, camera angle, framing, light and color.
 
-Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinavian / Japandi / Industrial Loft]. A warm, lived-in home. Fit the furniture to the room's size and keep clear walking paths.
+Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinavian / Japandi / Industrial Loft / Artist Loft / Parisian]. A warm, lived-in home. Fit the furniture to the room's size and keep clear walking paths.
 
 Colors for added pieces only: [Looks Like words from the color set].
 Wood finish: [this property's finish].
