@@ -46,18 +46,18 @@ Each property gets the next color set in order, so no two homes in a row look al
 - Art keeps its own colors.
 - In the prompt, use the "Looks Like" words. The image tool doesn't know paint names.
 
-| # | Set | Looks Like |
-|---|---|---|
-| 1 | Blue And Peach | Clean white, rich velvet blue, pale peach-pink, olive gold |
-| 2 | Celery | Soft white, pale celery green, soft lavender, deep plum |
-| 3 | Black And Brass | Warm white, true black, aged brass |
-| 4 | Stained Glass | Soft off-white, deep blue-teal, muted green, pale peach-pink |
-| 5 | Garden And Coral | Clean white, garden green, coral |
-| 6 | Lemon | Bright white, pale lemon yellow, light aqua, navy |
-| 7 | Pink And Teal | Clean white, soft rose pink, bright teal, deep burgundy |
-| 8 | Kirsch | Soft white, deep blue, deep cherry red |
-| 9 | Gold And Sky | Clean white, clear sky blue, golden yellow, navy |
-| 10 | Ink And Periwinkle | Clean white, pale periwinkle, periwinkle blue-violet, ink black |
+| # | Set | Looks Like | Hex |
+|---|---|---|---|
+| 1 | Blue And Peach | Clean white, rich velvet blue, pale peach-pink, olive gold | #EEEFEA, #305789, #FFD7CB, #C4B146 |
+| 2 | Celery | Soft white, pale celery green, soft lavender, deep plum | #F4EFE5, #E0DDBD, #D1CBDF, #4E4247 |
+| 3 | Black And Brass | Warm white, true black, aged brass | #F0EBDC, #2F2F30, #967F38 |
+| 4 | Stained Glass | Soft off-white, deep blue-teal, muted green, pale peach-pink | #ECEAE0, #45656E, #747F6C, #EEDCCE |
+| 5 | Garden And Coral | Clean white, garden green, coral | #EEEFEA, #4E7357, #F4806C |
+| 6 | Lemon | Bright white, pale lemon yellow, light aqua, navy | #F5F4EE, #F5E5BC, #B4CCC9, #2F3D4C |
+| 7 | Pink And Teal | Clean white, soft rose pink, bright teal, deep burgundy | #EEEFEA, #E5B3B6, #22A78D, #6A191B |
+| 8 | Kirsch | Soft white, deep blue, deep cherry red | #F4EFE5, #22657F, #974953 |
+| 9 | Gold And Sky | Clean white, clear sky blue, golden yellow, navy | #EEEFEA, #A4D7F3, #E1B047, #2F3D4C |
+| 10 | Ink And Periwinkle | Clean white, pale periwinkle, periwinkle blue-violet, ink black | #EEEFEA, #CCD0EB, #8085BF, #2F2F30 |
 
 After set 10, start again at 1.
 
