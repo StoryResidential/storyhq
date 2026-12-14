@@ -81,6 +81,9 @@ code{font-family:inherit;background:var(--romance);border:1px solid var(--dawn);
 @media(max-width:600px){.swatches{grid-template-columns:minmax(0,1fr)}}
 .fb p img{display:block;max-width:100%;height:auto;margin:12px 0;border:1px solid #F0E9E0;border-radius:4px}
 .fb .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:12px 0}.fb .sgrid img{width:100%;height:auto;border-radius:4px}
+.sgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.scard{background:var(--linen);border:1px solid var(--dawn);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px}
+.scard p{margin:0;color:var(--body);font-size:12px}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .pcard{background:var(--linen);border:1px solid var(--dawn);border-radius:var(--r);overflow:hidden}
 .pstrip{display:flex;height:72px;border-bottom:1px solid var(--dawn)}
@@ -192,6 +195,16 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     const m=md.match(/^## [^\n]*Color Sets[\s\S]*?(?=^## )/m);if(!m)return;
     const t=document.createElement('div');t.innerHTML=marked.parse(m[0].replace(/^## [^\n]*\n/,''),{breaks:true});
     const fb=stagingFold.querySelector('.fb');const wrap=document.createElement('div');wrap.className='fb';
+    const add=md.match(/\*\*What we add\*\*[\s\S]*?(?=\n\*\*|\n## )/);
+    const styles=add?[...add[0].matchAll(/^\s+- \*\*(.+?):\*\* (.+)$/gm)].map(x=>[x[1].trim(),x[2].trim()]):[];
+    if(styles.length){
+      const SI={'minimalist modern':'square','modern contemporary':'sofa','mid century modern':'armchair','scandinavian':'trees','japandi':'leaf','industrial loft':'factory'};
+      const sc=document.createElement('div');sc.className='card';sc.innerHTML='<h3>Design Styles</h3><p>Each property gets one style, used in every room and every angle. Pick the one that suits the home and differs from the last property.</p>';wrap.appendChild(sc);
+      const sg=document.createElement('div');sg.className='sgrid2';
+      styles.forEach(([n,d])=>{const c=document.createElement('div');c.className='scard';
+        c.innerHTML='<span class="ibox"><i data-lucide="'+(SI[n.toLowerCase()]||'sofa')+'"></i></span><b></b><p></p>';
+        c.querySelector('b').textContent=n;c.querySelector('p').textContent=d.charAt(0).toUpperCase()+d.slice(1);sg.appendChild(c);});
+      wrap.appendChild(sg);}
     const card=document.createElement('div');card.className='card';card.innerHTML='<h3>Color Sets</h3>';wrap.appendChild(card);
     for(const el of [...t.querySelectorAll('table')]){
       const heads=[...el.querySelectorAll('th')].map(x=>x.textContent.trim());if(!heads.includes('Hex'))continue;
@@ -200,6 +213,7 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
         g.insertAdjacentHTML('beforeend','<div class="pcard"><div class="pstrip">'+hex.map(x=>'<span style="background:'+x+'"></span>').join('')+'</div><div class="pb"><b><span class="sn">'+c[0].padStart(2,'0')+'</span>'+c[1]+'</b>'+names.map((n,i)=>'<div class="prow"><span>'+n+'</span><button class="copy" data-c="'+hex[i]+'">'+hex[i]+'</button></div>').join('')+'</div></div>');});
       wrap.appendChild(g);}
     fb.insertBefore(wrap,fb.firstChild.nextSibling);
+    lucide.createIcons({attrs:{'stroke-width':1.5}});
     wrap.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const o=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied';b.classList.add('done')}catch(e){}setTimeout(()=>{b.textContent=o;b.classList.remove('done')},1200)});
   }).catch(()=>{});}
   lucide.createIcons({attrs:{'stroke-width':1.5}});
