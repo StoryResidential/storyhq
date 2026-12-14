@@ -1,6 +1,6 @@
 # Story AI Staging Guide
 
-We add furniture to the photographer's real photo of an empty room. We never change the room itself. The goal is a home that feels lived in and collected over time, not staged. Only Tony or Padraic approves changes. The old guide, with its designer research and paint codes, is kept in ai-staging-retired.md.
+We add furniture to the photographer's real photo of an empty room. We never change the room itself. The goal is a home that feels lived in and collected over time, not staged. Only Tony or Padraic approves changes.
 
 ## The Rules
 
@@ -59,7 +59,7 @@ Each property gets the next color set in order, so no two homes in a row look al
 | 9 | Gold And Sky | Clean white, clear sky blue, golden yellow, navy |
 | 10 | Ink And Periwinkle | Clean white, pale periwinkle, periwinkle blue-violet, ink black |
 
-After set 10, start again at 1. Paint names and hex codes are in ai-staging-retired.md.
+After set 10, start again at 1.
 
 ### Palette Log
 
