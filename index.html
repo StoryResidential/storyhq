@@ -214,7 +214,7 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
       el.querySelectorAll('tbody tr').forEach(tr=>{const c=[...tr.children].map(td=>td.textContent.trim());const names=c[2].split(/,\s*/);const hex=c[3].split(/,\s*/);
         g.insertAdjacentHTML('beforeend','<div class="pcard"><div class="pstrip">'+hex.map(x=>'<span style="background:'+x+'"></span>').join('')+'</div><div class="pb"><b><span class="sn">'+c[0].padStart(2,'0')+'</span>'+c[1]+'</b>'+names.map((n,i)=>'<div class="prow"><span>'+n+'</span><button class="copy" data-c="'+hex[i]+'">'+hex[i]+'</button></div>').join('')+'</div></div>');});
       wrap.appendChild(g);}
-    fb.insertBefore(wrap,fb.firstChild.nextSibling);
+    fb.insertBefore(wrap,fb.firstChild?fb.firstChild.nextSibling:null);
     lucide.createIcons({attrs:{'stroke-width':1.5}});
     wrap.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const o=b.textContent;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied';b.classList.add('done')}catch(e){}setTimeout(()=>{b.textContent=o;b.classList.remove('done')},1200)});
   }).catch(()=>{});}
