@@ -67,7 +67,11 @@ After set 12, start again at 1.
 
 | Property | Style | Set | Date |
 |---|---|---|---|
-| Next property | | 1 | |
+| 102 Shearwater | Modern Contemporary | 1 | Dec 13, 2026 |
+| 1110 Park | Mid Century Modern | 3 | Dec 13, 2026 |
+| 630 Adams | Scandinavian | 4 | Dec 13, 2026 |
+| 1030 Hudson | Japandi | 5 | Dec 13, 2026 |
+| Next property | | 6 | |
 
 ## Step By Step
 
