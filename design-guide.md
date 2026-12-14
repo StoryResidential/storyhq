@@ -1,7 +1,5 @@
 # Story Residential Design Guide
 
-Owner: Anthony Torsiello. Only Tony or Padraic approves changes.
-
 How Story things are laid out. Colors, fonts and logos live in [brand-guide.md](brand-guide.md). This file covers how to use them. If this file and brand-guide.md ever disagree, ask Tony.
 
 Sections marked **Work In Progress** are not final. Ask Tony before relying on them.

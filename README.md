@@ -1,6 +1,6 @@
 # StoryHQ
 
-The master copy of how Story Residential works: brand, writing rules and workflows. Owner: Anthony Torsiello.
+The master copy of how Story Residential works: brand, writing rules and workflows.
 
 ## How This Works
 

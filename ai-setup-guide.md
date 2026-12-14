@@ -1,7 +1,5 @@
 # Story AI Setup Guide
 
-Owner: Anthony Torsiello. Only Tony or Padraic approves changes.
-
 How to point every AI Story uses at the rules in this repository, and what to do when the rules change.
 
 ---
