@@ -64,7 +64,6 @@ Only flag what's actually uncertain. A sold-property caption built from the list
 - Say "Hudson Waterfront," never "Gold Coast."
 - The track record goes last, never up front. Story doesn't brag about numbers.
 - Use only the approved town list in brand-guide.md.
-- Spell it "Padraic." Use Patrick or Pad only when Tony chooses it.
 - Agent bios stay in each agent's own words. Only correct Story facts in them.
 - In neighborhood writing, inform about the place. Don't keep inserting Story.
 
