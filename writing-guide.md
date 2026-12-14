@@ -49,7 +49,7 @@ Story writes from two sides: home and investment. A home is where life happens, 
 | Type of fact | Source |
 |---|---|
 | Story company facts (history, track record, towns, team) | brand-guide.md, section 1 |
-| Property facts (rooms, size, materials, price, features) | The listing details Tony provides, or the listing record for that exact address (Story's Compass listing first, then StreetEasy, Zillow or Redfin) |
+| Property facts (rooms, size, materials, price, features) | The listing details provided, or the listing record for that exact address (Story's Compass listing first, then StreetEasy, Zillow or Redfin) |
 | Market statistics | A named market report, cited with its source and date |
 | Neighborhood facts (transit, history, parks) | Official or well-established sources. If unsure, flag it |
 | Anything not verified | A `[confirm: X]` placeholder |
