@@ -159,6 +159,7 @@ The feed is Story's portfolio of sold homes. A caption tells the reader what the
 
 - **First line:** Address, Town. No unit numbers.
 - **Five to ten sentences.** Open with what makes the home distinct (history, setting or a defining feature), not a bedroom count. Then the type, building, size and real standout features. Describe the house, never furniture or staging.
+- **Architecture:** Whenever it can be confirmed, include the building type: its style, era, materials and builder or architect (for example, "an 1852 Italianate brownstone" or "a 19th-century brick midrise"). Include renovations too when they're known, such as a 2015 gut renovation or a warehouse converted to condos. Use only what a record states. Never guess a style, date or renovation from the photos.
 - **Sale performance:** only when verified and notable, stated plainly. Example: "Sold in July 2026 for 5% above the asking price."
 - **Role line:** only when confirmed. "Represented the seller."
 - **Final line:** "Sold for $[closing price]." The verified closing price for that exact property and unit, never the asking price or an estimate. If it can't be verified, flag it in the draft and leave it out of the posted caption. Feed captions only, not Stories.
