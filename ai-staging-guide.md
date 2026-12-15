@@ -44,7 +44,7 @@ We add furniture to the photographer's real photo of an empty room. We never cha
 Each property gets the next color set in order, so no two homes in a row look alike. The set covers only what we add (sofas, chairs, rugs, pillows, lamps, vases). It never changes the home's walls or floors.
 
 - Light color for big things like sofas and rugs. Main color for one or two pieces. Accent color for small things only.
-- Bold colors (coral, bright teal, golden yellow, periwinkle, raspberry pink) stay on a pillow, a vase or one small chair.
+- Bold colors (coral, golden yellow, periwinkle) stay on a pillow, a vase or one small chair.
 - Switch the wood finish each property too: pale oak, black-stained, painted, lacquer, metal or glass. Not walnut every time, and no default tan or jute rugs.
 - Art keeps its own colors.
 - In the prompt, use the "Looks Like" words. The image tool doesn't know paint names.
@@ -57,14 +57,12 @@ Each property gets the next color set in order, so no two homes in a row look al
 | 4 | Stained Glass | Soft off-white, deep blue-teal, muted green, pale peach-pink | #ECEAE0, #45656E, #747F6C, #EEDCCE |
 | 5 | Garden And Coral | Clean white, garden green, coral | #EEEFEA, #4E7357, #F4806C |
 | 6 | Lemon | Bright white, pale lemon yellow, light aqua, navy | #F5F4EE, #F5E5BC, #B4CCC9, #2F3D4C |
-| 7 | Pink And Teal | Clean white, soft rose pink, bright teal, deep burgundy | #EEEFEA, #E5B3B6, #22A78D, #6A191B |
-| 8 | Kirsch | Soft white, deep blue, deep cherry red | #F4EFE5, #22657F, #974953 |
-| 9 | Gold And Sky | Clean white, clear sky blue, golden yellow, navy | #EEEFEA, #A4D7F3, #E1B047, #2F3D4C |
-| 10 | Ink And Periwinkle | Clean white, pale periwinkle, periwinkle blue-violet, ink black | #EEEFEA, #CCD0EB, #8085BF, #2F2F30 |
-| 11 | Forest And Raspberry | Clean white, pale lilac, deep forest green, raspberry pink | #EEEFEA, #E8E6FF, #1C3A0E, #EA4A9D |
-| 12 | Mauve And Butter | Clean white, pale butter, dusty mauve, deep wine | #EEEFEA, #EDE4B1, #9A6B8A, #2E1124 |
+| 7 | Kirsch | Soft white, deep blue, deep cherry red | #F4EFE5, #22657F, #974953 |
+| 8 | Gold And Sky | Clean white, clear sky blue, golden yellow, navy | #EEEFEA, #A4D7F3, #E1B047, #2F3D4C |
+| 9 | Ink And Periwinkle | Clean white, pale periwinkle, periwinkle blue-violet, ink black | #EEEFEA, #CCD0EB, #8085BF, #2F2F30 |
+| 10 | Mauve And Butter | Clean white, pale butter, dusty mauve, deep wine | #EEEFEA, #EDE4B1, #9A6B8A, #2E1124 |
 
-After set 12, start again at 1.
+After set 10, start again at 1.
 
 ### Palette Log
 
