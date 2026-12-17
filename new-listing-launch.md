@@ -169,7 +169,7 @@ The photos for [Address] have been edited and ready to use.
 Each link opens one folder:
 
 AI-Staged-Images: [link to _Ai-Staged]
-Rooms with furniture added by AI. On the MLS, please show each one beside its original unstaged photo.
+Rooms with furniture added by AI. There are two folders inside. Please use the photos in "_With-AI-Icon" for the MLS. "_Without-AI-Icon" has the same photos without the icon, in case you need a clean version.
 
 Instagram-Story-Images: [link to _IG-Story-1080x1920]
 Tall 1080 × 1920 images with the Story logo, ready for your Instagram Stories.

@@ -45,7 +45,7 @@ Story is a family-run, Hoboken-based real estate advisory helping people buy, se
 
 - **Experience:** family-run, working in the same communities since 1995.
 - **Local judgment:** knowing what comparable homes actually sold for, which repairs are worth doing before listing, and what a home will really cost to carry.
-- **Honest presentation:** homes shown accurately at their best. On the MLS, AI staging is disclosed, with the original photo beside it.
+- **Honest presentation:** homes shown accurately at their best. On the MLS, AI staging is disclosed with the AI Staged badge.
 - **Track record:** more than $2 billion in sales, and the #1 Compass team in New Jersey by closed sales from 2022 to 2025. In the 2026 RealTrends rankings, the #1 large team in Hoboken and #7 in New Jersey by sales volume.
 
 ### How The Brand Behaves
@@ -286,11 +286,11 @@ Calm, slow camera moves. Vertical 4K at 30fps (60fps if possible). Open on the m
 
 Story discloses AI use when it changes what someone is seeing or relying on.
 
-- **AI staging:** always make two versions of every staged photo, one with the AI Staged badge and one without. There is no need to ask which one is wanted. This applies to single images and batches. Wherever a staged photo is published (social media, Compass or the MLS), include the matching unstaged photo from the same camera view in the same post, Story sequence or gallery, next to it where the platform allows. If both can't be shown, publish the unstaged photo only. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
+- **AI staging:** always make two versions of every staged photo, one with the AI Staged badge and one without. There is no need to ask which one is wanted. This applies to single images and batches. On the MLS, use the version with the badge. Story does all AI staging in-house, so ask photographers for unstaged photos, not vendor staging. Minor retouching (clone and heal) doesn't need disclosure.
 - **AI writing:** AI helps draft and edit, and a person always reviews and approves what's published. That doesn't need disclosure. Disclose when AI created the substance of a piece with minimal human writing or judgment.
 - **AI Staged badge:** microchip with "AI" inside, Linen ground, Mineshaft mark. When used, bottom-left of the photo, at 5% of the photo's shorter side and 3% in from the edges. File: [Story-AI-Staged-Badge.svg](badges/Story-AI-Staged-Badge.svg).
 - **Honest presentation:** show a home accurately at its best, never change what a buyer is relying on.
-  - **Fair:** cleaning and decluttering, good light and careful framing, honest color and exposure correction, and AI staging that's disclosed with the original beside it.
+  - **Fair:** cleaning and decluttering, good light and careful framing, honest color and exposure correction, and AI staging that's disclosed.
   - **Not fair:** hiding or removing defects, changing fixed features, finishes or views, cropping out something a buyer would want to know (a neighboring building, a highway, damage), or describing a space as something it isn't.
   - **The test:** would a buyer who walked in after seeing the photos feel misled? If yes, it's not presentation.
 - **Use AI behind the scenes, be selective in public:** use AI to make internal work faster, from organizing photos to preparing assets. Before publishing AI-assisted images or copy, check that it still looks and sounds like Story. Polish alone isn't a reason to publish something any brokerage could have made.

@@ -88,7 +88,6 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 ## Badge And Publishing
 
 - **The badge:** use the file Story-AI-Staged-Badge.svg (Google Drive, Website, 03_Icons) exactly as it is. Size and placement come from the AI Badge spec in the "IG - Feed+Stories" Figma file. Never redraw it or replace it with text. Only the staged photo gets it.
-- **Always show the pair:** wherever a staged photo goes out (Instagram, Compass, MLS), the original photo from the same angle goes with it, side by side where possible. If the original can't be included, use only originals.
 - **Be honest:** a staged photo shows furniture only. A redesign or renovation idea is a separate image, clearly labeled as a concept. Never call AI furniture a real designer piece.
 
 ## Prompt For The Image Tool
