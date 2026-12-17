@@ -41,38 +41,40 @@ We add furniture to the photographer's real photo of an empty room. We never cha
 
 ## Color Sets
 
-Each property gets the next color set in order, so no two homes in a row look alike. The set covers only what we add (sofas, chairs, rugs, pillows, lamps, vases). It never changes the home's walls or floors.
+A color set is a fixed recipe for the furniture we add: one color for the sofa, one for the chairs, one for the pillows and one for the rug. Each property gets the next set in order. The set covers only what we add. It never changes the home's walls or floors.
 
-- Light color for big things like sofas and rugs. Main color for one or two pieces. Accent color for small things only.
-- Bold colors (coral, golden yellow, periwinkle) stay on a pillow, a vase or one small chair.
-- Switch the wood finish each property too: pale oak, black-stained, painted, lacquer, metal or glass. Not walnut every time, and no default tan or jute rugs.
+These are the Safety Sets: light, calm colors that Tony and Padraic approved on Dec 15, 2026. Bolder sets are still being reviewed and are not used yet. You can see every set staged in the same room on the Color Sets page (color-sets.html).
+
+**The same in every set**
+
+- Tables in marble and black metal.
+- Black legs on sofas and chairs.
+- No more than one wood piece in a room. No walnut-heavy rooms and no tan or jute rugs.
+- Both sofa pillows are the same color.
+- Vases in matte terracotta.
 - Art keeps its own colors.
-- In the prompt, use the "Looks Like" words. The image tool doesn't know paint names.
+- In a bedroom, the sofa color goes on the bed or headboard.
+- In the prompt, use the "Looks Like" words. The image tool understands those, not store or paint names.
+- If the image tool won't change the rug color, ask it to replace the rug with a smooth, flat, low-pile wool rug in that color.
 
 | # | Set | Looks Like | Hex |
 |---|---|---|---|
-| 1 | Blue And Peach | Clean white, rich velvet blue, pale peach-pink, olive gold | #EEEFEA, #305789, #FFD7CB, #C4B146 |
-| 2 | Celery | Soft white, pale celery green, soft lavender, deep plum | #F4EFE5, #E0DDBD, #D1CBDF, #4E4247 |
-| 3 | Black And Brass | Warm white, true black, aged brass | #F0EBDC, #2F2F30, #967F38 |
-| 4 | Stained Glass | Soft off-white, deep blue-teal, muted green, pale peach-pink | #ECEAE0, #45656E, #747F6C, #EEDCCE |
-| 5 | Garden And Coral | Clean white, garden green, coral | #EEEFEA, #4E7357, #F4806C |
-| 6 | Lemon | Bright white, pale lemon yellow, light aqua, navy | #F5F4EE, #F5E5BC, #B4CCC9, #2F3D4C |
-| 7 | Kirsch | Soft white, deep blue, deep cherry red | #F4EFE5, #22657F, #974953 |
-| 8 | Gold And Sky | Clean white, clear sky blue, golden yellow, navy | #EEEFEA, #A4D7F3, #E1B047, #2F3D4C |
-| 9 | Ink And Periwinkle | Clean white, pale periwinkle, periwinkle blue-violet, ink black | #EEEFEA, #CCD0EB, #8085BF, #2F2F30 |
-| 10 | Mauve And Butter | Clean white, pale butter, dusty mauve, deep wine | #EEEFEA, #EDE4B1, #9A6B8A, #2E1124 |
+| 1 | White | Sofa ivory linen, chairs ivory, pillows ivory, rug ivory wool | #DCDDD7, #D7DBD9, #D6D5D2, #C9C5B8 |
+| 2 | Cream | Sofa cream linen, chairs soft tan, pillows camel, rug warm gray flat wool | #DDDED9, #D7CEC7, #C8AC97, #ACA59D |
+| 3 | Taupe | Sofa light taupe, chairs ivory, pillows mink, rug ivory wool | #CBC2B9, #DEDCDD, #A8A197, #CBC5B5 |
+| 4 | Stone | Sofa stone gray linen, chairs ivory, pillows flax, rug ivory wool | #D9D8D3, #D9D9D7, #D4CEC2, #CCC2B8 |
 
-After set 10, start again at 1.
+The hex codes are sampled from the example rooms, so they show roughly how each color looks in a photo. After set 4, start again at 1.
 
 ### Palette Log
 
 | Property | Style | Set | Date |
 |---|---|---|---|
-| 102 Shearwater | Modern Contemporary | 1 | Dec 13, 2026 |
-| 1110 Park | Mid Century Modern | 3 | Dec 13, 2026 |
-| 630 Adams | Scandinavian | 4 | Dec 13, 2026 |
-| 1030 Hudson | Japandi | 5 | Dec 13, 2026 |
-| Next property | | 6 | |
+| 102 Shearwater | Modern Contemporary | Old set 1 | Dec 13, 2026 |
+| 1110 Park | Mid Century Modern | Old set 3 | Dec 13, 2026 |
+| 630 Adams | Scandinavian | Old set 4 | Dec 13, 2026 |
+| 1030 Hudson | Japandi | Old set 5 | Dec 13, 2026 |
+| Next property | | 1 White | |
 
 ## Step By Step
 
@@ -91,7 +93,7 @@ After set 10, start again at 1.
 
 ## Prompt For The Image Tool
 
-Fill in the three blanks, then paste.
+Fill in the two blanks, then paste.
 
 ```
 Virtually stage this real listing photo. Add furniture and decor only.
@@ -100,7 +102,7 @@ Keep everything else exactly as it is: walls, windows, doors, floors, ceilings, 
 Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinavian / Japandi / Industrial Loft / Artist Loft / Parisian]. A warm, lived-in home. Fit the furniture to the room's size and keep clear walking paths.
 
 Colors for added pieces only: [Looks Like words from the color set].
-Wood finish: [this property's finish].
+Tables in marble and black metal, black legs on sofas and chairs, no more than one wood piece, both sofa pillows the same color, a matte terracotta vase.
 
 Include: framed street photography, nature photography or abstract art on every large blank wall, and at least one lamp in living rooms, bedrooms and studies. Make beds neatly in natural linen.
 Do not add: TVs, loose cables, or anything built in.
