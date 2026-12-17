@@ -20,6 +20,7 @@ The master copy of how Story Residential works: brand, writing rules and workflo
 - `writing-guide.md`: how Story writes (V5, Romeo, The Story Thread, fact sources, banned words, Instagram captions).
 - `design-guide.md`: how Story things are laid out (type sizes, corners, pages and documents, buttons, tables, icons, Instagram).
 - `ai-staging-guide.md`: how Story stages listing photos with AI (the rules, eight furniture styles, color sets, step by step, badge and publishing, and the image prompt).
+- `new-listing-launch.md`: how Story launches a new listing, step by step, from the photographer's photos arriving to the Just Listed email blast.
 - `ai-staging-retired.md`: the old staging guide, retired December 13, 2026. Kept for its designer research and paint codes only. Don't follow it.
 - `ai-setup-guide.md`: how to point Claude, ChatGPT and Muse at these rules.
 - `logos/`: the official Story logo SVGs (stacked, wordmark, monogram, side, Story | Compass).
