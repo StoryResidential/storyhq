@@ -43,7 +43,7 @@ Every property folder gets the same six folders, side by side. None goes inside 
 | 2 | Ask To Start | Claude | Yes, they say go |
 | 3 | Set Up The Property Folder | Claude | No |
 | 4 | Delete The Zip | Claude | Yes, asks first |
-| 5 | AI Stage | Claude | Asks once about the badge |
+| 5 | AI Stage | Claude | No |
 | 6 | Review And Crop | The person running this guide | Yes, their turn |
 | 7 | Make Branded Verticals And Instagram Sets | Claude | Yes, they check |
 | 8 | Email The Agent | Claude drafts | Yes, they press Send |
@@ -101,11 +101,11 @@ Example: `485-PalisadeAve-JerseyCity-UnitA-001.jpg`
 **Needs:** a folder of photos to stage. In a full launch that's `_Originals`. Run on its own, ask which folder.
 
 1. **Read the rules first.** Open the current [AI Staging Guide](ai-staging-guide.md) and follow it.
-2. **Ask about the badge once.** Ask whether these photos get the AI Staged badge. The answer covers every photo in this batch (see the AI Badges section of [design-guide.md](design-guide.md)).
+2. **Make two sets.** Make one set with the AI Staged badge and one without. There's no need to ask which is wanted (see the AI Badges section of [design-guide.md](design-guide.md)).
 3. **Stage every photo.** Stage every photo in the folder, every angle of every room, not just one angle per room. Keep the furniture the same across angles of the same room.
    - Rooms that are already furnished get restaged too. Keep the original photo as it is.
    - Rooms that were already AI-staged get restaged too.
-4. **Save copies.** Save each staged photo in `_Ai-Staged`, with the same file name and photo number as its original. The originals stay untouched.
+4. **Save copies.** Save the badged photos in `_Ai-Staged/_With-AI-Icon` and the others in `_Ai-Staged/_Without-AI-Icon`, with the same file name and photo number as the original. The originals stay untouched.
 
 ## Step 6: Review And Crop
 
