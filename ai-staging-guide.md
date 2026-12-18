@@ -39,6 +39,25 @@ We add furniture to the photographer's real photo of an empty room. We never cha
 
 - Keep the same furniture in the same places across every angle of a room.
 
+## Portfolio And Feed Images
+
+These are photos of homes Story has already sold, used on our website portfolio and our Instagram feed. Nobody is deciding whether to buy the home from these photos, so we can clean them up much more than listing photos.
+
+**What we can do here that we never do in listing photos**
+
+- Repaint things that are part of the home, like a dark pipe, a radiator or a patched wall, so they match the room.
+- Fix scuffs, stains, cracks and other wear.
+- Hide small distractions like outlets, vents, smoke detectors or wires.
+- Add curtains, rods and other finishing touches the home didn't have.
+
+**What stays the same**
+
+- Everything else in The Rules still applies: the style, the color set, the furniture sizes and the same furniture in every angle of a room.
+- The badge rule still applies: one set with the AI Staged badge and one without.
+- No concept label is needed for paint and cleanup.
+
+**Never use these photos for a live listing.** If a cleaned-up portfolio photo is ever needed for an active sale, start again from the original photo and follow the listing rules.
+
 ## Color Sets
 
 A color set is a fixed recipe for the furniture we add: one color for the sofa, one for the chairs, one for the pillows and one for the rug. Each property gets the next set in order. The set covers only what we add. It never changes the home's walls or floors.
@@ -75,12 +94,13 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 
 ## Step By Step
 
-1. **Make two sets.** Every staged batch gets two sets: one with the AI Staged badge and one without. Render each photo once, then add the badge to a copy. Save them in _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, with the same file names in both.
-2. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
-3. **Pick the style and color set.** Choose the style that suits the home and differs from the last property. Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
-4. **Stage it.** Furnish the room following The Rules, using the prompt below.
-5. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, a lamp where needed, same furniture across angles.
-6. **Add the badge to the _With-AI-Icon copies.** Do this after the image is made, never in the prompt.
+1. **Ask what the photos are for.** Before anything else, ask: "Are we staging for a new listing, or for the Story Portfolio?" The answer decides which rules apply. A new listing follows The Rules above exactly. Story Portfolio work follows the Portfolio And Feed Images section above. If the answer isn't clear, ask again and don't guess.
+2. **Make two sets.** Every staged batch gets two sets: one with the AI Staged badge and one without. Render each photo once, then add the badge to a copy. Save them in _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, with the same file names in both.
+3. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
+4. **Pick the style and color set.** Choose the style that suits the home and differs from the last property. Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
+5. **Stage it.** Furnish the room following The Rules, using the prompt below.
+6. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, a lamp where needed, same furniture across angles.
+7. **Add the badge to the _With-AI-Icon copies.** Do this after the image is made, never in the prompt.
 
 ## Badge And Publishing
 
