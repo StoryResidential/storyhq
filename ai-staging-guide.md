@@ -76,7 +76,7 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 ## Step By Step
 
 1. **Make two sets.** Every staged batch gets two sets: one with the AI Staged badge and one without. Render each photo once, then add the badge to a copy. Save them in _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, with the same file names in both.
-2. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room.
+2. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
 3. **Pick the style and color set.** Choose the style that suits the home and differs from the last property. Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
 4. **Stage it.** Furnish the room following The Rules, using the prompt below.
 5. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, a lamp where needed, same furniture across angles.
