@@ -47,11 +47,8 @@ These are the Safety Sets: light, calm colors that Tony and Padraic approved on 
 
 **The same in every set**
 
-- Tables in marble and black metal.
-- Black legs on sofas and chairs.
 - No more than one wood piece in a room. No walnut-heavy rooms and no tan or jute rugs.
 - Both sofa pillows are the same color.
-- Vases in matte terracotta.
 - Art keeps its own colors.
 - In a bedroom, the sofa color goes on the bed or headboard.
 - In the prompt, use the "Looks Like" words. The image tool understands those, not store or paint names.
@@ -101,7 +98,7 @@ Keep everything else exactly as it is: walls, windows, doors, floors, ceilings, 
 Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinavian / Japandi / Industrial Loft / Artist Loft / Parisian]. A warm, lived-in home. Fit the furniture to the room's size and keep clear walking paths.
 
 Colors for added pieces only: [Looks Like words from the color set].
-Tables in marble and black metal, black legs on sofas and chairs, no more than one wood piece, both sofa pillows the same color, a matte terracotta vase.
+No more than one wood piece, both sofa pillows the same color.
 
 Include: framed street photography, nature photography or abstract art on every large blank wall, and at least one lamp in living rooms, bedrooms and studies. Make beds neatly in natural linen.
 Do not add: TVs, loose cables, or anything built in.
