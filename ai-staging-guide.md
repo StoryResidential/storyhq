@@ -91,12 +91,13 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 ## Step By Step
 
 1. **Ask what the photos are for.** Before anything else, ask: "Are we staging for a new listing, or for the Story Portfolio?" The answer decides which rules apply. A new listing follows The Rules above exactly. Story Portfolio work follows the Portfolio And Feed Images section above. If the answer isn't clear, ask again and don't guess.
-2. **Make two sets.** Every staged batch gets two sets: one with the AI Staged badge and one without. Render each photo once, then add the badge to a copy. Save them in _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, with the same file names in both.
-3. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
-4. **Pick the style and color set.** Choose the style that suits the home and differs from the last property. Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
-5. **Stage it.** Furnish the room following The Rules, using the prompt below.
-6. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, same furniture across angles.
-7. **Add the badge to the _With-AI-Icon copies.** Do this after the image is made, never in the prompt.
+2. **Ask which furniture design style to use.** Show a picture of all eight styles with their names, and ask: "Which furniture design style should we use for this home?" In the same message, say which furniture design style and which color set the last staged property used. Wait for the answer before staging.
+3. **Make two sets.** Every staged batch gets two sets: one with the AI Staged badge and one without. Render each photo once, then add the badge to a copy. Save them in _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, with the same file names in both.
+4. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
+5. **Pick the style and color set.** Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
+6. **Stage it.** Furnish the room following The Rules, using the prompt below.
+7. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, same furniture across angles.
+8. **Add the badge to the _With-AI-Icon copies.** Do this after the image is made, never in the prompt.
 
 ## Badge And Publishing
 
