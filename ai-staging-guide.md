@@ -86,7 +86,13 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 | 1110 Park | Mid Century Modern | Old set 3 | Dec 13, 2026 |
 | 630 Adams | Scandinavian | Old set 4 | Dec 13, 2026 |
 | 1030 Hudson | Japandi | Old set 5 | Dec 13, 2026 |
-| Next property | | 1 White | |
+| 1500 Garden, 8L | Artist Loft | White | Dec 18, 2026 |
+| 1100 Clinton, 501 | Modern Contemporary | Cream | Dec 18, 2026 |
+| 1008 Park | Parisian | Taupe | Dec 18, 2026 |
+| 826 Hudson, 2 | Scandinavian | Stone | Dec 18, 2026 |
+| 720 Clinton, 308 | Industrial Loft | White | Dec 19, 2026 |
+| 319 5th, 1 | Modern Contemporary | Burgundy and sage | Dec 19, 2026 |
+| Next property | | 2 Cream | |
 
 ## Step By Step
 
