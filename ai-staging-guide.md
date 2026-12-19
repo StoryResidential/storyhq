@@ -24,10 +24,8 @@ We add furniture to the photographer's real photo of an empty room. We never cha
 - A reference picture of each style is in the references/staging-styles folder.
 - One style per property, used in every room and every angle.
 - Furniture sized to fit the room, with clear walking paths.
-- Framed art on every large blank wall: mostly street photography, nature photography, and abstract art.
-- At least one lamp in every living room, bedroom and study.
+- Framed art on every large blank wall.
 - Now and then: a freestanding bookshelf with real-looking books, a plant, an instrument, or floor standing speakers.
-- Beds made neatly in natural linen, smooth with a few soft creases.
 
 **What we never do**
 
@@ -62,13 +60,12 @@ These are photos of homes Story has already sold, used on our website portfolio 
 
 A color set is a fixed recipe for the furniture we add: one color for the sofa, one for the chairs, one for the pillows and one for the rug. Each property gets the next set in order. The set covers only what we add. It never changes the home's walls or floors.
 
-These are the Safety Sets: light, calm colors that Tony and Padraic approved on Dec 15, 2026. Bolder sets are still being reviewed and are not used yet. You can see every set staged in the same room on the Color Sets page (color-sets.html).
+These are the Safety Sets: light, calm colors that Tony and Padraic approved on Dec 15, 2026. You can see every set staged in the same room on the Color Sets page (color-sets.html).
 
 **The same in every set**
 
 - Both sofa pillows are the same color.
 - Art keeps its own colors.
-- In a bedroom, the sofa color goes on the bed or headboard.
 - In the prompt, use the "Looks Like" words. The image tool understands those, not store or paint names.
 - If the image tool won't change the rug color, ask it to replace the rug with a smooth, flat, low-pile wool rug in that color.
 
@@ -98,7 +95,7 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 3. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
 4. **Pick the style and color set.** Choose the style that suits the home and differs from the last property. Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
 5. **Stage it.** Furnish the room following The Rules, using the prompt below.
-6. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, a lamp where needed, same furniture across angles.
+6. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, same furniture across angles.
 7. **Add the badge to the _With-AI-Icon copies.** Do this after the image is made, never in the prompt.
 
 ## Badge And Publishing
@@ -119,7 +116,7 @@ Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinav
 Colors for added pieces only: [Looks Like words from the color set].
 Both sofa pillows the same color.
 
-Include: framed street photography, nature photography or abstract art on every large blank wall, and at least one lamp in living rooms, bedrooms and studies. Make beds neatly in natural linen.
+Include: framed art on every large blank wall.
 Do not add: TVs, loose cables, or anything built in.
 
 It should look like the furniture was really there when the photo was taken. Match the original's light, white balance and grain. No warm filter.
