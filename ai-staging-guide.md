@@ -92,6 +92,7 @@ The hex codes are sampled from the example rooms, so they show roughly how each 
 | 826 Hudson, 2 | Scandinavian | Stone | Dec 18, 2026 |
 | 720 Clinton, 308 | Industrial Loft | White | Dec 19, 2026 |
 | 319 5th, 1 | Modern Contemporary | Burgundy and sage | Dec 19, 2026 |
+| 210 Bloomfield, 2 | Mid Century Modern | Rust and sage | Dec 20, 2026 |
 | Next property | | 2 Cream | |
 
 ## Step By Step
