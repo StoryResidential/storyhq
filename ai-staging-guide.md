@@ -1,73 +1,231 @@
 # Story AI Staging Guide
 
-We add furniture to the photographer's real photo of an empty room. We never change the room itself. The goal is a home that feels lived in and collected over time, not staged. Only Tony or Padraic approves changes.
+## What This Guide Is
 
-## The Rules
+"Staging" means putting furniture in a home so it looks lived in. "AI staging" means we don't move real furniture. Instead, we take the photographer's real photo of a room and use an AI image tool to add furniture to the picture.
 
-**What stays exactly as it is**
+This guide explains, step by step, how Story does that. It is written so that anyone can follow it, even someone who has never done it before. Claude (our AI helper) also reads this guide before every staging job and follows it exactly.
 
-- Walls, windows, doors, floors, ceilings, moldings, fireplaces, finishes and views.
-- The camera angle, framing, light and color of the original photo.
-- Never repaint or recolor anything that's part of the home.
+Only Tony or Padraic can approve changes to this guide.
+
+The old version of this guide is saved as ai-staging-guide-archived.md. It is only kept for history. Don't follow it.
+
+## Words Used In This Guide
+
+- **Render:** when the AI image tool makes a new picture. "Rendering" a room means asking the tool to make the staged version of the photo.
+- **Reference picture:** a photo of a beautiful room that Tony picked as inspiration. We use it to show the AI tool what kind of furniture, colors and fabrics we want.
+- **Contact sheet:** one big image that shows many small pictures side by side, each with a label under it, so you can see them all at once and pick one.
+- **Code:** the short label every reference picture has, like L65 or B15. The letter tells you the room type (L is living room, B is bedroom) and the number tells you which picture it is.
+- **Master:** the final, approved staged picture of a room. Once Tony says a picture is "locked," it becomes the master.
+- **Prompt:** the written instructions we give the AI image tool, telling it what to make.
+- **GitHub:** the online home for Story's guides and shared files, including this guide and the reference pictures.
+- **Portfolio:** photos of homes Story has already sold, used in two places: our Instagram feed and the Portfolio section of our website.
+- **Live listing:** a home that is for sale right now.
+
+## Two Ways To Choose The Look
+
+Before we stage a home, we have to decide what the furniture should look like. There are two ways to do this, and the person we're staging for always gets to choose.
+
+**Way 1: Roll The Dice**
+
+We have a collection of reference pictures: photos of beautiful rooms Tony picked as inspiration. "Rolling the dice" means the computer picks one of those pictures completely at random. The home is then staged to look like that picture: the same kind of furniture, fabrics, textures and colors.
+
+Why do this? When we only used a few named styles, the AI kept making the same furniture over and over. Picking a random inspiration picture keeps every home looking different and fresh.
+
+**Way 2: Pick A Design Style**
+
+Story has eight design styles, like Scandinavian or Parisian, described further down in this guide. The person picks one, and the whole home is staged in that style, using one of our approved color sets.
+
+## Where The Reference Pictures Live
+
+The reference pictures are kept on GitHub, in the same place as this guide, so anyone on the team (and any AI helper) can use them. They're in the folder references/staging-library. Inside that folder there is one folder for each type of room:
+
+| Folder Name | What Kind Of Room | Code Letter |
+|---|---|---|
+| _LivingRoom | Living rooms | L |
+| _Bedrooms | Bedrooms | B |
+| _HallwayAndEntry | Hallways and entryways | H |
+| _OutdoorFurniture | Backyards, patios and roof decks | Y |
+| _DiningRoom | Dining rooms | D |
+| _Kitchen | Kitchens | K |
+| _SittingArea | Small sitting areas and reading nooks | S |
+| _Office | Home offices | O |
+| _Other | Dressing rooms, music rooms, bathrooms and laundry rooms | C, M, BA, LA |
+
+Every picture's file name starts with its code, followed by a space and the original file name. For example: "B15 bedroom-walnut.jpg".
+
+**The folders are always read fresh.** At the start of every staging job, Claude looks inside the folders as they are that day. Nothing about the pictures is written down in this guide (no counts and no fixed lists), so the dice always roll across every picture that's there, including ones added yesterday.
+
+**How to add new pictures**
+
+Only Tony adds new reference pictures, and he always does it by asking an AI helper (Claude or ChatGPT) to do it, for example: "Add these to the staging references." When that happens, the AI helper follows these steps:
+
+1. Look at each new picture and decide what type of room it shows. If you're not sure, ask Tony instead of guessing.
+2. Open that room's folder on GitHub and find the highest code number so far. Give each new picture the next number, in order. For example, if the bedroom folder goes up to B33, the new bedroom pictures become B34, B35 and so on. The new file name is the code, then a space, then the picture's original name, like "B34 its-original-name.jpg".
+3. Show Tony every new picture, with its new code and the folder it will go into, and ask once: "Add these to the reference library?"
+4. After Tony says yes, upload them into the right folders on GitHub.
+
+That way every picture arrives already named and sorted, and anyone running a staging job sees it right away.
+
+If a picture is ever found in a room folder without a code at the front of its name, tell Tony and offer to rename it the same way. Don't rename it without his yes.
+
+**If Claude can't reach GitHub,** Claude can't see the pictures. In that case Claude says so and stops. Claude never rolls the dice from an old list of pictures.
+
+## Is It A Live Listing Or The Portfolio?
+
+The first question in every staging job is: "Are we staging photos for a home that's for sale right now, or for the Portfolio (a home we already sold, for our Instagram feed and the Portfolio section of our website)?"
+
+The answer matters, because the rules are different. If the answer isn't clear, ask again. Never guess.
+
+**For a home that's for sale right now (a live listing)**
+
+- Stage every photo the photographer took, from every angle. Buyers want to see all of them.
+- The home itself must never change. Walls, windows, doors, floors, ceilings, moldings, fireplaces, finishes, views, vents and light fixtures stay exactly as they are. Buyers are deciding whether to buy based on these photos, so they have to show the real home.
+- The camera angle, framing, light and color of the photo stay the same. We only add furniture.
+
+**For the Portfolio (our Instagram feed and the Portfolio section of our website)**
+
+Nobody is deciding whether to buy the home from these photos. That means we're allowed to clean them up much more.
+
+- Pick just one strong photo of each room. Five to seven staged photos per home is the goal, because people don't look at more than that.
+- Pick photos where you can't see into other rooms, if you can. In "railroad" homes, where every room opens straight into the next one, that isn't always possible. If another room shows in the background, it has to match how we staged that room.
+- Always remove the air vents on the ceiling. Leave the vents on the walls unless Tony asks.
+- Keep the walls flat white, even if the reference picture has colored walls or wall paneling. Only change the walls if Tony asks.
+- Only add built-in shelves or other fixed features if Tony asks for them.
+- We can repaint things like a dark pipe or a radiator so they blend in. We can fix scuffs, stains, cracks and other wear. We can hide small distractions like outlets, smoke detectors and wires.
+- We can add curtains, curtain rods and other finishing touches the home didn't have.
+- Paint and cleanup like this doesn't need to be labeled as a "concept."
+- We don't stage bathrooms for the Portfolio, because Story doesn't post bathroom photos there.
+- Never use a Portfolio photo to sell a home. If a cleaned-up Portfolio photo is ever needed for a home that's for sale, start over from the original photo and follow the live listing rules.
+
+## The Rules For Every Job
+
+These rules apply every time, no matter which way we choose the look.
+
+- **Always show pictures.** Never ask Tony to choose something visual (a room, a style, a piece of furniture) without showing him pictures of the choices.
+- **Let Tony choose.** Show him every photo of a room and every option. Don't pick for him, don't rank them, and don't hide any of them.
+- **No TVs.** If there's a TV in the photo, remove it and hang art where it was. Remove loose cables too.
+- **Keep the furniture the same in every angle.** If a room was photographed from more than one angle, the same furniture has to be in the same spots in every photo, or it won't look real.
+- **A request for one room stays in that room.** If Tony asks for something in one room, like a plant in a white pot, don't start adding it to other rooms on your own.
+- **Don't make things up.** If Tony didn't say a size, color or type, don't invent one. For example, if he says "bed," don't write "queen bed."
+- **Don't repeat things in the same home.** The same rug, chair, lamp or artwork can't appear in two different rooms of one home. Keep a running list of what's in each room while you work.
+- **Now and then, add a personal touch,** like a freestanding bookshelf with real-looking books, a plant, a musical instrument or floor speakers.
+- **Watch out for too much brown.** Padraic doesn't want homes that are all wood and brown. If a home already has a lot of wood furniture, point that out before adding more.
+- **Nothing gets made or saved without a yes.** Show the plan before making any picture, and ask before saving or changing anything in Story's files, on GitHub or on anyone's computer.
+
+## Step By Step
+
+**Step 1: Ask what the photos are for.**
+Ask: "Are we staging photos for a home that's for sale right now, or for the Portfolio (a home we already sold, for our Instagram feed and the Portfolio section of our website)?" Then follow the matching rules above.
+
+**Step 2: Sort the photos by room.**
+Group the photographer's photos by room: all the living room photos together, all the kitchen photos together, and so on. Show Tony all the photos of one room at a time. If you can't tell what room a photo shows, ask.
+
+**Step 3: Choose which photos to stage.**
+For a home that's for sale, every photo gets staged. For the Portfolio, Tony picks one photo of each room.
+
+**Step 4: Choose the look.**
+Ask the question below, with two buttons for the answer:
+
+"How do you want to choose the furniture and colors for this home?
+**Roll The Dice:** we pick an inspiration picture at random, and the home is staged to look like it.
+**Pick A Design Style:** you choose one of Story's eight design styles."
+
+*If they press Pick A Design Style:*
+Show a contact sheet of the eight styles, with a picture and the name of each one. Under it, show all eight styles as eight buttons in one group, so they can tap the one they want. (Claude's normal answer buttons only fit four choices, so Claude draws these eight buttons as a small picture in the chat.) That style is then used for every room in the home, with the next color set in line (see The Color Sets below).
+
+*If they press Roll The Dice:*
+First, explain what's about to happen, in these words:
+
+"You've chosen to roll the dice. This means the home's look (its design style) will be chosen at random from a group of pictures we've chosen as inspiration. After you roll, you'll see the look you rolled, with its furniture, textures and color palette. If you don't love it, you can roll again."
+
+Under that, show one button: **Roll The Dice**.
+
+When they press it, Claude looks inside the folder for that type of room (for example, the bedroom folder when staging a bedroom) and picks one picture completely at random. Claude shows that picture next to the photo of the room being staged, with a short description of its furniture, textures and color palette. Then Claude asks:
+
+"Do you want to use this look?
+**Keep It:** use this picture as the inspiration.
+**Roll Again:** pick a different picture at random.
+**Pick One Myself:** see all the pictures and choose one yourself."
+
+If they press **Pick One Myself**, Claude says: "Here's a contact sheet of every inspiration picture for this room. Type the code under the one you want, like B15." Then Claude shows the contact sheet.
+
+*For every room after the first one:*
+The look picked for the first room becomes the look for the whole home. When it's time to stage the next room, Claude asks:
+
+"Do you want this room to match the look you already picked, or try a new look just for this room?
+**Match The Look:** this room gets the same style and colors as the rest of the home.
+**New Look For This Room:** we pick a new inspiration picture at random, only for this room. The other rooms don't change."
+
+If they choose New Look For This Room, the same Keep It, Roll Again and Pick One Myself choices appear after the roll.
+
+**Step 5: Use the floor plan, if there is one.**
+If the home has a floor plan, use the room's real measurements to choose furniture that's the right size. This keeps a sofa from looking too big or a bed from looking too small.
+
+**Step 6: Write the plan and wait for a yes.**
+Before making any picture, write a short plan with three lists:
+- What comes out of the room (for example, the old couch and the TV).
+- What goes into the room (for example, a cream sofa, a wool rug, a floor lamp).
+- What stays exactly as it is (for example, the walls, the windows and the camera angle).
+
+Next to every item, say where the idea came from: the inspiration picture, Tony's request, or Claude's own suggestion. That way Tony can see what was asked for and what was guessed. Then wait for Tony to say yes.
+
+**Step 7: Make the picture.**
+Send the instructions to the AI image tool, using the prompt at the bottom of this guide.
+
+**Step 8: Check the picture.**
+Show the original photo and the staged photo together, one above the other (a "before and after"). Then say plainly:
+- What came out the way we planned.
+- What didn't come out right.
+- Anything the AI tool added, removed or changed without being asked.
+
+**Step 9: Fix it, one small change at a time.**
+If something needs fixing, ask the AI tool for one change at a time, working on the newest version of the picture. Small changes keep the rest of the picture from shifting.
+
+**Step 10: Lock it.**
+When Tony says the picture is "locked," it becomes the master for that room. Move on to the next room.
+
+**Step 11: Make two copies of every finished picture.**
+Every finished picture is saved twice:
+- One copy with the "AI Staged" badge (a small label that tells people the furniture is not real).
+- One copy without the badge.
+
+Save them in two folders, _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, using the same file name in both. Add the badge after the picture is made. Never ask the AI tool to draw the badge.
+
+## The Eight Design Styles
+
+These are used when someone presses Pick A Design Style. A picture of each style is in the references/staging-styles folder on GitHub.
 
 **What we add**
 
-- Furniture in one of eight styles, picked to suit the home and varied from one property to the next:
-    - **Minimalist Modern:** few pieces, clean lines, lots of open space.
-    - **Modern Contemporary:** current, comfortable furniture with soft shapes.
-    - **Mid Century Modern:** 1950s and 60s shapes, tapered legs, warm wood.
-    - **Scandinavian:** light wood, simple forms, soft textiles.
-    - **Japandi:** a Japanese and Scandinavian mix. Low, simple pieces in pale or dark wood, natural linen, muted colors and very little decor.
-    - **Industrial Loft:** metal, leather and heavy wood. Suits converted factory lofts.
-    - **Artist Loft:** collected and personal. Vintage and modern pieces mixed, a leaning gallery wall, books, plants and a worn rug. Suits lofts and top-floor homes with big windows.
-    - **Parisian:** antique and modern mixed. A curvy sofa, a vintage mirror, a marble side table and an old rug against white walls. Suits brownstones with moldings and fireplaces.
-- A reference picture of each style is in the references/staging-styles folder.
-- One style per property, used in every room and every angle.
-- Furniture sized to fit the room, with clear walking paths.
-- Framed art on every large blank wall.
-- Now and then: a freestanding bookshelf with real-looking books, a plant, an instrument, or floor standing speakers.
+- Furniture in one of these eight styles:
+    - **Minimalist Modern:** very few pieces, clean straight lines and lots of open space.
+    - **Modern Contemporary:** today's comfortable furniture, with soft rounded shapes.
+    - **Mid Century Modern:** furniture shaped like it's from the 1950s and 60s, with thin angled legs and warm wood.
+    - **Scandinavian:** light wood, simple shapes and soft fabrics.
+    - **Japandi:** a mix of Japanese and Scandinavian style. Low, simple furniture in pale or dark wood, natural linen, quiet colors and very few decorations.
+    - **Industrial Loft:** metal, leather and heavy wood. Fits homes in old factory buildings.
+    - **Artist Loft:** personal and collected over time. Old and new furniture mixed together, a group of framed pictures leaning on the wall, books, plants and a worn rug. Fits lofts and top-floor homes with big windows.
+    - **Parisian:** old and new mixed together. A curvy sofa, an old mirror, a marble side table and an antique rug against white walls. Fits brownstones with fancy trim and fireplaces.
 
-**What we never do**
+**How the styles work**
 
-- TVs or loose cables. Remove them and hang art where a TV was.
-- Built-in shelving or anything permanent that isn't really there.
-- The same art in two rooms, or matching art sets.
+- Pick one style per home, and use it in every room and every photo of that home.
+- Pick a style that suits the home, and try not to use the same style as the last home.
+- The furniture colors come from the next color set in line (below). Write the style and the color set in the Staging Log.
 
-**Every photo, every time**
+## The Color Sets
 
-- Keep the same furniture in the same places across every angle of a room.
+These are only used with the eight design styles. A color set is a fixed recipe for the colors of the furniture we add: one color for the sofa, one for the chairs, one for the pillows and one for the rug. Each home staged with a design style gets the next set in line, and after set 4 you start again at set 1. A color set only changes the furniture we add. It never changes the home's walls or floors.
 
-## Portfolio And Feed Images
+These four are called the Safety Sets. They're light, calm colors that Tony and Padraic approved on December 15, 2026. You can see each one in the same sample room on the Color Sets page (color-sets.html).
 
-These are photos of homes Story has already sold, used on our website portfolio and our Instagram feed. Nobody is deciding whether to buy the home from these photos, so we can clean them up much more than listing photos.
-
-**What we can do here that we never do in listing photos**
-
-- Repaint things that are part of the home, like a dark pipe, a radiator or a patched wall, so they match the room.
-- Fix scuffs, stains, cracks and other wear.
-- Hide small distractions like outlets, vents, smoke detectors or wires.
-- Add curtains, rods and other finishing touches the home didn't have.
-
-**What stays the same**
-
-- Everything else in The Rules still applies: the style, the color set, the furniture sizes and the same furniture in every angle of a room.
-- The badge rule still applies: one set with the AI Staged badge and one without.
-- No concept label is needed for paint and cleanup.
-
-**Never use these photos for a live listing.** If a cleaned-up portfolio photo is ever needed for an active sale, start again from the original photo and follow the listing rules.
-
-## Color Sets
-
-A color set is a fixed recipe for the furniture we add: one color for the sofa, one for the chairs, one for the pillows and one for the rug. Each property gets the next set in order. The set covers only what we add. It never changes the home's walls or floors.
-
-These are the Safety Sets: light, calm colors that Tony and Padraic approved on Dec 15, 2026. You can see every set staged in the same room on the Color Sets page (color-sets.html).
-
-**The same in every set**
+**These rules apply to every set**
 
 - Both sofa pillows are the same color.
-- Art keeps its own colors.
-- In the prompt, use the "Looks Like" words. The image tool understands those, not store or paint names.
-- If the image tool won't change the rug color, ask it to replace the rug with a smooth, flat, low-pile wool rug in that color.
+- Artwork keeps its own colors.
+- When writing the prompt, use the words in the "Looks Like" column. The AI tool understands those words better than store names or paint names.
+- If the AI tool won't change the color of the rug, ask it to replace the rug with a smooth, flat wool rug in the color you want.
 
 | # | Set | Looks Like | Hex |
 |---|---|---|---|
@@ -76,44 +234,67 @@ These are the Safety Sets: light, calm colors that Tony and Padraic approved on 
 | 3 | Taupe | Sofa light taupe, chairs ivory, pillows mink, rug ivory wool | #CBC2B9, #DEDCDD, #A8A197, #CBC5B5 |
 | 4 | Stone | Sofa stone gray linen, chairs ivory, pillows flax, rug ivory wool | #D9D8D3, #D9D9D7, #D4CEC2, #CCC2B8 |
 
-The hex codes are sampled from the example rooms, so they show roughly how each color looks in a photo. After set 4, start again at 1.
+The hex codes are the computer codes for each color, taken from the sample rooms. They show roughly how each color looks in a photo.
 
-### Palette Log
+## What We Learned From Testing
 
-| Property | Style | Set | Date |
-|---|---|---|---|
-| 102 Shearwater | Modern Contemporary | Old set 1 | Dec 13, 2026 |
-| 1110 Park | Mid Century Modern | Old set 3 | Dec 13, 2026 |
-| 630 Adams | Scandinavian | Old set 4 | Dec 13, 2026 |
-| 1030 Hudson | Japandi | Old set 5 | Dec 13, 2026 |
-| 1500 Garden, 8L | Artist Loft | White | Dec 18, 2026 |
-| 1100 Clinton, 501 | Modern Contemporary | Cream | Dec 18, 2026 |
-| 1008 Park | Parisian | Taupe | Dec 18, 2026 |
-| 826 Hudson, 2 | Scandinavian | Stone | Dec 18, 2026 |
-| 720 Clinton, 308 | Industrial Loft | White | Dec 19, 2026 |
-| 319 5th, 1 | Modern Contemporary | Burgundy and sage | Dec 19, 2026 |
-| 210 Bloomfield, 2 | Mid Century Modern | Rust and sage | Dec 20, 2026 |
-| Next property | | 2 Cream | |
+We tested this whole process on 1034 Garden St, Unit 1. Here's what we learned, so the same mistakes don't happen again.
 
-## Step By Step
-
-1. **Ask what the photos are for.** Before anything else, ask: "Are we staging for a new listing, or for the Story Portfolio?" The answer decides which rules apply. A new listing follows The Rules above exactly. Story Portfolio work follows the Portfolio And Feed Images section above. If the answer isn't clear, ask again and don't guess.
-2. **Ask which furniture design style to use.** Show a picture of all eight styles with their names, and ask: "Which furniture design style should we use for this home?" In the same message, say which furniture design style and which color set the last staged property used. Wait for the answer before staging.
-3. **Make two sets.** Every staged batch gets two sets: one with the AI Staged badge and one without. Render each photo once, then add the badge to a copy. Save them in _Ai-Staged/_With-AI-Icon and _Ai-Staged/_Without-AI-Icon, with the same file names in both.
-4. **Look at the room.** Check its style, size, finishes and light, and look at the other angles of the same room. If there's a floor plan, use the room's real measurements to size the furniture before rendering. If there isn't one, measure from something with a standard size, like a wall outlet or a door.
-5. **Pick the style and color set.** Take the next color set in order and note both in the Palette Log. Use it for every photo of that property.
-6. **Stage it.** Furnish the room following The Rules, using the prompt below.
-7. **Check it.** Compare with the original: same architecture, believable sizes, no blank big walls left, same furniture across angles.
-8. **Add the badge to the _With-AI-Icon copies.** Do this after the image is made, never in the prompt.
+- **An inspiration picture can change the room, not just the furniture.** In the test, the AI tool copied the inspiration picture's gray walls, wall paneling and built-in shelves, and even moved the camera. The prompt has to say clearly that the room stays exactly the same and only the furniture comes from the inspiration picture.
+- **Never use an AI-made picture as the inspiration.** Its mistakes get copied too. In the test, an unwanted fern and a chair facing the wrong way kept coming back.
+- **The AI tool sometimes changes things on its own.** In the test, it removed the shelves under the kitchen island without being asked. Always compare the staged picture with the original.
+- **Too many small fixes make the picture blurry.** One fix at a time works well, but after about seven fixes the picture starts to look grainy, and starting over doesn't fix it. So make the big decisions early.
+- **Watch the edges of the photo.** Furniture can get cut off at the edge of the picture. Ask for every piece to fit fully inside the photo.
+- **Outdoor spaces need outdoor inspiration pictures.** Indoor pictures don't work for a backyard or roof deck, which is why the _OutdoorFurniture folder exists.
 
 ## Badge And Publishing
 
-- **The badge:** use the file Story-AI-Staged-Badge.svg (Google Drive, Website, 03_Icons) exactly as it is. Size and placement come from the AI Badge spec in the "IG - Feed+Stories" Figma file. Never redraw it or replace it with text. Only the staged photo gets it.
-- **Be honest:** a staged photo shows furniture only. A redesign or renovation idea is a separate image, clearly labeled as a concept. Never call AI furniture a real designer piece.
+- **The AI Staged badge:** use the file Story-AI-Staged-Badge.svg (on Google Drive, in Website, then 03_Icons) exactly as it is. Its size and position on the photo are set in the AI Badge spec in the "IG - Feed+Stories" Figma file. Never redraw it, and never replace it with typed words.
+- **Be honest:** a staged photo only shows added furniture. An idea for a redesign or renovation is a separate picture and must be clearly labeled as a concept. Never say AI furniture is a real piece from a real designer.
+- **Show the original too:** when we publish a staged photo, we show the same photo without staging next to it, so people can see what's real.
 
-## Prompt For The Image Tool
+## Staging Log
 
-Fill in the two blanks, then paste.
+A record of every home we've staged. Add a new row at the bottom after every job. The first eleven rows are from before we started using inspiration pictures.
+
+| Property | Type | Rooms Staged | Inspiration Pictures Used | Date |
+|---|---|---|---|---|
+| 102 Shearwater |  | Old style: Modern Contemporary, old set 1 | | Dec 13, 2026 |
+| 1110 Park |  | Old style: Mid Century Modern, old set 3 | | Dec 13, 2026 |
+| 630 Adams |  | Old style: Scandinavian, old set 4 | | Dec 13, 2026 |
+| 1030 Hudson |  | Old style: Japandi, old set 5 | | Dec 13, 2026 |
+| 1500 Garden, 8L |  | Old style: Artist Loft, White set | | Dec 18, 2026 |
+| 1100 Clinton, 501 |  | Old style: Modern Contemporary, Cream set | | Dec 18, 2026 |
+| 1008 Park |  | Old style: Parisian, Taupe set | | Dec 18, 2026 |
+| 826 Hudson, 2 |  | Old style: Scandinavian, Stone set | | Dec 18, 2026 |
+| 720 Clinton, 308 |  | Old style: Industrial Loft, White set | | Dec 19, 2026 |
+| 319 5th, 1 | Portfolio | Old style: Modern Contemporary, burgundy and sage | | Dec 19, 2026 |
+| 210 Bloomfield, 2 |  | Old style: Mid Century Modern, rust and sage | | Dec 20, 2026 |
+| 1034 Garden St, Unit 1 | Portfolio | Living, Dining, Kitchen, Bedroom 1, Bedroom 2, Office, Backyard | Living L105, Office O6, Bedroom 2 B15, Backyard Y14 | Dec 21, 2026 |
+
+## Prompts For The AI Image Tool
+
+A prompt is the set of written instructions we give the AI image tool. Copy the right one below, fill in the parts in [square brackets], and paste it into the tool.
+
+**For Roll The Dice.** Give the tool two pictures: first the photo of the room, then the inspiration picture.
+
+```
+Restage the real room in the first image using furniture from the second image.
+
+The room itself must stay exactly as in the first image: same walls and wall color, windows, doors, floors, ceilings, moldings, fixtures and views, and the same camera position, angle, framing and lens. Do not copy the second image's walls, windows, floor, room layout or architecture.
+
+Remove from the first image: [everything that comes out].
+
+Add these pieces from the second image, copied closely: [the list from the plan].
+
+Keep every piece fully inside the frame, sized to fit the room, with clear walking paths. No TVs or loose cables.
+
+[Portfolio only: Remove the ceiling vent and fill it with plain smooth ceiling.]
+
+Keep the natural light and white balance of the first image. Crisp, sharp photorealistic real estate photograph.
+```
+
+**For Pick A Design Style.** Give the tool only the photo of the room.
 
 ```
 Virtually stage this real listing photo. Add furniture and decor only.
@@ -124,7 +305,6 @@ Style: [Minimalist Modern / Modern Contemporary / Mid Century Modern / Scandinav
 Colors for added pieces only: [Looks Like words from the color set].
 Both sofa pillows the same color.
 
-Include: framed art on every large blank wall.
 Do not add: TVs, loose cables, or anything built in.
 
 It should look like the furniture was really there when the photo was taken. Match the original's light, white balance and grain. No warm filter.
