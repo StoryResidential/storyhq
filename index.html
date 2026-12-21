@@ -230,13 +230,13 @@ Promise.all([get('brand-guide.md'),get('writing-guide.md').catch(()=>''),get('de
     const styles=add?[...add[0].matchAll(/^\s+- \*\*(.+?):\*\* (.+)$/gm)].map(x=>[x[1].trim(),x[2].trim()]):[];
     if(styles.length){
       const SI={'minimalist modern':'square','modern contemporary':'sofa','mid century modern':'armchair','scandinavian':'trees','japandi':'leaf','industrial loft':'factory','artist loft':'palette','parisian':'flower'};
-      const sc=document.createElement('div');sc.className='card';sc.innerHTML='<h3>Design Styles</h3><p>Each property gets one style, used in every room and every angle. Pick the one that suits the home and differs from the last property.</p>';wrap.appendChild(sc);
+      const rc=document.createElement('div');rc.className='card';rc.innerHTML='<h3>Roll The Dice</h3><p>The first way to choose the look of a home. We keep a collection of inspiration pictures: photos of beautiful rooms Tony picked, sorted by type of room. Rolling the dice means the computer picks one of those pictures completely at random, and the room is staged to look like it: the same kind of furniture, fabrics, textures and colors. If you don\'t love the picture you rolled, you can roll again or pick one yourself.</p><p><a href="https://github.com/StoryResidential/storyhq/tree/main/references/staging-library" target="_blank" rel="noopener">See all the inspiration pictures</a></p>';wrap.appendChild(rc);const sc=document.createElement('div');sc.className='card';sc.innerHTML='<h3>Pick A Design Style</h3><p>The second way to choose the look of a home. Pick one of these eight styles, and the whole home uses it, in every room and every angle. Pick the one that suits the home and is different from the last home we staged.</p>';wrap.appendChild(sc);
       const sg=document.createElement('div');sg.className='sgrid2';
       styles.forEach(([n,d])=>{const c=document.createElement('div');c.className='scard';
         const slug=n.toLowerCase().replace(/[^a-z0-9]+/g,'-');c.innerHTML='<img class="simg" loading="lazy" alt="" src="references/staging-styles/'+slug+'.jpg" onerror="this.remove()"><div class="shead"><span class="ibox"><i data-lucide="'+(SI[n.toLowerCase()]||'sofa')+'"></i></span><b></b></div><p></p>';
         c.querySelector('b').textContent=n;c.querySelector('p').textContent=d.charAt(0).toUpperCase()+d.slice(1);sg.appendChild(c);});
       wrap.appendChild(sg);}
-    const card=document.createElement('div');card.className='card';card.innerHTML='<h3>Color Sets</h3>';wrap.appendChild(card);
+    const card=document.createElement('div');card.className='card';card.innerHTML='<h3>Color Sets (Used With Design Styles)</h3>';wrap.appendChild(card);
     for(const el of [...t.querySelectorAll('table')]){
       const heads=[...el.querySelectorAll('th')].map(x=>x.textContent.trim());if(!heads.includes('Hex'))continue;
       const g=document.createElement('div');g.className='pgrid';
