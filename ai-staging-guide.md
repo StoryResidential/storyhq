@@ -247,6 +247,23 @@ These four are called the Safety Sets. They're light, calm colors that Tony and 
 
 The hex codes are the computer codes for each color, taken from the sample rooms. They show roughly how each color looks in a photo.
 
+### The Statement Sets
+
+These are bolder color sets. The sofa is a strong color and the chairs are a second color, so the whole room reads as one look. The person staging the home can pick one of these instead of the next Safety Set in line. Always show pictures of all ten when offering them.
+
+| # | Set | Looks Like | Hex |
+|---|---|---|---|
+| 5 | Blue | Sofa ink blue velvet, chairs ochre, pillows cream, rug pale blue-gray | #28394C, #AC8454, #CBCBC7, #A2A8AD |
+| 6 | Green | Sofa evergreen velvet, chairs rust, pillows cream, rug pale sage | #384A3F, #9C644C, #CACAC5, #A8A99B |
+| 7 | Burgundy | Sofa muted burgundy velvet, chairs sage, pillows cream, rug soft gray | #7E4E4F, #9C9D91, #CECEC6, #BCB9B6 |
+| 8 | Brown | Sofa chocolate velvet, chairs slate blue, pillows ochre, rug ivory | #584234, #737F8E, #BF9357, #C9C0B8 |
+| 9 | Olive | Sofa olive velvet, chairs chambray, pillows cream, rug ivory | #796B43, #979FA8, #D0D1CB, #C9C0B8 |
+| 10 | Slate | Sofa slate velvet, chairs rust, pillows cream, rug ivory | #63686C, #A16046, #CFCFCA, #C9C0B7 |
+| 11 | Ochre | Sofa ochre velvet, chairs ink blue, pillows cream, rug light gray | #946A35, #3B4F67, #D0D0CA, #AFAFB0 |
+| 12 | Rust | Sofa rust velvet, chairs sage, pillows cream, rug ivory | #8F5A3C, #9FA096, #D0CFC9, #C9C0B7 |
+| 13 | Sage | Sofa sage velvet, chairs plum, pillows cream, rug ivory | #858876, #968189, #D0D0CB, #C9C0B7 |
+| 14 | Plum | Sofa plum velvet, chairs ochre, pillows cream, rug ivory | #81666C, #A67F48, #D0D0CA, #C9C1B8 |
+
 ## What We Learned From Testing
 
 We tested this whole process on 1034 Garden St, Unit 1. Here's what we learned, so the same mistakes don't happen again.
