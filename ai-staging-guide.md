@@ -16,7 +16,7 @@ The old version of this guide is saved as ai-staging-guide-archived.md. It is on
 - **Reference picture:** a photo of a beautiful room that Tony picked as inspiration. We use it to show the AI tool what kind of furniture, colors and fabrics we want.
 - **Contact sheet:** one big image that shows many small pictures side by side, each with a label under it, so you can see them all at once and pick one.
 - **Code:** the short label every reference picture has, like L65 or B15. The letter tells you the room type (L is living room, B is bedroom) and the number tells you which picture it is.
-- **Master:** the final, approved staged picture of a room. Once Tony says a picture is "locked," it becomes the master.
+- **Master:** the final, approved staged picture of a room. Once the person staging the home says a picture is "locked," it becomes the master.
 - **Prompt:** the written instructions we give the AI image tool, telling it what to make.
 - **GitHub:** the online home for Story's guides and shared files, including this guide and the reference pictures.
 - **Portfolio:** photos of homes Story has already sold, used in two places: our Instagram feed and the Portfolio section of our website.
@@ -89,9 +89,9 @@ Nobody is deciding whether to buy the home from these photos. That means we're a
 
 - Pick just one strong photo of each room. Five to seven staged photos per home is the goal, because people don't look at more than that.
 - Pick photos where you can't see into other rooms, if you can. In "railroad" homes, where every room opens straight into the next one, that isn't always possible. If another room shows in the background, it has to match how we staged that room.
-- Always remove the air vents on the ceiling. Leave the vents on the walls unless Tony asks.
-- Keep the walls flat white, even if the reference picture has colored walls or wall paneling. Only change the walls if Tony asks.
-- Only add built-in shelves or other fixed features if Tony asks for them.
+- Always remove the air vents on the ceiling. Leave the vents on the walls unless the person staging the home asks.
+- Keep the walls flat white, even if the reference picture has colored walls or wall paneling. Only change the walls if the person staging the home asks.
+- Only add built-in shelves or other fixed features if the person staging the home asks for them.
 - We can repaint things like a dark pipe or a radiator so they blend in. We can fix scuffs, stains, cracks and other wear. We can hide small distractions like outlets, smoke detectors and wires.
 - We can add curtains, curtain rods and other finishing touches the home didn't have.
 - Paint and cleanup like this doesn't need to be labeled as a "concept."
@@ -102,12 +102,12 @@ Nobody is deciding whether to buy the home from these photos. That means we're a
 
 These rules apply every time, no matter which way we choose the look.
 
-- **Always show pictures.** Never ask Tony to choose something visual (a room, a style, a piece of furniture) without showing him pictures of the choices.
-- **Let Tony choose.** Show him every photo of a room and every option. Don't pick for him, don't rank them, and don't hide any of them.
+- **Always show pictures.** Never ask the person staging the home to choose something visual (a room, a style, a piece of furniture) without showing them pictures of the choices.
+- **Let the person staging the home choose.** Show them every photo of a room and every option. Don't pick for them, don't rank the options, and don't hide any of them.
 - **No TVs.** If there's a TV in the photo, remove it and hang art where it was. Remove loose cables too.
 - **Keep the furniture the same in every angle.** If a room was photographed from more than one angle, the same furniture has to be in the same spots in every photo, or it won't look real.
-- **A request for one room stays in that room.** If Tony asks for something in one room, like a plant in a white pot, don't start adding it to other rooms on your own.
-- **Don't make things up.** If Tony didn't say a size, color or type, don't invent one. For example, if he says "bed," don't write "queen bed."
+- **A request for one room stays in that room.** If the person staging the home asks for something in one room, like a plant in a white pot, don't start adding it to other rooms on your own.
+- **Don't make things up.** If the person staging the home didn't say a size, color or type, don't invent one. For example, if they say "bed," don't write "queen bed."
 - **Don't repeat things in the same home.** The same rug, chair, lamp or artwork can't appear in two different rooms of one home. Keep a running list of what's in each room while you work.
 - **Now and then, add a personal touch,** like a freestanding bookshelf with real-looking books, a plant, a musical instrument or floor speakers.
 - **Watch out for too much brown.** Padraic doesn't want homes that are all wood and brown. If a home already has a lot of wood furniture, point that out before adding more.
@@ -119,10 +119,10 @@ These rules apply every time, no matter which way we choose the look.
 Ask: "Are we staging photos for a home that's for sale right now, or for the Portfolio (a home we already sold, for our Instagram feed and the Portfolio section of our website)?" Then follow the matching rules above.
 
 **Step 2: Sort the photos by room.**
-Group the photographer's photos by room: all the living room photos together, all the kitchen photos together, and so on. Show Tony all the photos of one room at a time. If you can't tell what room a photo shows, ask.
+Group the photographer's photos by room: all the living room photos together, all the kitchen photos together, and so on. Show the person staging the home all the photos of one room at a time. If you can't tell what room a photo shows, ask.
 
 **Step 3: Choose which photos to stage.**
-For a home that's for sale, every photo gets staged. For the Portfolio, Tony picks one photo of each room.
+For a home that's for sale, every photo gets staged. For the Portfolio, the person staging the home picks one photo of each room.
 
 **Step 4: Choose the look.**
 Ask the question below, with two buttons for the answer:
@@ -168,12 +168,21 @@ Before making any picture, write a short plan with three lists:
 - What goes into the room (for example, a cream sofa, a wool rug, a floor lamp).
 - What stays exactly as it is (for example, the walls, the windows and the camera angle).
 
-Next to every item, say where the idea came from: the inspiration picture, Tony's request, or Claude's own suggestion. That way Tony can see what was asked for and what was guessed. Then wait for Tony to say yes.
+Next to every item, say where the idea came from: the inspiration picture, a request from the person staging the home, or Claude's own suggestion. That way they can see what was asked for and what was guessed.
+
+**Draw the plan on the photo.** Along with the written plan, Claude draws the changes right on top of the room photo, so the person staging the home can see them before any picture is made. This is called the layout sketch.
+
+- Everything going in is drawn as a simple outline with a label, in the spot where it will go and at about the right size.
+- Everything coming out is circled or boxed in red.
+- Before showing the sketch, Claude checks that nothing blocks a doorway, a staircase or a path through the room.
+- If the room has more than one angle, Claude draws the same furniture in the same spots in every angle.
+
+Show the sketch together with the original photo and the written plan, then wait for a yes. If the person staging the home changes something, update the sketch first.
 
 **Step 7: Make the picture.**
 Send the instructions to the AI image tool, using the prompt at the bottom of this guide.
 
-Important: never send the inspiration picture itself to the AI image tool. Only send the photo of the room being staged. If the tool sees the inspiration picture, it copies that whole room, including its walls, windows and layout, and our room stops looking like the real home. Instead, Claude looks at the inspiration picture and describes its furniture, fabrics, textures and colors in words, and only those words go into the prompt.
+Important: never send the inspiration picture itself to the AI image tool. Only send the photo of the room being staged and the approved layout sketch. Tell the tool to use the sketch only for where things go, and never to draw its outlines or labels. If the tool sees the inspiration picture, it copies that whole room, including its walls, windows and layout, and our room stops looking like the real home. Instead, Claude looks at the inspiration picture and describes its furniture, fabrics, textures and colors in words, and only those words go into the prompt.
 
 **Step 8: Check the picture.**
 Show the original photo and the staged photo together, one above the other (a "before and after"). Then say plainly:
@@ -185,7 +194,7 @@ Show the original photo and the staged photo together, one above the other (a "b
 If something needs fixing, ask the AI tool for one change at a time, working on the newest version of the picture. Small changes keep the rest of the picture from shifting.
 
 **Step 10: Lock it.**
-When Tony says the picture is "locked," it becomes the master for that room. Move on to the next room.
+When the person staging the home says the picture is "locked," it becomes the master for that room. Move on to the next room.
 
 **Step 11: Make two copies of every finished picture.**
 Every finished picture is saved twice:
@@ -279,7 +288,7 @@ A record of every home we've staged. Add a new row at the bottom after every job
 
 A prompt is the set of written instructions we give the AI image tool. Copy the right one below, fill in the parts in [square brackets], and paste it into the tool.
 
-**For Roll The Dice.** Give the tool only one picture: the photo of the room being staged. Never attach the inspiration picture (see Step 7). Describe each piece of furniture in plain words instead: what it is, its shape, its material or fabric, and its color. For example: "a low cream boucle sofa with rounded arms," not "the sofa from the picture."
+**For Roll The Dice.** Give the tool only the photo of the room and the approved layout sketch. Never attach the inspiration picture (see Step 7). Describe each piece of furniture in plain words instead: what it is, its shape, its material or fabric, and its color. For example: "a low cream boucle sofa with rounded arms," not "the sofa from the picture."
 
 ```
 Stage this real photo of a room. Add furniture and decor only.
@@ -297,7 +306,7 @@ Keep every piece fully inside the frame, sized to fit the room, with clear walki
 Keep the natural light and white balance of the photo. Crisp, sharp photorealistic real estate photograph.
 ```
 
-**For Pick A Design Style.** Give the tool only the photo of the room.
+**For Pick A Design Style.** Give the tool only the photo of the room and the approved layout sketch.
 
 ```
 Virtually stage this real listing photo. Add furniture and decor only.
