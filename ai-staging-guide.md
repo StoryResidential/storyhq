@@ -196,7 +196,10 @@ If something needs fixing, ask the AI tool for one change at a time, working on 
 **Step 10: Lock it.**
 When the person staging the home says the picture is "locked," it becomes the master for that room. Move on to the next room.
 
-**Step 11: Make two copies of every finished picture.**
+**Step 11: Show the whole home for a final review.**
+Before saving a property, Claude shows a contact sheet with all of the home's images on it, so the person staging the home can see them together and give a final review. Nothing gets saved until they say yes.
+
+**Step 12: Make two copies of every finished picture.**
 Every finished picture is saved twice:
 - One copy with the "AI Staged" badge (a small label that tells people the furniture is not real).
 - One copy without the badge.
