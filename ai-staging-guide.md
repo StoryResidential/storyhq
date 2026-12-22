@@ -173,6 +173,8 @@ Next to every item, say where the idea came from: the inspiration picture, Tony'
 **Step 7: Make the picture.**
 Send the instructions to the AI image tool, using the prompt at the bottom of this guide.
 
+Important: never send the inspiration picture itself to the AI image tool. Only send the photo of the room being staged. If the tool sees the inspiration picture, it copies that whole room, including its walls, windows and layout, and our room stops looking like the real home. Instead, Claude looks at the inspiration picture and describes its furniture, fabrics, textures and colors in words, and only those words go into the prompt.
+
 **Step 8: Check the picture.**
 Show the original photo and the staged photo together, one above the other (a "before and after"). Then say plainly:
 - What came out the way we planned.
@@ -241,6 +243,7 @@ The hex codes are the computer codes for each color, taken from the sample rooms
 We tested this whole process on 1034 Garden St, Unit 1. Here's what we learned, so the same mistakes don't happen again.
 
 - **An inspiration picture can change the room, not just the furniture.** In the test, the AI tool copied the inspiration picture's gray walls, wall paneling and built-in shelves, and even moved the camera. The prompt has to say clearly that the room stays exactly the same and only the furniture comes from the inspiration picture.
+- **Never show the AI tool the inspiration picture.** When it could see it, it copied the inspiration room's walls, windows and layout onto our room. Describing the furniture in words keeps the real room intact.
 - **Never use an AI-made picture as the inspiration.** Its mistakes get copied too. In the test, an unwanted fern and a chair facing the wrong way kept coming back.
 - **The AI tool sometimes changes things on its own.** In the test, it removed the shelves under the kitchen island without being asked. Always compare the staged picture with the original.
 - **Too many small fixes make the picture blurry.** One fix at a time works well, but after about seven fixes the picture starts to look grainy, and starting over doesn't fix it. So make the big decisions early.
@@ -276,22 +279,22 @@ A record of every home we've staged. Add a new row at the bottom after every job
 
 A prompt is the set of written instructions we give the AI image tool. Copy the right one below, fill in the parts in [square brackets], and paste it into the tool.
 
-**For Roll The Dice.** Give the tool two pictures: first the photo of the room, then the inspiration picture.
+**For Roll The Dice.** Give the tool only one picture: the photo of the room being staged. Never attach the inspiration picture (see Step 7). Describe each piece of furniture in plain words instead: what it is, its shape, its material or fabric, and its color. For example: "a low cream boucle sofa with rounded arms," not "the sofa from the picture."
 
 ```
-Restage the real room in the first image using furniture from the second image.
+Stage this real photo of a room. Add furniture and decor only.
 
-The room itself must stay exactly as in the first image: same walls and wall color, windows, doors, floors, ceilings, moldings, fixtures and views, and the same camera position, angle, framing and lens. Do not copy the second image's walls, windows, floor, room layout or architecture.
+The room itself must stay exactly as it is in this photo: same walls and wall color, windows, doors, floors, ceilings, moldings, fixtures and views, and the same camera position, angle, framing and lens. Do not add, move or change any walls, windows, doors, shelves, paneling or other parts of the room.
 
-Remove from the first image: [everything that comes out].
+Remove from the photo: [everything that comes out].
 
-Add these pieces from the second image, copied closely: [the list from the plan].
+Add these pieces: [each piece described in words: what it is, shape, material or fabric, and color].
 
 Keep every piece fully inside the frame, sized to fit the room, with clear walking paths. No TVs or loose cables.
 
 [Portfolio only: Remove the ceiling vent and fill it with plain smooth ceiling.]
 
-Keep the natural light and white balance of the first image. Crisp, sharp photorealistic real estate photograph.
+Keep the natural light and white balance of the photo. Crisp, sharp photorealistic real estate photograph.
 ```
 
 **For Pick A Design Style.** Give the tool only the photo of the room.
