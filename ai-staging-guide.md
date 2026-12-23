@@ -304,6 +304,7 @@ A record of every home we've staged. Add a new row at the bottom after every job
 | 210 Bloomfield, 2 |  | Old style: Mid Century Modern, rust and sage | | Dec 20, 2026 |
 | 1034 Garden St, Unit 1 | Portfolio | Living, Dining, Kitchen, Bedroom 1, Bedroom 2, Office, Backyard | Living L105, Office O6, Bedroom 2 B15, Backyard Y14 | Dec 21, 2026 |
 | 74 Madison St, Unit 1 | Portfolio | Living, Dining, Kitchen, Sitting Room, Bedrooms, Nursery, Backyard | Living L58 (table), Sitting Room L32, Bedroom B16 (rug) | Dec 22, 2026 |
+| 299 Pavonia Ave, #310 | Portfolio | Main Loft, Dining, Kitchen, Upstairs Bedroom, 2 Bedrooms | Artist Loft style, from Tony's own reference pictures | Dec 23, 2026 |
 
 ## Prompts For The AI Image Tool
 
