@@ -306,6 +306,7 @@ A record of every home we've staged. Add a new row at the bottom after every job
 | 74 Madison St, Unit 1 | Portfolio | Living, Dining, Kitchen, Sitting Room, Bedrooms, Nursery, Backyard | Living L58 (table), Sitting Room L32, Bedroom B16 (rug) | Dec 22, 2026 |
 | 299 Pavonia Ave, #310 | Portfolio | Main Loft, Dining, Kitchen, Upstairs Bedroom, 2 Bedrooms | Artist Loft style, from Tony's own reference pictures | Dec 23, 2026 |
 | 385 Minoma Ln, Franklin Lakes | Portfolio | Patio, Kitchen, Pine Room, Piano Room, 2 Bedrooms | Modern Contemporary style, White set | Dec 23, 2026 |
+| 262 1st St, Jersey City | Portfolio | Living, Dining, Kitchen, Bedroom 1, Bedroom 2, Kids Room, Office, Deck, Backyard | Bedroom 1 B1 (nightstands), Bedroom 2 B7 (nightstands), Kids Room B26 (nightstands), Office O7 | Dec 23, 2026 |
 
 ## Prompts For The AI Image Tool
 
