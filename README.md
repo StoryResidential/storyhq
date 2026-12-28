@@ -24,7 +24,7 @@ The master copy of how Story Residential works: brand, writing rules and workflo
 - `references/staging-library`: the inspiration pictures used by the staging guide, one folder per room type.
 - `new-listing-launch.md`: how Story launches a new listing, step by step, from the photographer's photos arriving to the Just Listed email blast.
 - `ai-staging-retired.md`: the old staging guide, retired December 13, 2026. Kept for its designer research and paint codes only. Don't follow it.
-- `ai-setup-guide.md`: how to point Claude, ChatGPT and Muse at these rules.
+- `ai-setup-guide.md`: how to point Claude, ChatGPT, Gemini and Muse at these rules.
 - `logos/`: the official Story logo SVGs (stacked, wordmark, monogram, side, Story | Compass).
 - `badges/`: the AI Staged and Human Made badge SVGs.
 - `references/`: screenshots of finished Story work, shown in the Visual References section of design-guide.md.

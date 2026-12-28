@@ -7,10 +7,10 @@ How to point every AI Story uses at the rules in this repository, and what to do
 ## How It Works
 
 - All of Story's brand rules are kept in one place online, a shared folder on a website called GitHub.
-- Each AI (Claude, ChatGPT and Muse) is set up one time to go to that folder and read the brand rules before it does any Story work.
+- Each AI (Claude, ChatGPT, Gemini and Muse) is set up one time to go to that folder and read the brand rules before it does any Story work.
 - The rules teach each AI how Story writes, designs, AI-stages photos and works. That way, everything anyone creates looks and sounds like Story, no matter who made it.
 - When a Story rule changes, it only gets changed in that one folder on GitHub. Every AI reads the newest version automatically, so they all stay in sync and up to date.
-- That's it. Nobody has to resend or re-teach anything. Claude and ChatGPT always read the latest rules on their own. Muse is the one exception (see below).
+- That's it. Nobody has to resend or re-teach anything. Claude, ChatGPT and Gemini always read the latest rules on their own. Muse is the one exception (see below).
 
 ---
 
@@ -53,6 +53,26 @@ If a file can't be opened, say so and stop.
 
 ---
 
+## Gemini
+
+- **Setup:** open the Gemini app or gemini.google.com and go to Settings › Personal Intelligence › Instructions for Gemini. Press Add, paste the text below, then press Submit. On a shared Story account, a Gem works too: paste it into the Gem's instructions. A Gem is a saved version of Gemini that keeps its own instructions.
+- Gemini has to be able to open the links. To check, start a new chat and ask it what Story's brand colors are. If it can't open the links, it will say so.
+- This only covers the Gemini app and website. The Gemini built into Gmail and Google Docs keeps its own separate instructions.
+- **When rules change:** nothing to do. Start a new chat and Gemini reads the current files.
+
+```
+For any Story Residential work, read the current rules from GitHub first. Never work from memory or older copies kept anywhere else.
+
+Always read: https://raw.githubusercontent.com/StoryResidential/storyhq/main/brand-guide.md
+For writing: https://raw.githubusercontent.com/StoryResidential/storyhq/main/writing-guide.md
+For design: https://raw.githubusercontent.com/StoryResidential/storyhq/main/design-guide.md
+For AI staging: https://raw.githubusercontent.com/StoryResidential/storyhq/main/ai-staging-guide.md
+
+If a file can't be opened, say so and stop.
+```
+
+---
+
 ## Muse
 
 - Muse doesn't keep instructions between chats, so paste this at the start of each Story chat.
@@ -74,9 +94,9 @@ If a new guide file is added to this repository, three places need its link:
 
 - brand-guide.md (The Other Guides line at the top)
 - the story-brand skill in `skills/story-brand`
-- the Claude, ChatGPT and Muse text on this page
+- the Claude, ChatGPT, Gemini and Muse text on this page
 
 
 ## Task-Specific Skills
 
-Claude, ChatGPT and Muse find task-specific skills through the live Brand Guide linked in the setup prompts above. For sold-property Instagram Feed briefs, open the [Instagram Property Briefs skill](https://raw.githubusercontent.com/StoryResidential/storyhq/main/skills/story-instagram-property-briefs/SKILL.md). Open it only for that task, and ask for the parent folder if it was not supplied. Reading the link does not install a skill or grant access to a folder.
+Claude, ChatGPT, Gemini and Muse find task-specific skills through the live Brand Guide linked in the setup prompts above. For sold-property Instagram Feed briefs, open the [Instagram Property Briefs skill](https://raw.githubusercontent.com/StoryResidential/storyhq/main/skills/story-instagram-property-briefs/SKILL.md). Open it only for that task, and ask for the parent folder if it was not supplied. Reading the link does not install a skill or grant access to a folder.
