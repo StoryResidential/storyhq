@@ -220,6 +220,7 @@ These are used when someone presses Pick A Design Style. A picture of each style
 - Furniture in one of these eight styles:
     - **Minimalist Modern:** very few pieces, clean straight lines and lots of open space.
     - **Modern Contemporary:** today's comfortable furniture, with soft rounded shapes.
+        - **Furniture catalog:** before staging a Modern Contemporary home, open references/furniture-catalogs/modern-contemporary.md and choose specific pieces from it. Put each piece's Looks Like line in the prompt instead of only the style name. Skip anything marked Don't Like. Write the piece numbers in the Staging Log, and choose different pieces for the next home.
     - **Mid Century Modern:** furniture shaped like it's from the 1950s and 60s, with thin angled legs and warm wood.
     - **Scandinavian:** light wood, simple shapes and soft fabrics.
     - **Japandi:** a mix of Japanese and Scandinavian style. Low, simple furniture in pale or dark wood, natural linen, quiet colors and very few decorations.
