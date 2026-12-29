@@ -223,6 +223,7 @@ These are used when someone presses Pick A Design Style. A picture of each style
     - **Mid Century Modern:** furniture shaped like it's from the 1950s and 60s, with thin angled legs and warm wood.
     - **Scandinavian:** light wood, simple shapes and soft fabrics.
     - **Japandi:** a mix of Japanese and Scandinavian style. Low, simple furniture in pale or dark wood, natural linen, quiet colors and very few decorations.
+        - **Furniture catalog:** before staging a Japandi home, open references/furniture-catalogs/japandi.md and choose specific pieces from it. Put each piece's Looks Like line in the prompt instead of only the style name. Skip anything marked Don't Like. Write the piece numbers in the Staging Log, and choose different pieces for the next home.
     - **Industrial Loft:** metal, leather and heavy wood. Fits homes in old factory buildings.
     - **Artist Loft:** personal and collected over time. Old and new furniture mixed together, a group of framed pictures leaning on the wall, books, plants and a worn rug. Fits lofts and top-floor homes with big windows.
     - **Parisian:** old and new mixed together. A curvy sofa, an old mirror, a marble side table and an antique rug against white walls. Fits brownstones with fancy trim and fireplaces.
