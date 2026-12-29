@@ -10,7 +10,7 @@ The same catalog, with photos, lives on a Claude catalog page: https://claude.ai
 
 - Pieces are added through an AI helper, not by typing into this page by hand.
 - A new piece gets the next number after the highest number on this page.
-- A piece keeps its number forever. If a piece is replaced, the new piece takes over that number.
+- A piece keeps its number forever. A number is never used again, even if the piece is removed.
 - The Claude catalog page and this repo page are updated in the same step, so the two always match.
 
 ## How To Read The Tables

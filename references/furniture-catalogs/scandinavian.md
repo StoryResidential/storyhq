@@ -5,7 +5,7 @@ Real, current Scandinavian furniture from real stores, for the person staging th
 ## How To Add Pieces
 
 - Pieces are added through an AI helper.
-- New pieces get the next number. A piece keeps its number forever.
+- New pieces get the next number. A piece keeps its number forever. A number is never used again, even if the piece is removed.
 - The Claude catalog page and this page are updated in the same step.
 
 The Claude catalog page, with photos: https://claude.ai/artifact/Wfo4XuMCSzJptFzrdYMoLH
