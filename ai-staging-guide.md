@@ -196,10 +196,15 @@ If something needs fixing, ask the AI tool for one change at a time, working on 
 **Step 10: Lock it.**
 When the person staging the home says the picture is "locked," it becomes the master for that room. Move on to the next room.
 
-**Step 11: Show the whole home for a final review.**
+**Step 11: Check a locked picture for wear.**
+Every fix makes the AI tool redraw the whole picture, and each redraw wears it down a little. Walls start to look blotchy or woven, fabrics get a crinkled look, and small lettering turns to scribbles. So after a picture is locked, Claude zooms in on the walls, the fabrics and any small details and compares them with the first version of that picture. Then Claude says plainly whether the picture is clean or needs a restore.
+
+A restore means going back to the first clean version of that picture and asking for every change again in one single request. Never restore from the worn picture, because the AI tool copies the wear. After a restore, Claude checks the picture again and it gets locked again.
+
+**Step 12: Show the whole home for a final review.**
 Before saving a property, Claude shows a contact sheet with all of the home's images on it, so the person staging the home can see them together and give a final review. Nothing gets saved until they say yes.
 
-**Step 12: Make two copies of every finished picture.**
+**Step 13: Make two copies of every finished picture.**
 Every finished picture is saved twice:
 - One copy with the "AI Staged" badge (a small label that tells people the furniture is not real).
 - One copy without the badge.
@@ -275,7 +280,7 @@ We tested this whole process on 1034 Garden St, Unit 1. Here's what we learned, 
 - **Never show the AI tool the inspiration picture.** When it could see it, it copied the inspiration room's walls, windows and layout onto our room. Describing the furniture in words keeps the real room intact.
 - **Never use an AI-made picture as the inspiration.** Its mistakes get copied too. In the test, an unwanted fern and a chair facing the wrong way kept coming back.
 - **The AI tool sometimes changes things on its own.** In the test, it removed the shelves under the kitchen island without being asked. Always compare the staged picture with the original.
-- **Too many small fixes make the picture blurry.** One fix at a time works well, but after about seven fixes the picture starts to look grainy, and starting over doesn't fix it. So make the big decisions early.
+- **Too many small fixes wear the picture down.** One fix at a time works well, but wear can show after as few as three or four fixes. Starting over from the worn picture doesn't fix it. Starting over from the first clean version, with every change in one request, does. So make the big decisions early.
 - **Watch the edges of the photo.** Furniture can get cut off at the edge of the picture. Ask for every piece to fit fully inside the photo.
 - **Outdoor spaces need outdoor inspiration pictures.** Indoor pictures don't work for a backyard or roof deck, which is why the _OutdoorFurniture folder exists.
 
