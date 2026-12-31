@@ -64,6 +64,7 @@ The same catalog, with photos, lives on a Claude catalog page: https://claude.ai
 | 49 | Faible Deep Sofa | CB2 | Long, deep bench-seat sofa in wheat chenille with low block arms on a plinth base. | [Store Page](https://www.cb2.com/faible-99-wheat-performance-chenille-deep-depth-sofa/s356052) |  |
 | 50 | Eastman Sofa | CB2 | Long three-seat sofa in olive green velvet with a low back and slim track arms. | [Store Page](https://www.cb2.com/eastman-105-green-velvet-sofa/s478074) |  |
 | 73 | Bronte Bench-Seat Sofa | Arhaus | Bench-seat sofa in olive-brown velvet with a low straight back and square arms. | [Store Page](https://www.arhaus.com/products/bronte-bench-seat-sofa) |  |
+| 82 | Tristine Sofa | TOV Furniture | Wide sofa in olive green woven fabric with thick square arms, one long seat cushion and loose pillows. | [Store Page](https://contempofurnitures.com/products/tristine-96-olive-green-upcycled-performance-basketweave-sofa) | Like |
 
 ## Lounge Chairs
 
@@ -79,6 +80,8 @@ The same catalog, with photos, lives on a Claude catalog page: https://claude.ai
 | 48 | Aldine Accent Chair | CB2 | Rounded low accent chair in rust-brown chenille with an arched back. | [Store Page](https://www.cb2.com/aldine-spice-brown-performance-chenille-accent-chair/s329524) |  |
 | 80 | Remington Chair | Arhaus | Square club chair in light grey textured fabric with track arms and a loose back cushion. | [Store Page](https://www.arhaus.com/products/remington-chair) |  |
 | 81 | Algiers Chair | Arhaus | Rounded lounge chair in ivory boucle with fat rolled arms. | [Store Page](https://www.arhaus.com/products/algiers-chair) |  |
+| 83 | Kiki Accent Chair | TOV Furniture | Lounge chair in dusty blue velvet with big round sides that wrap the seat like a shell, on a matching velvet base. | [Store Page](https://contempofurnitures.com/products/kiki-performance-velvet-accent-chair) | Like |
+| 84 | Jasmine Swivel Chair | TOV Furniture | Round swivel lounge chair in deep berry red velvet with wide, soft channels around the back. | [Store Page](https://contempofurnitures.com/products/jasmine-performance-velvet-swivel-accent-chair-berry-red) | Like |
 
 ## Coffee Tables
 
@@ -139,3 +142,15 @@ The same catalog, with photos, lives on a Claude catalog page: https://claude.ai
 | 76 | Lennon Bed | Arhaus | Upholstered platform bed in dark brown fabric with a low straight headboard. | [Store Page](https://www.arhaus.com/products/lennon-bed) |  |
 | 77 | Finnley Bed | Arhaus | Bed with an ivory upholstered headboard in a dark wood frame on a dark reeded base. | [Store Page](https://www.arhaus.com/products/finnley-bed) |  |
 | 78 | Adalynn Bed | Arhaus | Upholstered platform bed in navy fabric with a headboard that curves around the corners. | [Store Page](https://www.arhaus.com/products/adalynn-bed) |  |
+
+## Counter Stools
+
+| No. | Piece | Brand | Looks Like | Store Page | Pick |
+|---|---|---|---|---|---|
+| 85 | Verna Counter Stool | New Pacific Direct | Counter stool with a rounded seat and curved back in nubby ivory fabric, on slim black legs with a brass-colored footrest. | [Store Page](https://contempofurnitures.com/products/verna-boucle-counter-stool-black-frame) | Like |
+
+## Sideboards
+
+| No. | Piece | Brand | Looks Like | Store Page | Pick |
+|---|---|---|---|---|---|
+| 86 | Cambridge Buffet | VIG Furniture | Sideboard in light ribbed wood with a white marble top, rounded ends and thin black metal legs. | [Store Page](https://contempofurnitures.com/products/cambridge-white-marble-mango-buffet) | Like |

@@ -1,6 +1,6 @@
 # Scandinavian Furniture Catalog
 
-Real, current Scandinavian furniture from real stores, for the person staging the home to choose from. There are 87 pieces.
+Real, current Scandinavian furniture from real stores, for the person staging the home to choose from. There are 88 pieces.
 
 ## How To Add Pieces
 
@@ -136,3 +136,9 @@ The Claude catalog page, with photos: https://claude.ai/artifact/Wfo4XuMCSzJptFz
 | 86 | Curved Bed | RYE | Bed in pale beige wood with high end panels and side panels that dip in a smooth curve | [Finnish Design Shop](https://www.finnishdesignshop.com/en-us/product/curved-bed-frame-light-beige) | Like |
 | 87 | Nordic II Platform Bed | Ethnicraft | Platform bed in natural oak with a plain flat headboard and an open rectangular frame at the foot | [ABC Home](https://abchome.com/products/oak-nordic-ii-platform-bed) | Like |
 | 88 | Spindle Bed | Ethnicraft | Bed in light oak with a tall rounded headboard of thin upright rods and slim tapered legs | [ABC Home](https://abchome.com/products/oak-spindle-bed) | Like |
+
+## Counter Stools
+
+| No. | Piece | Brand | Looks Like | Store Page | Pick |
+|---|---|---|---|---|---|
+| 89 | Carnation Counter Stool | TOV Furniture | Counter stool with a round cream seat and a pill-shaped back in smooth faux leather, on a light brown wood frame | [Contempo Furniture](https://contempofurnitures.com/products/carnation-cream-performance-vegan-leather-counter-stool) | Like |

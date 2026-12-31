@@ -10,7 +10,7 @@ Pieces are added through an AI helper. Don't type them in by hand.
 
 1. Tell the AI helper which piece to add, or ask it to find more of one type.
 2. The AI helper opens the store page and looks at the photo to check that the piece fits the style.
-3. The new piece gets the next number. The last number used is **80**, so the next piece is 81. A piece keeps its number forever, and a number is never used again, even if the piece is removed.
+3. The new piece gets the next number. The last number used is **81**, so the next piece is 82. A piece keeps its number forever, and a number is never used again, even if the piece is removed.
 4. The Claude catalog page and this page are updated in the same step, so they always match.
 
 **Pick** shows the choice made on the catalog page: Like, Don't Like, or blank if there's no pick yet.
@@ -134,3 +134,9 @@ Pieces are added through an AI helper. Don't type them in by hand.
 | 78 | Finnley Extended Headboard Bed | Arhaus | Low platform bed with an extra-wide ribbed wood headboard, rounded base corners and an attached nightstand, golden natural oak | [Store page](https://www.arhaus.com/products/finnley-extended-headboard-bed) | Like |
 | 79 | Nordic II Platform Bed | Ethnicraft, sold at ABC Home | Low platform bed with a plain flat headboard and an open rectangular footboard frame, warm natural oak | [Store page](https://abchome.com/products/oak-nordic-ii-platform-bed) | Like |
 | 80 | Air Bed | Ethnicraft, sold at ABC Home | Low bed with one wide flat headboard panel and angled legs, light natural oak | [Store page](https://abchome.com/products/air-bed) | Like |
+
+## Counter Stools
+
+| No. | Piece | Brand | Looks Like | Store Page | Pick |
+|---|---|---|---|---|---|
+| 81 | Fern Counter Stool | VIG Furniture, sold at Contempo Furniture | Counter stool with a light, nubby fabric seat and back, flat wood arms and V-shaped legs, pale natural wood | [Store page](https://contempofurnitures.com/products/fern-modern-natural-and-beige-counter-stool-set-of-2) | Like |
