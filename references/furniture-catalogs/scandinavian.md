@@ -1,6 +1,6 @@
 # Scandinavian Furniture Catalog
 
-Real, current Scandinavian furniture from real stores, for the person staging the home to choose from. There are 88 pieces.
+Real, current Scandinavian furniture from real stores, for the person staging the home to choose from. There are 87 pieces.
 
 ## How To Add Pieces
 
@@ -112,7 +112,6 @@ The Claude catalog page, with photos: https://claude.ai/artifact/Wfo4XuMCSzJptFz
 | 66 | Leaf Table Lamp | Muuto | Slim task lamp in dark gray metal with a flat teardrop-shaped head and an oval base | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/leaf-table-lamp/2519090.html) | Like |
 | 67 | Tip Table Lamp | Muuto | Slim T-shaped task lamp in black metal with a small cone-shaped head and a round base | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/tip-table-lamp/2518995.html) | Like |
 | 68 | Set Lamp | Muuto | Silver aluminum table lamp with a flat disc top and a thick ribbed cylinder base | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/set-lamp/2598001.html) | Like |
-| 69 | Matin Table Lamp | HAY | Table lamp with a wide white pleated cone shade on a thin brass wire frame with black details | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/matin-table-lamp/2516468.html) | Like |
 | 70 | JWDA Table Lamp | Audo Copenhagen | Table lamp with an oval frosted white glass globe on a short burgundy-veined white marble base | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/jwda-table-lamp/2515277.html) | Like |
 | 71 | Control Table Lamp | Muuto | Low table lamp with one large clear round bulb on a flat brick red metal plate with a dial | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/control-table-lamp/2518994.html) | Like |
 | 72 | Hashira Table Lamp | Audo Copenhagen | Tall cylinder table lamp in natural beige linen with a small dark wood base | [Design Within Reach](https://www.dwr.com/lighting-table-lamps/hashira-table-lamp/2519197.html) | Like |
