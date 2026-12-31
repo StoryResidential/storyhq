@@ -320,6 +320,7 @@ A record of every home we've staged. Add a new row at the bottom after every job
 | 262 1st St, Jersey City | Portfolio | Living, Dining, Kitchen, Bedroom 1, Bedroom 2, Kids Room, Office, Deck, Backyard | Bedroom 1 B1 (nightstands), Bedroom 2 B7 (nightstands), Kids Room B26 (nightstands), Office O7 | Dec 23, 2026 |
 | 444 Pacific Ave, Jersey City (Rental) | Live Listing | 7 photos | Modern Contemporary style, Cream set | Dec 29, 2026 |
 | 444 Pacific Ave, Jersey City (Main) | Live Listing | Living, Dining, Kitchen, Back Room, 2 Bedrooms | Living room in Rust set, other rooms planned by hand | Dec 29, 2026 |
+| 110 Washington St, Hoboken | Live Listing | Living, Dining, Kitchen, 2 Bedrooms, 2 Bathrooms, Exterior | Scandinavian style, front bedroom in Gray And Olive | Dec 31, 2026 |
 
 ## Prompts For The AI Image Tool
 
